@@ -147,7 +147,7 @@ The table lists the package modules and scripts each chapter refers to. Tests fo
 | 26 | Budgets, Quotas and Kill Switches for Agents | `budgets.py` | `budget_policy_lab.py`, `budget_policy_summary.py`, `ch36_run_sims.py`, `maxtokens_lab.py`, `maxtokens_probe.py` |
 | 27 | The Degradation Ladder | shared modules only | `ch43_run_sims.py`, `output_cap_lab.py` |
 | 28 | Shadow Mode Economics | shared modules only | `ch44_run_sims.py` |
-| 29 | The Cost of Knowing | shared modules only | `judge_cost_lab.py`, `output_variance_lab.py` |
+| 29 | The Cost of Knowing | shared modules only | `judge_cost_lab.py`, `judge_lab.py`, `judge_summary.py`, `output_variance_lab.py` |
 | 30 | Vendor Contracts, Commitments and the Price Cut You Did Not Get | shared modules only | `ch35_run_sims.py`, `commit_lab.py`, `contract_structures.py`, `tokenizer_lab.py` |
 | 31 | Multi-Vendor, Multi-Cloud and the Cost of Optionality | shared modules only | `ch35_run_sims.py`, `ch43_run_sims.py`, `optionality_lab.py`, `portability_lab.py`, `portability_summary.py` |
 | 32 | Cost Policy as Code | `policy.py` | `policy_lab.py` |
