@@ -125,10 +125,10 @@ The table lists the package modules and scripts each chapter refers to. Tests fo
 | 4 | Value Before Cost | `outcome.py` | `ch48_run_sims.py`, `outcome_denominators.py` |
 | 5 | The Gateway as the Meter | shared modules only | `gateway_reconcile.py`, `tags_demo.py` |
 | 6 | Tagging, Hierarchies and Attribution | `hierarchy.py` | `ch45_run_sims.py`, `hierarchy_rename.py` |
-| 7 | Sessions, Agents and the Cost of a Conversation | `runs_graph.py`, `waste.py` | `ch35_run_sims.py`, `ch44_run_sims.py`, `context_growth.py`, `fieldstone_session_table.py`, `fold_rules_lab.py`, `fold_summary_lab.py`, `loop_injection.py`, `null_session.py`, `retry_waste.py`, `self_predict_lab.py`, `session_percentiles_demo.py` |
+| 7 | Sessions, Agents and the Cost of a Conversation | `runs_graph.py`, `waste.py` | `ch35_run_sims.py`, `ch44_run_sims.py`, `context_growth.py`, `fieldstone_session_table.py`, `fold_rules_lab.py`, `fold_summary_lab.py`, `loop_injection.py`, `null_session.py`, `retry_waste.py`, `self_predict_lab.py`, `session_percentiles_demo.py`, `session_replay_lab.py` |
 | 8 | Structured Cost Records | `focus.py`, `stopreason.py` | `ch44_run_sims.py` |
 | 9 | Cost Observability | `stopreason.py`, `views.py` | `histogram_percentile_sim.py`, `otel_mapping.py`, `three_views.py`, `cache_write_burst.py` |
-| 10 | Anomaly Detection, Alerts and Runaway-Cost Response | shared modules only | `alert_threshold_sim.py`, `anomaly_detectors.py`, `ch46_run_sims.py` |
+| 10 | Anomaly Detection, Alerts and Runaway-Cost Response | `alertreplay.py`, `anomaly.py` | `alert_replay_lab.py`, `alert_threshold_sim.py`, `anomaly_detectors.py`, `ch46_run_sims.py` |
 | 11 | Cost per Outcome | `prices.py` | `cpo_bootstrap_sim.py`, `cpo_repeats_lab.py`, `cpst_ledger.py` |
 | 12 | Margin, Pricing and the Product That Loses Money on Every User | shared modules only | `billed_output_lab.py`, `ch45_run_sims.py`, `ch48_run_sims3.py`, `margin_by_customer.py`, `margin_runaway_sim.py` |
 | 13 | Forecasting AI Spend | shared modules only | `ch42_run_sims.py`, `forecast_backtest.py`, `repeat_spread_lab.py`, `repeat_spread_summary.py`, `variance_decomp.py` |
