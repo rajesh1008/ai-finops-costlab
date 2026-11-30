@@ -1,0 +1,6 @@
+triples 884 from chapters ['ch01', 'ch02', 'ch03'] ... ch48
+median words: strong 87.0, weak 7.0; strong longer in 884 of 884
+longer                 full 884/884 (100%)   first sentence only 736/884 (83%)
+more digits            full 543/884 (61%)   first sentence only 108/884 (12%)
+overlap with question  full 476/884 (54%)   first sentence only 289/884 (33%)
+conditional words      full 591/884 (67%)   first sentence only 209/884 (24%)
