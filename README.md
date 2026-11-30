@@ -160,9 +160,9 @@ The table lists the package modules and scripts each chapter refers to. Tests fo
 | 39 | Cost-Aware Engineering Without Fear | shared modules only | `pr_estimate_lab.py`, `pr_estimate_summary.py` |
 | 40 | The Board Pack | `boardpack.py` | `ch36_run_sims.py` |
 | 41 | The AI FinOps Maturity Model and Where You Are | shared modules only | `maturity_lab_g2.py` |
-| 42 | Quarter One | `firstmeter.py`, `firstmeter_hard.py` | `bypass_injection.py`, `firstmeter_hard_lab.py`, `firstmeter_summary.py` |
-| 43 | Quarter Two | shared modules only | `ch44_run_sims.py`, `eval_subset_sim.py` |
-| 44 | Quarter Three | `segments.py` | `killswitch_lab.py`, `killswitch_pages_lab.py`, `loop_growth_lab.py` |
+| 42 | Quarter One | `firstmeter.py`, `firstmeter_hard.py` | `bypass_injection.py`, `ch42_run_sims.py`, `ch44_run_sims.py`, `firstmeter_hard_lab.py`, `firstmeter_hard_summary.py`, `firstmeter_lab.py`, `firstmeter_summary.py` |
+| 43 | Quarter Two | shared modules only | `ch43_run_sims.py`, `ch44_run_sims.py`, `cost_stack.py`, `eval_subset_sim.py`, `levers_layout_lab.py`, `levers_stack_lab.py`, `levers_stack_summary.py` |
+| 44 | Quarter Three | `segments.py` | `ch44_run_sims.py`, `killswitch_lab.py`, `killswitch_pages_lab.py`, `killswitch_summary.py`, `loop_growth_lab.py`, `loop_growth_summary.py` |
 | 45 | Quarter Four | shared modules only | `forecast_variance_lab.py`, `interval_coverage_sim.py` |
 | 46 | Thirty Anti-Patterns in AI FinOps, and the Control That Stops Each | `antipatterns_extra.py` | `antipattern_baseline.py`, `antipattern_extra_lab.py`, `antipattern_lab.py`, `ch48_run_sims.py` |
 | 47 | The AI FinOps Interview, From Both Sides | shared modules only | `ch44_run_sims.py`, `interview_baseline.py`, `interview_grade_lab.py`, `interview_plausible_h55gen_lab.py`, `interview_plausible_h55match_lab.py`, `interview_plausible_lab.py`, `interview_plausible_summary.py` |
