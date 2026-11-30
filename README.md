@@ -154,7 +154,7 @@ The table lists the package modules and scripts each chapter refers to. Tests fo
 | 33 | Customer-Facing Caps, Fair Use and the Power User Who Was Not Abusing Anything | shared modules only | `ch36_run_sims.py`, `ch41_run_sims.py`, `ch44_run_sims.py`, `fair_use_lab.py` |
 | 34 | The Cost Evidence Pack | `evidence.py`, `focus.py`, `prices.py` | `evidence_focus_check.py`, `evidence_pack_lab.py` |
 | 35 | Cost, Risk and the Model Change That Saved Money and Broke the Product | `modelchange.py` | `ch44_run_sims.py`, `model_change_followup.py`, `model_change_summary.py` |
-| 36 | Showback, Chargeback and the Incentives They Create | shared modules only | `ch36_run_sims.py`, `showback_summary.py` |
+| 36 | Showback, Chargeback and the Incentives They Create | shared modules only | `ch36_run_sims.py`, `showback_cache_lab.py`, `showback_summary.py` |
 | 37 | Who Does AI FinOps | `review.py` | `review_lab.py` |
 | 38 | FinOps Tooling | `explainer.py` | `explainer_lab.py`, `explainer_summary.py`, `tooling_lab.py` |
 | 39 | Cost-Aware Engineering Without Fear | shared modules only | `pr_estimate_lab.py`, `pr_estimate_summary.py` |
