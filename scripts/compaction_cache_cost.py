@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 19 arithmetic (no API). 40-step session, ASSUMED: 2,000-token base, 600-token tool result a step, 150 output tokens, Haiku 4.5 rates.
+"""Chapter 13 arithmetic (no API). 40-step session, ASSUMED: 2,000-token base, 600-token tool result a step, 150 output tokens, Haiku 4.5 rates.
 Policies change what is in the prompt; the cache only reads an unchanged prefix. No quality is modelled."""
 from costlab.context import session_cost_policy
 print("policy        steps  usd    tokens_sent  cache_write  cache_read  (vs raw)")

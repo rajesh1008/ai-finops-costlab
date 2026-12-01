@@ -1,4 +1,4 @@
-"""Stop-reason and output-multiple helpers (twenty-first run). Pure functions over cost records (dicts), used by Ch8, Ch9, Ch22 and Ch26.
+"""Stop-reason and output-multiple helpers. Pure functions over cost records (dicts), used by Ch6, Ch6, Ch15 and Ch18.
 A record needs: model, kind (optional), out (billed output tokens), stop (stop reason). Nothing here calls an API."""
 from collections import defaultdict
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 16 lab. REAL calls. Rule first, model as fallback, on date normalisation. 60 synthetic date strings (seed 16) in 10 formats; the house convention is day first. A small rule parser handles five formats (one of them with a deliberate day/month slip, the kind of bug a real rule path carries). Compares model-only against rule-first-with-fallback on accuracy and token use. Strings and rules are mine; this says nothing about any real product."""
+"""Chapter 11 lab. REAL calls. Rule first, model as fallback, on date normalisation. 60 synthetic date strings (seed 16) in 10 formats; the house convention is day first. A small rule parser handles five formats (one of them with a deliberate day/month slip, the kind of bug a real rule path carries). Compares model-only against rule-first-with-fallback on accuracy and token use. Strings and rules are mine; this says nothing about any real product."""
 import os, sys, json, random, re
 from datetime import date
 from pathlib import Path

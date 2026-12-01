@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 22 lab. REAL calls, claude-haiku-4-5. 60 SYNTHETIC billing problems (seed 17, exact answers), two samples each, three conditions:
+"""Chapter 15 lab. REAL calls, claude-haiku-4-5. 60 SYNTHETIC billing problems (seed 17, exact answers), two samples each, three conditions:
  clean    the problem alone (a clean restart)
  same     the problem, a plausible WRONG earlier attempt (refund taken at the undiscounted price), 'that was marked incorrect, try again'
  same_log the same plus a 1,500-token failed tool log the harness left in the context

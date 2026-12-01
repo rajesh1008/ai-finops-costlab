@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 9: the double-count if OTel-style input (includes cache) is read as cr-2 input (uncached only). SYNTHETIC rows."""
+"""Chapter 6: the double-count if OTel-style input (includes cache) is read as cr-2 input (uncached only). SYNTHETIC rows."""
 import sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 from costlab.views import otel_to_cr2, priced_both_ways

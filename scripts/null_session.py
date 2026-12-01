@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 7 failure injection on REAL lab records: blank the session id on the three most expensive sessions."""
+"""Chapter 5 failure injection on REAL lab records: blank the session id on the three most expensive sessions."""
 import json
 from pathlib import Path
 from collections import defaultdict

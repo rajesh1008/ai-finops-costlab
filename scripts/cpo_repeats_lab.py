@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 11 lab. REAL calls. 40 worked cost questions (seeded generator, answer is a single dollar figure to the cent), 3 repeats, two models, ceiling 4000.
+"""Chapter 8 lab. REAL calls. 40 worked cost questions (seeded generator, answer is a single dollar figure to the cent), 3 repeats, two models, ceiling 4000.
 Records correctness and billed tokens per call. Questions are mine and synthetic; correctness is a numeric match on the last dollar figure in the reply.
 Never prints the key."""
 import os, sys, json, random, re

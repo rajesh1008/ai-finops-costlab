@@ -1,4 +1,4 @@
-"""Chapter 45: how wide a forecast interval must be when per-call cost varies run to run, and whether an interval built from a short history covers what happened.
+"""Chapter 27: how wide a forecast interval must be when per-call cost varies run to run, and whether an interval built from a short history covers what happened.
 Pure functions; the lab (scripts/forecast_variance_lab.py) supplies real per-call output-token counts."""
 import random, statistics as st
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 31: re-reads portability-schema-2026-11-11.json with a strict parser (whole reply is JSON) and a lenient parser (strips one code fence). Arithmetic only."""
+"""Chapter 20: re-reads portability-schema-2026-11-11.json with a strict parser (whole reply is JSON) and a lenient parser (strips one code fence). Arithmetic only."""
 import json, re, statistics
 from pathlib import Path
 from costlab.estimate import estimate_usd

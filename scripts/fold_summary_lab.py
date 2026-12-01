@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ch7/Ch19 lab (45th run). REAL calls. 12-turn support session; turns 1-6 each state one invented customer fact.
+"""Ch5/Ch13 lab. REAL calls. 12-turn support session; turns 1-6 each state one invented customer fact.
 Plain: full history resent. Folded: after turn 6 the model itself writes a summary (one real call, counted), history is replaced by it.
 Turn 12 asks the model to recall all six facts; graded by exact string match. 5 sessions x (12 + 13) = 125 calls. Key from env only."""
 import os, sys, json

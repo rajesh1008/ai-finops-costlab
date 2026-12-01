@@ -1,4 +1,4 @@
-"""Chapter 32: cost policy as code. A pure decision function over a request description and a rule set, in the shape the Chapter 26 Authority and the
+"""Chapter 21: cost policy as code. A pure decision function over a request description and a rule set, in the shape the Chapter 18 Authority and the
 published gateway designs use: gather state outside, decide here, perform effects outside. Rules are data. Two modes per rule: shadow (decision recorded, request allowed) and enforce.
 Prices come from costlab.prices (dated placeholders). No network, no clock inside the decision."""
 from dataclasses import dataclass, field

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 31 lab, REAL calls. 60 SYNTHETIC handbook questions (seed 311, templates A, B, C), top-3 BM25 clauses pasted in. Three output contracts (plain sentence, strict JSON, XML tags), each on claude-haiku-4-5 and claude-haiku-5-5.
+"""Chapter 20 lab, REAL calls. 60 SYNTHETIC handbook questions (seed 311, templates A, B, C), top-3 BM25 clauses pasted in. Three output contracts (plain sentence, strict JSON, XML tags), each on claude-haiku-4-5 and claude-haiku-5-5.
 Two models of one vendor stand in for two vendors: this tests prompt and format portability and the shape of a switch, not cross-vendor behaviour. Latency is wall time per call with 6 parallel workers (NOT a latency benchmark).
 Also a failover probe: an unknown model name first, then the fallback; the added wall time is recorded. Errors are recorded. No temperature argument."""
 import os, sys, json, time, re

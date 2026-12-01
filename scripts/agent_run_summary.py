@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 24: arithmetic over the recorded agent-run-lab JSON. No API. Rates are the haiku-4-5 placeholders in costlab.prices."""
+"""Chapter 17: arithmetic over the recorded agent-run-lab JSON. No API. Rates are the haiku-4-5 placeholders in costlab.prices."""
 import json
 from collections import defaultdict
 from pathlib import Path
@@ -25,7 +25,7 @@ by = defaultdict(list)
 for r in res: by[r["q"]].append(r["cost"])
 rs = repeat_spread(by); print(f"repeat spread (same question, 3 runs): median max/min {quantile(rs,.5):.2f}x, p90 {quantile(rs,.9):.2f}x, worst {max(rs):.2f}x")
 tmean = {q: sum(v)/len(v) for q, v in by.items()}; tm = sorted(tmean.values()); print(f"question-mean cost: cheapest ${tm[0]:.5f} dearest ${tm[-1]:.5f} ratio {tm[-1]/tm[0]:.1f}x")
-base = 0.00032; print(f"single-call RAG at k=4 (Chapter 23, one combination): ${base:.5f}; agent mean is {sum(costs)/len(costs)/base:.1f}x, agent p90 is {quantile(costs,.9)/base:.1f}x")
+base = 0.00032; print(f"single-call RAG at k=4 (Chapter 16, one combination): ${base:.5f}; agent mean is {sum(costs)/len(costs)/base:.1f}x, agent p90 is {quantile(costs,.9)/base:.1f}x")
 print("per-step input tokens (mean over runs that reached the step): " + ", ".join(f"s{i+1}={sum(r['steps'][i]['in'] for r in res if len(r['steps'])>i)/sum(1 for r in res if len(r['steps'])>i):.0f}" for i in range(max(r["n"] for r in res)) if any(len(r["steps"]) > i for r in res)))
 tot = sum(costs)
 for cap in (quantile(costs,.5), quantile(costs,.8), quantile(costs,.95)):

@@ -1,4 +1,4 @@
-"""Chapter 46 (nineteenth run): six CANDIDATE anti-patterns suggested by the labs of the nineteenth run. Same tuple shape as antipatterns.AP (id, name, control, chapter, vignette); vignettes are synthetic and author-written.
+"""Chapter 28: six CANDIDATE anti-patterns suggested by the labs of the nineteenth run. Same tuple shape as antipatterns.AP (id, name, control, chapter, vignette); vignettes are synthetic and author-written.
 They are NOT part of the thirty and are not in the book's table."""
 CAND = [
 ("C31", "Dollar cap that does not travel with the model", "Set caps per product at the current model's price, add a step ceiling, review caps on every model change.", "44", "A product moves from an expensive model to one ten times cheaper. The per-run cap of two cents set for the old model is never reached by a runaway loop on the new one, which now runs to the step ceiling at under a cent."),

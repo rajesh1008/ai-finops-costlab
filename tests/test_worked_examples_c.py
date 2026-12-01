@@ -1,7 +1,7 @@
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-import ch38_run_sims as s
+import worked_examples_c as s
 def test_tokenizer(): assert round(s.tokenizer_undercount()["undercount"], 3) == 0.253
 def test_cascade():
     c = s.cascade_blend(); assert round(c["per_call"], 6) == 0.002 and round(c["breakeven_fallback"], 3) == 0.867

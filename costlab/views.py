@@ -1,4 +1,4 @@
-"""Chapter 9: three dashboard views computed from ONE call-grain dataset. SYNTHETIC data generator included."""
+"""Chapter 6: three dashboard views computed from ONE call-grain dataset. SYNTHETIC data generator included."""
 import random
 from collections import defaultdict
 from dataclasses import dataclass

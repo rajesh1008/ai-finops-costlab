@@ -1,4 +1,4 @@
-"""Chapter 10: anomaly detectors over the Chapter 9 dataset. SYNTHETIC data. Simple on purpose."""
+"""Chapter 7: anomaly detectors over the Chapter 6 dataset. SYNTHETIC data. Simple on purpose."""
 import statistics
 from collections import defaultdict
 from .views import generate, daily

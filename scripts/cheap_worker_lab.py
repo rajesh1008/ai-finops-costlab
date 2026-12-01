@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 25 cheap-worker run (eleventh run): arm W only. Same 30 questions (seed 250) and design as multi_agent_lab.py arm M, but the workers run claude-haiku-5-5 with thinking disabled; the supervisor stays haiku-4-5. Original docstring: Chapter 25 lab. REAL calls, claude-haiku-4-5, SYNTHETIC 160-clause handbook, BM25 search (top 3).
+"""Chapter 17 cheap-worker run: arm W only. Same 30 questions (seed 250) and design as multi_agent_lab.py arm M, but the workers run claude-haiku-5-5 with thinking disabled; the supervisor stays haiku-4-5. Original docstring: Chapter 17 lab. REAL calls, claude-haiku-4-5, SYNTHETIC 160-clause handbook, BM25 search (top 3).
 Paired design on the same 30 questions x 2 repeats (60 runs per arm): 15 questions with 2 tier/window combinations, 15 with 6.
 Arm S: one agent with search + submit (as in agent_run_lab_multi.py).
 Arm M: supervisor + workers. Supervisor call 1 (no tools) splits the question into sub-questions of at most 2 combinations (JSON list). Each sub-question goes to a worker (search+submit loop, cap 6),

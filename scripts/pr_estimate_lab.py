@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 39 lab, REAL calls. How good is a pull-request cost estimate? Ten configurations of one handbook assistant, 15 questions each (150 calls plus 150 token counts):
+"""Chapter 24 lab, REAL calls. How good is a pull-request cost estimate? Ten configurations of one handbook assistant, 15 questions each (150 calls plus 150 token counts):
   model: claude-haiku-4-5-20251001 (M1), claude-haiku-5-5 thinking disabled (M2), claude-haiku-5-5 default thinking with max_tokens 800 (M3, 160-clause prefix only)
   prefix: 80 or 160 clauses of the synthetic handbook as the system prompt; cache: on (cache_control) or off.
 A unique run line at the top of each prefix makes the first cached call write and the rest read. The key is read from the environment by the SDK and never printed."""

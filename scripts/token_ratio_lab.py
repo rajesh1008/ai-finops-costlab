@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 14 lab (twentieth run). REAL count_tokens calls on both models for six kinds of text I wrote or generated. Counts tokens the bill would see; no completions. Never prints the key."""
+"""Chapter 9 lab. REAL count_tokens calls on both models for six kinds of text I wrote or generated. Counts tokens the bill would see; no completions. Never prints the key."""
 import os, sys, json, random
 from pathlib import Path
 from anthropic import Anthropic

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 14 offline simulation (no API calls). A firm sits at a given true percentile of a peer population of cost per outcome. It is compared with n peers drawn at random. How wide is the range of percentile ranks it would be told it has? Population: lognormal, sigma 0.6. Seed 14. All parameters invented."""
+"""Chapter 9 offline simulation (no API calls). A firm sits at a given true percentile of a peer population of cost per outcome. It is compared with n peers drawn at random. How wide is the range of percentile ranks it would be told it has? Population: lognormal, sigma 0.6. Seed 14. All parameters invented."""
 import random, math, statistics as st
 r = random.Random(14)
 def rank_range(true_pct, n, trials=20000, sig=0.6):

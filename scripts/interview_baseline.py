@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 47 offline baseline (no model, no API): how often do four surface heuristics prefer the strong answer over the weak one, over every Q/strong/weak triple in the manuscript?
+"""Chapter 29 offline baseline (no model, no API): how often do four surface heuristics prefer the strong answer over the weak one, over every Q/strong/weak triple in the manuscript?
 Also the truncated condition (strong cut to its first sentence)."""
 import statistics as st
 from pathlib import Path

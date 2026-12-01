@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ch23 lab (38th run). REAL calls. Does the position of the one useful passage in a 12-passage context change accuracy? That decides whether a reranker (which moves the best passage first) is worth paying for.
+"""Ch16 lab. REAL calls. Does the position of the one useful passage in a 12-passage context change accuracy? That decides whether a reranker (which moves the best passage first) is worth paying for.
 10 questions x 3 gold positions (1, 6, 12) x 2 models = 60 calls. Passages are invented near-duplicate clauses about 12 plans; the question names one plan. Full replies stored. Key from env only."""
 import os, sys, json, random
 from pathlib import Path

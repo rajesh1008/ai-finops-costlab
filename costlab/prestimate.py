@@ -1,4 +1,4 @@
-"""Chapter 39: a pull-request cost estimator and its checks. Estimates are per call, in dollars, from the dated placeholder price table."""
+"""Chapter 24: a pull-request cost estimator and its checks. Estimates are per call, in dollars, from the dated placeholder price table."""
 from costlab.prices import PLACEHOLDER_USD_PER_MTIOK as P
 
 

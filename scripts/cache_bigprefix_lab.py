@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ch18 lab (52nd run). REAL calls. Does the stagger result hold with a ~30,000-token cached prefix?
+"""Ch12 lab. REAL calls. Does the stagger result hold with a ~30,000-token cached prefix?
 Four calls share the prefix and start gap seconds apart (gaps 0, 0.2, 1, 3; 2 repeats each, own nonce, max_tokens 8).
 Cost from the usage fields. Model claude-haiku-4-5-20251001. Key from env only, never printed."""
 import os, sys, json, time, random, threading

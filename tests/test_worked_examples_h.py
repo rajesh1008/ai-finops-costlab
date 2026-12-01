@@ -1,6 +1,6 @@
 import sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "scripts"))
-import ch44_run_sims as s
+import worked_examples_h as s
 
 def test_session_input_matches_measured_run():
     assert s.session_input(57, 117, 12) == 8406          # measured mean 8,411.3

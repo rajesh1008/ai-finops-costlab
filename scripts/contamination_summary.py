@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 22: summary of the contamination lab plus CCRM arithmetic. No API."""
+"""Chapter 15: summary of the contamination lab plus CCRM arithmetic. No API."""
 import json
 from pathlib import Path
 from costlab.retries import ccrm_success, clean_success, fit_p1, cost_per_success, simulate, expected_attempts

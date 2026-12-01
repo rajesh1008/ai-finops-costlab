@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 26 lab (budget policies on dependent lookups). REAL calls, claude-haiku-4-5. Each SYNTHETIC clause ends with 'If unresolved, escalate per clause J' (J = (i*37+11) % 160 + 1).
+"""Chapter 18 lab (budget policies on dependent lookups). REAL calls, claude-haiku-4-5. Each SYNTHETIC clause ends with 'If unresolved, escalate per clause J' (J = (i*37+11) % 160 + 1).
 Question: start at clause S, follow the escalation H times, and report the FS reference of the clause you land on. H in {1, 3, 5, 8}. The agent cannot batch searches because each
 query depends on the previous result. Tools: search(query) top 3 by BM25, submit(references). Step cap 16. H in {3, 5}, 20 questions each, 2 repeats, three policies (none, hard cost cap, budget-aware with cap) = 240 runs. Cap $0.012 at haiku-4-5 placeholder rates ($1/$5 per M). Never prints the key."""
 import os, sys, json, time

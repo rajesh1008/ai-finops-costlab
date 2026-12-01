@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 31: summary of portability-lab (real calls) with the arithmetic of what each contract costs on each model. Placeholder rates."""
+"""Chapter 20: summary of portability-lab (real calls) with the arithmetic of what each contract costs on each model. Placeholder rates."""
 import json, statistics
 from pathlib import Path
 from costlab.estimate import estimate_usd

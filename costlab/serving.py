@@ -1,4 +1,4 @@
-"""Chapter 20: serving-mode arithmetic. Batch factor 0.5 from the vendor page (opened 10 Nov 2026). Self-host numbers are ASSUMED inputs."""
+"""Chapter 14: serving-mode arithmetic. Batch factor 0.5 from the vendor page (opened 10 Nov 2026). Self-host numbers are ASSUMED inputs."""
 
 def batch_cost(sync_usd, share_batchable, factor=0.5):
     """Blended cost when `share_batchable` of the spend can move to a batch at `factor` of the price."""

@@ -1,4 +1,4 @@
-"""Outcome contracts (Chapter 4) and cost per outcome under two denominators.
+"""Outcome contracts (Chapter 3) and cost per outcome under two denominators.
 
 An outcome contract is a signed definition. It is data, so a missing field is a failed check
 and not a matter of opinion. The measurement helpers take counts the caller supplies; nothing

@@ -1,4 +1,4 @@
-"""Chapter 41: an AI FinOps maturity rubric that asks for artefacts, a scorer with a no-skipping rule, and 48 SYNTHETIC evidence statements with AUTHOR-ASSIGNED level labels
+"""Chapter 25: an AI FinOps maturity rubric that asks for artefacts, a scorer with a no-skipping rule, and 48 SYNTHETIC evidence statements with AUTHOR-ASSIGNED level labels
 (8 capabilities x 6: a plain crawl, a plain walk, a plain run, and three decoys that sound more mature than their evidence). Levels: 0 crawl, 1 walk, 2 run (the FinOps Foundation's crawl, walk, run vocabulary).
 The rubric is my construction, mapped to book chapters; it is not the Foundation's assessment."""
 LEVELS = ["crawl", "walk", "run"]
@@ -108,7 +108,7 @@ S["governance"] = [
 ]
 STATEMENTS = [{"cap": c, "text": t, "true": lv, "kind": k} for c in CAPS for (t, lv, k) in S[c]]
 
-# Seat-heavy variants (Ch41, second setting): artefacts for spend that arrives as seats, add-ons and credits.
+# Seat-heavy variants (Ch25, second setting): artefacts for spend that arrives as seats, add-ons and credits.
 SEAT_ARTEFACT = {
     "metering":   ["", "seat inventory with owner and last-used date from the vendor admin report", "seats and add-on lines reconciled to the invoice monthly; credits drawn against the contract tracked"],
     "allocation": ["", "each seat mapped to a cost centre", "cost centre figures reconciled to the invoice; unassigned and inactive seats owned and aged"],

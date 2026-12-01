@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 35 lab, REAL calls. The model change that saved money: 120 SYNTHETIC handbook questions (seed 351, templates A, B, C), top-3 BM25 clauses pasted in, a strict-JSON contract
+"""Chapter 22 lab, REAL calls. The model change that saved money: 120 SYNTHETIC handbook questions (seed 351, templates A, B, C), top-3 BM25 clauses pasted in, a strict-JSON contract
 (ref and days, null for both when the clauses do not hold the answer), K=3 samples per question per arm. Arms:
   A   claude-haiku-4-5-20251001, max_tokens 200 (the incumbent and its production config)
   B0  claude-haiku-5-5, max_tokens 200, default thinking (the config left unchanged by the swap)

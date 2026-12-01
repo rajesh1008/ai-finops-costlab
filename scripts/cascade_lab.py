@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 17 lab. REAL calls. 30 SYNTHETIC billing word problems (seed 17), three models, no thinking, default temperature.
+"""Chapter 11 lab. REAL calls. 30 SYNTHETIC billing word problems (seed 17), three models, no thinking, default temperature.
 Haiku 4.5 x2 samples, Haiku 5.5 x2, Sonnet 4.6 x1. Policies are then evaluated over the recorded answers at the vendor page rates
 (opened 10 Nov 2026). Never prints the key."""
 import os, sys, json, time

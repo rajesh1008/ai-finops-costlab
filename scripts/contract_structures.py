@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 30: three contract structures against three Fieldstone scenarios. SYNTHETIC path ($180,000 a month at month 1 of the contract, 6 percent monthly growth), ASSUMED discounts and floors.
+"""Chapter 20: three contract structures against three Fieldstone scenarios. SYNTHETIC path ($180,000 a month at month 1 of the contract, 6 percent monthly growth), ASSUMED discounts and floors.
 The 5.99x per-task price move is measured (tokenizer_summary.py); everything else is an assumption of mine and no vendor has offered these terms.
 S1 pay as you go at list. S2 12-month full-period commit, 15 percent discount, commit 90 percent of the forecast discounted spend, no protection, counts old-model spend only (failure injection shown separately).
 S3 12-month, 12 percent discount, commit 70 percent of forecast discounted spend, commit stated in work and scaled when list price per task falls, quarterly ramp 10/20/30/40 percent."""

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 12: margin by customer under flat seat, seat with allowance, and per-task pricing. SYNTHETIC. No API."""
+"""Chapter 8: margin by customer under flat seat, seat with allowance, and per-task pricing. SYNTHETIC. No API."""
 import sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 from costlab.margin import *

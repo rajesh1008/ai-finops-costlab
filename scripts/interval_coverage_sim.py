@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 45 follow-up (nineteenth run), OFFLINE SIMULATION, no API calls. Question: a team measures n runs of an agent task, builds a 90 percent interval for the NEXT run's cost, and the cost per run
+"""Chapter 27 follow-up, OFFLINE SIMULATION, no API calls. Question: a team measures n runs of an agent task, builds a 90 percent interval for the NEXT run's cost, and the cost per run
 is lognormal with a geometric standard deviation (GSD) of 1.34 (the median figure for repeats of one task reported in arXiv 2608.25399, seen as an excerpt; used here only as an ASSUMED spread).
 Three interval rules built from the n observed costs: (a) naive normal on the raw costs, mean +- 1.645 s; (b) the same on logs, back-transformed; (c) a prediction interval on logs with the t quantile and sqrt(1+1/n).
 60,000 simulated futures per cell, seed 11. Reports empirical coverage of the next run and mean width as a ratio of the true median. Also reports the 95th-percentile-to-median ratio at GSD 1.34 and 2.0."""

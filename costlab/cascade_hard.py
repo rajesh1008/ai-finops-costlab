@@ -1,4 +1,4 @@
-"""Chapter 17 follow-up (nineteenth run): a HARDER synthetic billing problem (discount, prorated refund for unused months, tax), exact answers, and a safe evaluator for the 'write an expression, let the harness compute' arm.
+"""Chapter 11 follow-up: a HARDER synthetic billing problem (discount, prorated refund for unused months, tax), exact answers, and a safe evaluator for the 'write an expression, let the harness compute' arm.
 All problems are SYNTHETIC and author-generated. Reuses correct/agree/final_number from costlab.cascade."""
 import random, ast, operator
 from costlab.cascade import correct, agree, final_number  # noqa: F401

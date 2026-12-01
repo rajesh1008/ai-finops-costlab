@@ -1,4 +1,4 @@
-"""Arithmetic behind the forty-third run's added sections. All inputs are invented, labelled in the book."""
+"""Arithmetic behind worked examples. All inputs are invented, labelled in the book."""
 import json
 
 def ladder_expected(p_ok, costs):
@@ -40,25 +40,25 @@ def dread_rate(base, mult, n):
 
 if __name__ == "__main__":
     out = {}
-    # Ch27: three-rung ladder, invented
+    # Ch18: three-rung ladder, invented
     out["ch27_a"] = ladder_expected([0.97, 0.90, 1.0], [0.0120, 0.0030, 0.0000])
     out["ch27_b"] = ladder_expected([0.97, 0.90, 0.60, 1.0], [0.0120, 0.0030, 0.0004, 0.0])
     out["ch27_retry"] = ladder_expected([0.97, 0.97, 0.90, 1.0], [0.0120, 0.0120, 0.0030, 0.0])
-    # Ch28
+    # Ch19
     out["ch28"] = shadow_cache(28000, 6000, 1.00)
     out["ch28_gap"] = shadow_cache(28000, 6000, 1.00, ttl_gap_ok=False)
-    # Ch29
+    # Ch19
     out["ch29"] = judge_sample_cost(80000, 0.05, 0.0021, 0.01, 30)
     out["ch29b"] = judge_sample_cost(80000, 0.01, 0.0021, 0.01, 30)
-    # Ch31
+    # Ch20
     out["ch31"] = [commit_breakeven(1.0, 0.20, u) for u in (1.0, 0.9, 0.8, 0.75)]
-    # Ch32
+    # Ch21
     out["ch32"] = policy_eval(200000, 3, 900, 14000)
-    # Ch37
+    # Ch23
     out["ch37"] = team_breakeven(180000, 0.05, 3_000_000)
     out["ch37b"] = team_breakeven(180000, 0.05, 1_200_000)
-    # Ch38
+    # Ch24
     out["ch38"] = tco(240000, 90000, 84000, 30000)
-    # Ch39
+    # Ch24
     out["ch39"] = [dread_rate(0.02, 1, n) for n in (1, 5, 10, 20)]
     print(json.dumps(out, indent=1))

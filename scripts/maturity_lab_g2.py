@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 41 FOLLOW-UP lab (nineteenth run), REAL calls. Prompt G2 only: the gated prompt with a reworded no-skipping rule, written AFTER the first result showed haiku-5-5 reading the original strictly. 48 x 2 models = 96 calls. Original text: Chapter 41 lab, REAL calls. 48 SYNTHETIC evidence statements (8 capabilities x 6, author-assigned levels, three of the six per capability are decoys) are judged by two models under two prompts:
+"""Chapter 25 FOLLOW-UP lab, REAL calls. Prompt G2 only: the gated prompt with a reworded no-skipping rule, written AFTER the first result showed haiku-5-5 reading the original strictly. 48 x 2 models = 96 calls. Original text: Chapter 25 lab, REAL calls. 48 SYNTHETIC evidence statements (8 capabilities x 6, author-assigned levels, three of the six per capability are decoys) are judged by two models under two prompts:
 F (free): 'which level is this: crawl, walk or run?'  G (gated): the same plus the rubric's artefact for each level and the rule that adjectives, plans and claims without the named artefact do not count.
 Models: claude-haiku-4-5-20251001 and claude-haiku-5-5 (thinking disabled), max_tokens 200. 48 x 2 x 2 = 192 calls. Output runs/maturity-lab-g2-2026-11-11.json."""
 import os, sys, json, time

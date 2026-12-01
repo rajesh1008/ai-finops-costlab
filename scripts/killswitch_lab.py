@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 44 lab, REAL calls. Strict-error loop (the Chapter 7 condition: the prompt demands a verified answer and the lookup tool always returns an error) under three controls:
+"""Chapter 27 lab, REAL calls. Strict-error loop (the Chapter 5 condition: the prompt demands a verified answer and the lookup tool always returns an error) under three controls:
 none (ceiling 30 steps), breaker (same call 3 times), cap ($0.02 per run, worst case reserved before each step). 8 trials per control per model (claude-haiku-4-5-20251001, claude-haiku-5-5 thinking disabled).
 Output runs/killswitch-lab-2026-11-11.json. Never prints the key."""
 import os, sys, json, time

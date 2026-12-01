@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 23: summary of the k sweep. Cost at the dated placeholder table for claude-haiku-4-5. No API."""
+"""Chapter 16: summary of the k sweep. Cost at the dated placeholder table for claude-haiku-4-5. No API."""
 import json
 from pathlib import Path
 from costlab.estimate import estimate_usd

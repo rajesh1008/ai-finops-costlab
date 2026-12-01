@@ -1,4 +1,4 @@
-"""Chapter 25: coordination-tax arithmetic and role cost splits for multi-agent runs.
+"""Chapter 17: coordination-tax arithmetic and role cost splits for multi-agent runs.
 break_even_fraction and feasible implement equations (3) and (4) of Zettl and Gosmar (arXiv 2610.37700) as stated in the paper; they are checked against the paper's Table 1 in tests."""
 def break_even_fraction(alpha, r):
     """Minimum routable fraction f* = (alpha-1)/(alpha(1-r)) for a decomposed pipeline to undercut one strong call (output-dominated cost). None if infeasible."""

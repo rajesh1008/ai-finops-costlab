@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 34: map the 1,800-record evidence ledger to FOCUS-shaped rows with costlab.focus (the Chapter 8 mapping, FOCUS 1.5 working-draft names, provisional until ratification on 3 December 2026).
+"""Chapter 22: map the 1,800-record evidence ledger to FOCUS-shaped rows with costlab.focus (the Chapter 6 mapping, FOCUS 1.5 working-draft names, provisional until ratification on 3 December 2026).
 Days are the lab's SYNTHETIC days (October 2026); the credential id is derived from the team label. Reports row counts, the token double-count check, and which pack fields have no FOCUS column and travel as x_ extensions."""
 import json
 from datetime import datetime

@@ -1,4 +1,4 @@
-"""Chapter 16: synthetic support tickets with known labels, and a keyword rule set. SYNTHETIC."""
+"""Chapter 11: synthetic support tickets with known labels, and a keyword rule set. SYNTHETIC."""
 import random, re
 
 LABELS = ["billing", "password", "shipping", "cancel", "other"]

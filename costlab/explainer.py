@@ -1,4 +1,4 @@
-"""Chapter 38: scenarios for an agent that explains a week-over-week change. SYNTHETIC; the true driver is known by construction."""
+"""Chapter 24: scenarios for an agent that explains a week-over-week change. SYNTHETIC; the true driver is known by construction."""
 import random
 from costlab.review import BASE, CALL_SCALE, unit_cost, PRODUCTS
 

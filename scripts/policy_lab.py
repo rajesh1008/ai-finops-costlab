@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 32 lab. Replays the cost policy in costlab.policy over 2,850 REAL recorded calls: the 600 calls of the Chapter 28 shadow run and the 2,250 calls of the Chapter 29 judge run (model, input tokens, output tokens, max_tokens as set in those scripts).
+"""Chapter 21 lab. Replays the cost policy in costlab.policy over 2,850 REAL recorded calls: the 600 calls of the Chapter 19 shadow run and the 2,250 calls of the Chapter 19 judge run (model, input tokens, output tokens, max_tokens as set in those scripts).
 Team and purpose tags are ASSIGNED by me (SYNTHETIC): shadow calls team=support purpose=answer; judge calls team=quality purpose=judge, ref_h5 purpose=judge_ref; 3 percent of calls (seeded) lose their purpose tag to model a missed tagging step.
 Pre-flight check: count_tokens counts (tokenizer-lab, REAL) against the billed input tokens of the same prompts. Prices are the dated placeholders; spend here is arithmetic over recorded tokens."""
 import json, random, statistics

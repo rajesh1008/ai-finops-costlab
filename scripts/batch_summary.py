@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 20: summarise the recorded batch lab (no API call). Cost = placeholder table times the batch factor 0.5 (vendor page)."""
+"""Chapter 14: summarise the recorded batch lab (no API call). Cost = placeholder table times the batch factor 0.5 (vendor page)."""
 import json, sys
 from pathlib import Path
 from costlab.estimate import estimate_usd

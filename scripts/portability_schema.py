@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 31 follow-up, REAL calls. The strict JSON contract of portability_lab.py has no way to say 'the clauses do not contain this'. Same 60 questions and prompts, JSON contract extended with an "answerable" boolean,
+"""Chapter 20 follow-up, REAL calls. The strict JSON contract of portability_lab.py has no way to say 'the clauses do not contain this'. Same 60 questions and prompts, JSON contract extended with an "answerable" boolean,
 both models, haiku-5-5 with thinking disabled and max_tokens 200 (haiku-4-5 as before). Counts: confident wrong (answerable true and wrong), honest decline (answerable false), unparsed."""
 import os, sys, json, time, re
 from concurrent.futures import ThreadPoolExecutor

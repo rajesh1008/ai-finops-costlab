@@ -1,4 +1,4 @@
-"""Chapter 26: a small in-process budget authority. Hierarchical scopes (run, user, org), reserve -> commit -> refund, enforcement modes, and a repeated-call circuit breaker.
+"""Chapter 18: a small in-process budget authority. Hierarchical scopes (run, user, org), reserve -> commit -> refund, enforcement modes, and a repeated-call circuit breaker.
 Single-process and not thread-safe by design: a production version would put the reserve step in one atomic store transaction (the source RFC says all scopes reserve or none do).
 The design follows the decision flow described in the Agent Budget Protocol RFC excerpt (reserve against all scopes, commit actual, release the unused reserve), reimplemented from that description."""
 from collections import Counter

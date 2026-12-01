@@ -1,4 +1,4 @@
-"""Chapter 34: an evidence pack as code. A ledger of cost records with a hash chain, a recomputation of cost from tokens and a dated price table, a reconciliation to invoice lines by (model, day),
+"""Chapter 22: an evidence pack as code. A ledger of cost records with a hash chain, a recomputation of cost from tokens and a dated price table, a reconciliation to invoice lines by (model, day),
 attribution coverage, a manifest with file digests, and an attribute-sampling calculator. Usage in the lab is REAL (token counts from recorded runs); tags, days and the invoice are SYNTHETIC.
 No network, no clock: every date is passed in."""
 import hashlib, json, math, random

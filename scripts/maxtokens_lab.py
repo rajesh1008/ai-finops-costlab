@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 26 lab (twenty-first run). REAL calls. A max_tokens ceiling as a blunt budget: 10 tasks, 4 ceilings, 3 repeats, 2 models.
+"""Chapter 18 lab. REAL calls. A max_tokens ceiling as a blunt budget: 10 tasks, 4 ceilings, 3 repeats, 2 models.
 Each task asks for an explanation that must end with a line 'DECISION: yes' or 'DECISION: no'. A truncated answer lacks the line. Tasks are mine. Never prints the key."""
 import os, sys, json, re
 from pathlib import Path

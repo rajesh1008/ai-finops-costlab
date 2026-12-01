@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 10 replay: 400 simulated months of 720 hours at 125 runs an hour (ASSUMED), per-run costs bootstrapped from the REAL Chapter 24 chain-lab runs.
+"""Chapter 7 replay: 400 simulated months of 720 hours at 125 runs an hour (ASSUMED), per-run costs bootstrapped from the REAL Chapter 17 chain-lab runs.
 Without an incident: false alerts per month for each rule. With an incident starting at hour 480 (day 21, midnight) in which an extra share of runs (2, 5, 10 percent) become tail-cost runs:
 hours to first alert, and extra dollars spent before it. Rules: daily trailing median +50 percent (7 days), hourly spend above 1.5x the trailing 168-hour median, and 'hot run' count (at least k runs in an hour at or above the ordinary 99th percentile cost)."""
 import json, numpy as np

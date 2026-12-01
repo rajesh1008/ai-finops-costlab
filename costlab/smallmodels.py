@@ -1,4 +1,4 @@
-"""Chapter 21: ticket-intent task, a pure-python student, and ownership break-even arithmetic. Tickets are SYNTHETIC. Build costs are ASSUMED inputs."""
+"""Chapter 14: ticket-intent task, a pure-python student, and ownership break-even arithmetic. Tickets are SYNTHETIC. Build costs are ASSUMED inputs."""
 import random, math, re
 from collections import Counter, defaultdict
 

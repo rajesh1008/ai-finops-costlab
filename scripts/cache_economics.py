@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 18 arithmetic (no API). Multipliers from the vendor page opened 10 Nov 2026; volumes ASSUMED."""
+"""Chapter 12 arithmetic (no API). Multipliers from the vendor page opened 10 Nov 2026; volumes ASSUMED."""
 from costlab.cachelab import *
 print("break-even reads: 5-minute write", breakeven_reads(W5), " 1-hour write", breakeven_reads(W1H))
 P = 1.00  # Haiku 4.5 input USD per million tokens (vendor page)

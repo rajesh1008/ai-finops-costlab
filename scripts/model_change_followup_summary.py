@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 35 follow-up summary: B3 (thinking disabled plus an object-only instruction) against B0 and B1 of the main lab, under the fence-stripping shim, with the template C breakdown. Prices are the dated placeholders."""
+"""Chapter 22 follow-up summary: B3 (thinking disabled plus an object-only instruction) against B0 and B1 of the main lab, under the fence-stripping shim, with the template C breakdown. Prices are the dated placeholders."""
 import json, statistics
 from collections import Counter
 from pathlib import Path

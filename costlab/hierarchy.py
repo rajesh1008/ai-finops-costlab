@@ -1,4 +1,4 @@
-"""Effective-dated ownership (Chapter 6).
+"""Effective-dated ownership (Chapter 4).
 
 Each row says: from this date, this cost object belongs to this team. A lookup takes the date of
 the spend, never today's date, so a reorganisation changes the future and leaves history alone.

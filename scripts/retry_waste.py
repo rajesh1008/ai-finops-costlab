@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 7: retry waste, tool registry overhead, human wait. SYNTHETIC and ASSUMED inputs; arithmetic only, no API."""
+"""Chapter 5: retry waste, tool registry overhead, human wait. SYNTHETIC and ASSUMED inputs; arithmetic only, no API."""
 import sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 from costlab.waste import simulate_retries, tool_overhead, human_wait_cost

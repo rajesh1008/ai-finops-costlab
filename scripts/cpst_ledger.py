@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 11: cost per successful task under three accounting choices, and the retry-cap sweep. SYNTHETIC. No API."""
+"""Chapter 8: cost per successful task under three accounting choices, and the retry-cap sweep. SYNTHETIC. No API."""
 import sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 from costlab.cpst import simulate, report, by_kind

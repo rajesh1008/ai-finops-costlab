@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 38 lab, offline. (1) Rounding: REAL token counts from the Chapter 34 ledger, priced exactly and then with a spreadsheet's habit of rounding each row. (2) Three meter sources over one SYNTHETIC month with known truth."""
+"""Chapter 24 lab, offline. (1) Rounding: REAL token counts from the Chapter 22 ledger, priced exactly and then with a spreadsheet's habit of rounding each row. (2) Three meter sources over one SYNTHETIC month with known truth."""
 import json, random, statistics
 from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
@@ -20,7 +20,7 @@ def main():
         for r, x in zip(recs, exact):
             t = r.get("team") or "(untagged)"; rr = float(Decimal(str(x)).quantize(Decimal(1).scaleb(-dp), rounding=ROUND_HALF_UP)); a = err.setdefault(t, [0, 0]); a[0] += x; a[1] += rr
         print(f"\nUnscaled, rows rounded to {dp} decimals, by team: " + "; ".join(f"{t} {v[1]/v[0]*100-100:+.1f}%" for t, v in sorted(err.items())))
-    # (2) three meter sources on the Chapter 36 synthetic month
+    # (2) three meter sources on the Chapter 23 synthetic month
     teams = ["support-agent", "handbook", "extraction", "search", "reports", "sales-email", "platform-evals"]
     spend = dict(zip(teams, [52000, 21000, 33000, 61000, 18000, 6500, 24000])); total = sum(spend.values())
     keys = {"support-agent": "key-a", "handbook": "key-a", "extraction": "key-b", "search": "key-b", "reports": "key-b", "sales-email": "key-c", "platform-evals": "key-c"}

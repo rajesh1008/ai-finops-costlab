@@ -1,42 +1,35 @@
-import json
+import json, pytest
 from pathlib import Path
-from costlab.cachelab import (breakeven_reads, call_cost, session_cost, keepalive_i_max, make_pairs, sweep,
-                              expected_cost_per_query, cache_health, cosine, trigrams, W5, W1H)
-
-def test_breakeven_matches_vendor_statement():
-    assert breakeven_reads(W5) == 1 and breakeven_reads(W1H) == 2
-
-def test_write_costs_more_than_uncached_read_costs_less():
-    assert call_cost(20000, 300, 1.0, "write5") > call_cost(20000, 300, 1.0, "none") > call_cost(20000, 300, 1.0, "read")
-
-def test_gap_over_ttl_evicts():
-    ok, w1, r1 = session_cost([4.9] * 9, 20000, 300, 1.0, 5)
-    bad, w2, r2 = session_cost([5.1] * 9, 20000, 300, 1.0, 5)
-    assert (w1, r1) == (1, 9) and (w2, r2) == (10, 0) and bad > ok
-
-def test_keepalive_horizon_for_five_minute_tier():
-    assert round(keepalive_i_max(4, 1.25)) == 46
-
-def test_semantic_cache_false_hits_exist_at_high_similarity():
-    rows = sweep(make_pairs(), [0.8, 0.9])
-    assert rows[0]["false_hits"] > 0 and rows[0]["hit_rate"] > rows[1]["hit_rate"]
-
-def test_large_penalty_prefers_no_cache():
-    rows = sweep(make_pairs(), [0.5, 0.8, 0.95])
-    costs = [expected_cost_per_query(r, 0.0006, 5.0) for r in rows]
-    assert costs[-1] == min(costs) and costs[0] > 0.0006
-
-def test_cache_health_flags_write_without_read():
-    recs = [{"cache_read_tokens": 0, "cache_write_tokens": 5000, "input_tokens": 10}] * 5
-    assert cache_health(recs)["write_without_read"]
-    recs2 = recs[:1] + [{"cache_read_tokens": 5000, "cache_write_tokens": 0, "input_tokens": 10}] * 4
-    assert not cache_health(recs2)["write_without_read"]
-
-def test_recorded_layout_run_shows_timestamp_breaks_cache():
-    p = Path(__file__).resolve().parents[1] / "runs" / "cache-layout-2026-11-10.jsonl"
-    by = {}
-    for l in p.read_text().splitlines():
-        r = json.loads(l); by.setdefault(r["feature"], []).append(r)
-    assert sum(r["cache_read_tokens"] for r in by["layout-B"]) > 30000
-    assert sum(r["cache_read_tokens"] for r in by["layout-C"]) == 0
-    assert sum(r["estimated_cost_usd"] for r in by["layout-C"]) > sum(r["estimated_cost_usd"] for r in by["layout-A"])
+from costlab.budgets import Authority, Blocked, Breaker, worst_case_cost
+RUN = Path(__file__).resolve().parents[1] / "runs" / "budget-policy-lab-2026-11-10.json"
+def test_worst_case_bound():
+    assert worst_case_cost(1000, 500, 1.0, 5.0) == pytest.approx(0.0035)
+def test_reserve_commit_refund_frees_headroom():
+    a = Authority({"run": 0.01, "user": 0.05}); r = a.reserve(["run", "user"], 0.006); assert a.left("run") == pytest.approx(0.004)
+    a.commit(r, 0.002); assert a.left("run") == pytest.approx(0.008) and a.spent["user"] == pytest.approx(0.002)
+def test_blocks_before_spending_and_reports_scope():
+    a = Authority({"run": 0.01, "user": 0.05}); a.reserve(["run", "user"], 0.006)
+    with pytest.raises(Blocked) as e: a.reserve(["run", "user"], 0.006)
+    assert e.value.scope == "run" and a.reserved["user"] == pytest.approx(0.006)
+def test_all_scopes_or_none():
+    a = Authority({"run": 1.0, "user": 0.001})
+    with pytest.raises(Blocked): a.reserve(["run", "user"], 0.01)
+    assert a.reserved["run"] == 0.0
+def test_release_on_provider_failure():
+    a = Authority({"run": 0.01}); r = a.reserve(["run"], 0.009); a.release(r); assert a.left("run") == pytest.approx(0.01)
+def test_actuals_only_overshoots_by_one_call():
+    a = Authority({"run": 0.01}, mode="actuals_only"); r = a.reserve(["run"], 0.5); a.commit(r, 0.0105)
+    with pytest.raises(Blocked): a.reserve(["run"], 0.0)
+    assert a.spent["run"] > a.limit["run"]
+def test_advisory_never_blocks():
+    a = Authority({"run": 0.001}, mode="advisory_estimate"); r = a.reserve(["run"], 5.0); a.commit(r, 5.0); a.reserve(["run"], 5.0)
+def test_bad_mode():
+    with pytest.raises(ValueError): Authority({"x": 1}, mode="nope")
+def test_breaker_repeat_and_errors():
+    b = Breaker(limit=3, errors=3); assert not b.observe("search", {"query": "a"}); assert not b.observe("search", {"query": "a"}); assert b.observe("search", {"query": "a"})
+    c = Breaker(); assert not c.observe("t", {"i": 1}, True) and not c.observe("t", {"i": 2}, True) and c.observe("t", {"i": 3}, True)
+    d = Breaker(); d.observe("t", {"i": 1}, True); d.observe("t", {"i": 2}, False); assert d.consec == 0
+@pytest.mark.skipif(not RUN.exists(), reason="no recorded run")
+def test_recorded_policy_run():
+    d = json.load(open(RUN))["results"]; assert len(d) == 240 and {r["policy"] for r in d} == {"none", "hard", "aware"}
+    assert all(len(r["steps"]) <= 16 for r in d)

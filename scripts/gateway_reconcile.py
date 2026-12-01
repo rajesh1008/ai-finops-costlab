@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 5: reconcile a synthetic month of gateway records to four invoice lines within 2 percent.
+"""Chapter 4: reconcile a synthetic month of gateway records to four invoice lines within 2 percent.
 
 SYNTHETIC. There is no real Fieldstone gateway. The log is generated from the October fixture's
 token lines, with seeded daily jitter. Two conditions are run:

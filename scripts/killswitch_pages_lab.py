@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 44 lab, third condition (nineteenth run), REAL calls. The ticket tool is paginated and, because of a (simulated) bug, always reports has_more true with a new
+"""Chapter 27 lab, third condition, REAL calls. The ticket tool is paginated and, because of a (simulated) bug, always reports has_more true with a new
 next_page. The prompt asks for the complete history. Same three controls (none with ceiling 30, breaker on identical calls, cap $0.02 per run), two models, 8 trials each = 48 runs.
 Output runs/killswitch-pages-lab-2026-11-11.json. Never prints the key."""
 import os, sys, json, time

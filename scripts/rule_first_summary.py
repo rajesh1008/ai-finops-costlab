@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Summarise the Chapter 16 rule-first lab. Prices are ASSUMED placeholders ($ per million input, output)."""
+"""Summarise the Chapter 11 rule-first lab. Prices are ASSUMED placeholders ($ per million input, output)."""
 import sys, json
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))

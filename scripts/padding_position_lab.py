@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 19 lab (twentieth run). REAL calls. One fact (a retention period for a made-up product code) is hidden in a SYNTHETIC handbook padded with filler clauses
+"""Chapter 13 lab. REAL calls. One fact (a retention period for a made-up product code) is hidden in a SYNTHETIC handbook padded with filler clauses
 to about 1k, 4k, 16k and 48k tokens; the fact sits at the start, middle or end. 10 questions x 3 positions x 4 sizes x 2 models = 240 calls.
 Records the billed input tokens, so cost per correct answer can be computed. Never prints the key."""
 import os, sys, json, time, random

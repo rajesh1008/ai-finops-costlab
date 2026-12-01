@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 17: evaluate routing/cascade policies over the answers recorded by cascade_lab.py. No API calls. Rates from costlab.prices
+"""Chapter 11: evaluate routing/cascade policies over the answers recorded by cascade_lab.py. No API calls. Rates from costlab.prices
 (vendor page, 10 Nov 2026). Cost of each answer = its own measured tokens at its model's rate."""
 import json
 from pathlib import Path

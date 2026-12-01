@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 16 lab. Real calls, Haiku 4.5, on 100 SYNTHETIC tickets with known labels (seed 16).
+"""Chapter 11 lab. Real calls, Haiku 4.5, on 100 SYNTHETIC tickets with known labels (seed 16).
 Designs: A rules only; B model for every ticket; C rules first, model only when no rule fires.
 Never prints the key."""
 import os, sys, json

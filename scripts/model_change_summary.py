@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 35 summary of runs/model-change-lab-2026-11-11.json: outcome classes per arm, cost per call and per good outcome, item-level flips, break-even failure cost, canary replay.
+"""Chapter 22 summary of runs/model-change-lab-2026-11-11.json: outcome classes per arm, cost per call and per good outcome, item-level flips, break-even failure cost, canary replay.
 Failure cost, monthly volume and the canary alpha are ASSUMED. Prices are the dated placeholders in costlab/prices.py."""
 import json, statistics, math
 from pathlib import Path

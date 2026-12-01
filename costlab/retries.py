@@ -1,4 +1,4 @@
-"""Chapter 22: restart models and loop signals. CCRM formulas follow arXiv 2605.08563 (opened 10 Nov 2026). Lab inputs are SYNTHETIC."""
+"""Chapter 15: restart models and loop signals. CCRM formulas follow arXiv 2605.08563 (opened 10 Nov 2026). Lab inputs are SYNTHETIC."""
 import math, random
 
 def ccrm_success(p0, p1, k):

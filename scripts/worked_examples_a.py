@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Offline arithmetic and simulations for the thirty-fifth run sections (Ch7, 15, 31, 38, 43, 44). Every input is invented and labelled so in the text. No API calls."""
+"""Offline arithmetic and simulations for worked examples (Ch5, 10, 20, 24, 26, 27). Every input is invented and labelled so in the text. No API calls."""
 import random, math
-def ch07(seed=7):
+def ch05(seed=7):
     r = random.Random(seed)
     # 400 users, each opens a conversation, then returns after a gap drawn from a mixture: quick follow-ups, same-day returns, next-day returns
     events = []
@@ -19,37 +19,37 @@ def ch07(seed=7):
             last[u] = t
         out[th] = sessions
     return len(events), out
-def ch15():
+def ch10():
     rows = []
     for r_ in (2000, 4000, 7843, 8000, 12000):
         hybrid = 4000 + 0.99 * r_; pure = 1.5 * r_
         rows.append((r_, round(hybrid), round(pure), round(hybrid / r_, 2)))
     return rows
-def ch31():
+def ch20_b():
     calls = 1200 * 120; prefix = 5000; fresh = 330
     full_read = calls * (fresh + prefix * 0.1) * 1e-6
     windows = 120 // 5; prefixes = 6
     cold_extra = windows * prefixes * prefix * (1.25 - 0.1) * 1e-6
     return calls, round(full_read, 2), windows * prefixes, round(cold_extra, 2)
-def ch38():
+def ch24():
     rows = []
     for spend in (0.5e6, 1e6, 3e6, 6e6, 12e6):
         buy = max(2000, 0.01 * spend); build = 30000
         rows.append((int(spend), round(buy), build))
     return rows, 30000 / 0.01
-def ch43():
+def ch26():
     a, b = 412000, 380000
     return round(a / 31), round(b / 28), round((b / 28) / (a / 31) - 1, 4), round(b / a - 1, 4)
-def ch44():
+def ch27():
     out = []
     for p in (0.015, 0.005, 0.001):
         runs = 4000; pages = runs * p
         out.append((p, pages, pages * 10 / 60))
     return out
 if __name__ == "__main__":
-    print("ch07", ch07()); print("ch15", ch15()); print("ch31", ch31()); print("ch38", ch38()); print("ch43", ch43()); print("ch44", ch44())
+    print("ch05", ch05()); print("ch10", ch10()); print("ch20_b", ch20_b()); print("ch24", ch24()); print("ch26", ch26()); print("ch27", ch27())
 
-def ch30():
+def ch20():
     usage = [30, 34, 38, 41, 44, 46, 48, 50, 51, 52, 52, 53]  # $ thousands a month, invented ramp
     commit = 45  # $ thousand a month, committed
     paid = sum(max(u, commit) for u in usage); used = sum(usage)

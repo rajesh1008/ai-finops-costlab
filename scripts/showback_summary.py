@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 36 summary: allocation of the REAL shared-cache run under four rules, the selfish-choice check, a scaled day, and a MODELLED quarter (all inputs below ASSUMED)."""
+"""Chapter 23 summary: allocation of the REAL shared-cache run under four rules, the selfish-choice check, a scaled day, and a MODELLED quarter (all inputs below ASSUMED)."""
 import json, random, statistics
 from pathlib import Path
 from costlab.showback import *

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 19: summarise the two real labs from their recorded logs (no API)."""
+"""Chapter 13: summarise the two real labs from their recorded logs (no API)."""
 import json
 from pathlib import Path
 from collections import defaultdict

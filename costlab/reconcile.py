@@ -1,4 +1,4 @@
-"""Reconcile a gateway log (the meter) to invoice lines within a stated tolerance (Chapter 5)."""
+"""Reconcile a gateway log (the meter) to invoice lines within a stated tolerance (Chapter 4)."""
 from dataclasses import dataclass
 
 

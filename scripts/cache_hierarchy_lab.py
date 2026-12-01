@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 18 lab. REAL calls. The cache prefix order is tools, then system, then messages. Which edits break which read? Per model: warm (tools T1 + system S1, breakpoints on the last tool and the system block), then (a) same again, (b) system changed only, (c) one tool description changed, (d) user turn changed only, each preceded by a re-warm of the base so the cells are independent. Tool and system text are synthetic, salted per run, about 2,500 words each part. Reports input, cache write, cache read tokens per call."""
+"""Chapter 12 lab. REAL calls. The cache prefix order is tools, then system, then messages. Which edits break which read? Per model: warm (tools T1 + system S1, breakpoints on the last tool and the system block), then (a) same again, (b) system changed only, (c) one tool description changed, (d) user turn changed only, each preceded by a re-warm of the base so the cells are independent. Tool and system text are synthetic, salted per run, about 2,500 words each part. Reports input, cache write, cache read tokens per call."""
 import os, sys, json, random, time
 from pathlib import Path
 MODELS = ["claude-haiku-4-5-20251001", "claude-haiku-5-5"]

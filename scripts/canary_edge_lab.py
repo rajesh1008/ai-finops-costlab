@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 48 follow-up lab (eighteenth run), REAL calls. Locates the cache minimum by sweeping prefix size.
+"""Chapter 30 follow-up lab, REAL calls. Locates the cache minimum by sweeping prefix size.
 claude-haiku-4-5: 8 sizes between about 3,900 and 5,100 tokens. claude-haiku-5-5 (thinking disabled): 9 sizes between about 100 and 1,800 tokens.
 Each size is called twice with cache_control on the system block; a unique salt per run keeps earlier runs from being read. Output runs/canary-edge-lab-2026-11-11.json. Never prints the key."""
 import os, sys, json, time, uuid

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Chapter 19 lab. REAL calls to claude-haiku-5-5 on 30 SYNTHETIC billing problems (seed 17, from Chapter 17).
-Three answer-format instructions. Loose correctness check as in Chapter 17. Never prints the key."""
+"""Chapter 13 lab. REAL calls to claude-haiku-5-5 on 30 SYNTHETIC billing problems (seed 17, from Chapter 11).
+Three answer-format instructions. Loose correctness check as in Chapter 11. Never prints the key."""
 import os, sys, json, time
 from pathlib import Path
 from anthropic import Anthropic

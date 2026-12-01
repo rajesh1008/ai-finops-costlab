@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 42 summary: reads runs/firstmeter-lab-2026-11-11.json, prints accuracy, spend-weighted misattribution, unknown share, confusion, classifier cost, plus composed arithmetic."""
+"""Chapter 26 summary: reads runs/firstmeter-lab-2026-11-11.json, prints accuracy, spend-weighted misattribution, unknown share, confusion, classifier cost, plus composed arithmetic."""
 import json
 from pathlib import Path
 from costlab.firstmeter import parse_label, score, confusion, coverage_trajectory, residual, first_honest_number, NAMES

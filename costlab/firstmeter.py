@@ -1,4 +1,4 @@
-"""Chapter 42: the first quarter. SYNTHETIC untagged requests for four Fieldstone features, a label parser, spend-weighted scoring,
+"""Chapter 26: the first quarter. SYNTHETIC untagged requests for four Fieldstone features, a label parser, spend-weighted scoring,
 a weekly coverage trajectory and an invoice residual calculation. All traffic is synthetic and author-written; feature mix, token weights and
 prices are ASSUMED."""
 import random, json, re

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 45 summary of runs/forecast-variance-lab-2026-11-11.json: per-call output variation, interval coverage from a short history, volume-rate decomposition."""
+"""Chapter 27 summary of runs/forecast-variance-lab-2026-11-11.json: per-call output variation, interval coverage from a short history, volume-rate decomposition."""
 import json, statistics as st
 from pathlib import Path
 from collections import defaultdict

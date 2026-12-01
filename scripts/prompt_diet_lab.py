@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 19 lab. REAL calls to claude-haiku-4-5 on 60 SYNTHETIC tickets (seed 16, Chapter 16 generator, hard share 0.3).
+"""Chapter 13 lab. REAL calls to claude-haiku-4-5 on 60 SYNTHETIC tickets (seed 16, Chapter 11 generator, hard share 0.3).
 Same instruction, three system prompts: lean (about 40 tokens), +800 tokens of irrelevant house rules, +3,000 tokens. No caching.
 Never prints the key."""
 import os, sys, json, time

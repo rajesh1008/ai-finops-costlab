@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 47 second follow-up lab (nineteenth run, cross-model), REAL calls. The same 40 triples as interview_grade_lab.py (seed 11).
+"""Chapter 29 second follow-up lab (cross-model), REAL calls. The same 40 triples as interview_grade_lab.py (seed 11).
 Stage 1: claude-haiku-5-5 (thinking disabled) WRITES a plausible weak answer for each question: about the same length as the strong answer, same vocabulary, confident, one specific flaw a real candidate might have.
 Stage 2: pairwise grading, strong against the generated weak answer, both orders, both models (thinking disabled on haiku-5-5). 40 + 160 calls. Output runs/interview-plausible-h55gen-lab-2026-11-11.json. Never prints the key."""
 import os, sys, json, time

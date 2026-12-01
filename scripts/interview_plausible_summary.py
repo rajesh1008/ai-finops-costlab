@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ch47 summary for both plausible-weak-answer runs (h45-written, eighteenth run; h55-written, nineteenth run). Offline. Picks of the strong answer by grader, per generator."""
+"""Ch29 summary for both plausible-weak-answer runs (h45-written, eighteenth run; h55-written, nineteenth run). Offline. Picks of the strong answer by grader, per generator."""
 import json, statistics as st
 from pathlib import Path
 R = Path(__file__).resolve().parents[1] / "runs"; lines = []

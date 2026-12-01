@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 46 follow-up (nineteenth run), REAL calls plus an offline matcher. Six CANDIDATE vignettes (costlab/antipatterns_extra.py) are shown, with the thirty names and controls, to claude-haiku-4-5 and
+"""Chapter 28 follow-up, REAL calls plus an offline matcher. Six CANDIDATE vignettes (costlab/antipatterns_extra.py) are shown, with the thirty names and controls, to claude-haiku-4-5 and
 claude-haiku-5-5 (thinking disabled), five repeats each, 60 calls. The model must pick one of A01..A30 or answer NONE if the vignette is not covered. Also prints the offline tf-idf nearest neighbour among the 30.
 Output runs/antipattern-extra-lab-2026-11-11.json. Never prints the key."""
 import os, sys, json, time, re

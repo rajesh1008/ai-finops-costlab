@@ -1,4 +1,4 @@
-"""Chapter 44: controls on a runaway agent loop, and the time-to-stop arithmetic of a night incident.
+"""Chapter 27: controls on a runaway agent loop, and the time-to-stop arithmetic of a night incident.
 `run_loop` is client-agnostic: `step(history)` returns (input_tokens, output_tokens, tool_call or None, text). The tool always fails (the lab's strict-error condition).
 Controls: none (only the lab's hard step ceiling), breaker (same call repeated `limit` times), cap (dollar cap per run, worst-case reserved before each step via budgets.Authority)."""
 from costlab.budgets import Authority, Blocked, Breaker, worst_case_cost

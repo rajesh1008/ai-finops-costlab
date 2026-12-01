@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 18 lab. REAL calls. Does a prefix below the documented minimum cacheable length really get processed without caching and without an error? One call per prefix size per model, cache_control on the whole system block, max_tokens 5. The filler is synthetic clause text, salted so no two calls share a cache. Reports the actual prompt size (input + cache write + cache read) and whether a cache write happened."""
+"""Chapter 12 lab. REAL calls. Does a prefix below the documented minimum cacheable length really get processed without caching and without an error? One call per prefix size per model, cache_control on the whole system block, max_tokens 5. The filler is synthetic clause text, salted so no two calls share a cache. Reports the actual prompt size (input + cache write + cache read) and whether a cache write happened."""
 import os, sys, json, random, time
 from pathlib import Path
 MODELS = ["claude-haiku-4-5-20251001", "claude-haiku-5-5"]

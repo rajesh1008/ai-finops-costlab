@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 8: upgrade the real lab records to Cost Record v2, map them to FOCUS 1.5-shaped rows,
+"""Chapter 6: upgrade the real lab records to Cost Record v2, map them to FOCUS 1.5-shaped rows,
 then run two failure injections (silent rename; double-counted cache tokens). No API calls."""
 import json
 from pathlib import Path

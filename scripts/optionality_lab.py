@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 31: break-even spend for keeping a second vendor warm. ASSUMED standing costs and probabilities. The standing cost of the parity suite itself is measured from the portability lab (real calls): see portability_summary.py."""
+"""Chapter 20: break-even spend for keeping a second vendor warm. ASSUMED standing costs and probabilities. The standing cost of the parity suite itself is measured from the portability lab (real calls): see portability_summary.py."""
 import json
 from pathlib import Path
 from costlab.optionality import annual_value, breakeven_spend

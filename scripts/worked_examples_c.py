@@ -1,4 +1,4 @@
-"""38th run: arithmetic behind the new illustrative sections. All inputs are invented and labelled so in the text, except tokens 635.8 and 851.4 which come from runs/gold-position-lab-2026-11-13.jsonl."""
+"""arithmetic behind the new illustrative sections. All inputs are invented and labelled so in the text, except tokens 635.8 and 851.4 which come from runs/gold-position-lab-2026-11-13.jsonl."""
 def tokenizer_undercount(old=635.8, new=851.4):
     return {"undercount": 1 - old / new, "newer_extra": new / old - 1}
 def cascade_blend(student=0.0008, large=0.006, fallback=0.2, calls=400_000):

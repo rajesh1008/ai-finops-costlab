@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 25: arithmetic over the recorded multi-agent-lab JSON. No API. haiku-4-5 placeholder rates."""
+"""Chapter 17: arithmetic over the recorded multi-agent-lab JSON. No API. haiku-4-5 placeholder rates."""
 import json
 from pathlib import Path
 from costlab.agentrun import quantile

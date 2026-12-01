@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 40 lab, REAL calls (Anthropic API, key from the environment, never printed). 200 SYNTHETIC handbook questions (templates A, B, C; seed 401) answered in ONE call each with the BM25 top 3 clauses pasted in,
+"""Chapter 25 lab, REAL calls (Anthropic API, key from the environment, never printed). 200 SYNTHETIC handbook questions (templates A, B, C; seed 401) answered in ONE call each with the BM25 top 3 clauses pasted in,
 by claude-haiku-4-5 (M1) and by claude-haiku-5-5 with thinking disabled (M2): 400 calls. Outcome classes are scored by string match: correct, decline (the reply says it cannot answer), wrong (a confident wrong answer).
 Records the usage fields the bill is made from. Output runs/boardpack-lab-2026-11-11.json."""
 import os, sys, json, time

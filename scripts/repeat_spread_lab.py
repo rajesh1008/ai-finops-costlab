@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 13 lab. REAL calls. How much does the billed output of one identical prompt vary from call to call? Same 12 prompts as billed_output_lab, 5 repeats, two models, default sampling, max_tokens 4000."""
+"""Chapter 9 lab. REAL calls. How much does the billed output of one identical prompt vary from call to call? Same 12 prompts as billed_output_lab, 5 repeats, two models, default sampling, max_tokens 4000."""
 import os, sys, json
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor

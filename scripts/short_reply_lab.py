@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ch22 / Ch18 lab (52nd run). REAL calls. Why were 5 of 48 replies in the long-reply lab only 5 to 7 tokens?
+"""Ch15 / Ch12 lab. REAL calls. Why were 5 of 48 replies in the long-reply lab only 5 to 7 tokens?
 Same user prompt, 50 calls per arm, reply TEXT stored. Arm A: the long-reply lab's cached system document (it contains the line
 'You are a terse assistant. Reply with one short word.'). Arm B: the same document with that line replaced by a neutral line.
 Model claude-haiku-4-5-20251001, max_tokens 450. Key from env only, never printed."""

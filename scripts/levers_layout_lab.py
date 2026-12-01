@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 43 follow-up, REAL calls (written after seeing A0 at 94 and A0c at 110 correct of 120). Same 120 questions (seed 431), claude-haiku-4-5, whole handbook:
+"""Chapter 26 follow-up, REAL calls (written after seeing A0 at 94 and A0c at 110 correct of 120). Same 120 questions (seed 431), claude-haiku-4-5, whole handbook:
 R  rerun of A0 exactly as before (noise check); S  question in a separate content block as in A0c but with NO cache_control (layout check). 240 calls.
 Output runs/levers-layout-lab-2026-11-11.json."""
 import os, sys, json, time

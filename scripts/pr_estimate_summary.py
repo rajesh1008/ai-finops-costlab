@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 39 summary. Actual billed cost per call (placeholder rates) against three estimators, then the PR flags each would raise. Contract discount of 15 percent is ASSUMED."""
+"""Chapter 24 summary. Actual billed cost per call (placeholder rates) against three estimators, then the PR flags each would raise. Contract discount of 15 percent is ASSUMED."""
 import json, statistics
 from pathlib import Path
 from collections import defaultdict
@@ -22,7 +22,7 @@ for name, rs in by.items():
     tin = statistics.mean(r["count"] for r in rs); outm = statistics.median(r["out"] for r in rs)
     writes = sum(1 for r in rs if r["cw"] > 0); reads = sum(1 for r in rs if r["cr"] > 0)
     SUF = 15  # tokens of question in the suffix, as a PR bot would measure
-    MINC = {"claude-haiku-4-5-20251001": 4096, "claude-haiku-5-5": 512}  # documented minimum cacheable lengths (Chapter 18, page opened 10 November)
+    MINC = {"claude-haiku-4-5-20251001": 4096, "claude-haiku-5-5": 512}  # documented minimum cacheable lengths (Chapter 12, page opened 10 November)
     cache_on = rs[0]["cache"]
     pre_est = tin - SUF
     e1 = est_list(tin, ASSUMED_OUT, model)                      # list price, no contract, no cache

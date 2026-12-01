@@ -1,4 +1,4 @@
-"""Chapter 19: filler prompts for the diet lab and a cache-aware compaction cost model. Filler is SYNTHETIC; rates are the vendor-page multipliers, volumes ASSUMED."""
+"""Chapter 13: filler prompts for the diet lab and a cache-aware compaction cost model. Filler is SYNTHETIC; rates are the vendor-page multipliers, volumes ASSUMED."""
 
 RULE_BLOCKS = [
  "Tone: be courteous and brief; never blame the customer; address the customer by first name when it is known.",

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 13: split a forecast miss into users, tasks per user, cost per task and a residual (log decomposition). SYNTHETIC history. No API."""
+"""Chapter 9: split a forecast miss into users, tasks per user, cost per task and a residual (log decomposition). SYNTHETIC history. No API."""
 import sys, pathlib, math
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 from costlab.forecast import history

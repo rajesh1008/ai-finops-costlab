@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Ch18 / Ch25 lab (49th run). REAL calls. Does a prefix cache help calls that start at the same moment?
+"""Ch12 / Ch17 lab. REAL calls. Does a prefix cache help calls that start at the same moment?
 Arm burst8: eight calls with the same ~4,700-token cached prefix fired at once (3 repeats, own nonce each).
 Arm primed8: one call first, wait for it to finish, then seven fired at once (3 repeats).
-Arm ttl1h_600: a one-hour write, second call after 600 seconds (3 repeats); the five-minute version missed at 600 s in the 48th-run lab.
+Arm ttl1h_600: a one-hour write, second call after 600 seconds (3 repeats); the five-minute version missed at 600 s in an earlier lab.
 Cost from the usage fields the API returned. Model claude-haiku-4-5-20251001. Key from env only, never printed."""
 import os, sys, json, time, random, threading
 from pathlib import Path

@@ -1,4 +1,4 @@
-"""Chapter 17: routing and cascade policies evaluated over recorded real answers. Problems are SYNTHETIC with exact answers."""
+"""Chapter 11: routing and cascade policies evaluated over recorded real answers. Problems are SYNTHETIC with exact answers."""
 import random, re
 
 def make_problems(n=30, seed=17):

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 28 lab, REAL calls. 300 SYNTHETIC handbook questions (seed 281, templates A, B, C). Incumbent: claude-haiku-4-5, ONE call with the top 3 clauses pasted in. Candidate: claude-haiku-5-5, same prompt, same clauses.
+"""Chapter 19 lab, REAL calls. 300 SYNTHETIC handbook questions (seed 281, templates A, B, C). Incumbent: claude-haiku-4-5, ONE call with the top 3 clauses pasted in. Candidate: claude-haiku-5-5, same prompt, same clauses.
 Both answers are scored by the exact scorer in costlab.ladder. Errors are recorded, not retried silently (429 and 5xx get three retries and the attempt count is stored). No temperature argument."""
 import os, sys, json, time
 from concurrent.futures import ThreadPoolExecutor

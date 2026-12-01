@@ -1,4 +1,4 @@
-"""Chapter 46: thirty anti-patterns, each with the control that stops it and a short vignette (synthetic, written by the author) used by the classification lab.
+"""Chapter 28: thirty anti-patterns, each with the control that stops it and a short vignette (synthetic, written by the author) used by the classification lab.
 Tuple: (id, name, control, chapter reference, vignette)."""
 AP = [
 ("A01", "Reporting the mean", "Report median and p95 per run and per user.", "7", "The dashboard shows an average cost per session of 2 cents. Nobody has looked at the most expensive 5 percent of sessions, which cost about 6 cents each."),

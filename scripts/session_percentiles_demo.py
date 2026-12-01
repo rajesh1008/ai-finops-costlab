@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 7 demonstration (SYNTHETIC, no API calls). 1,000 invented session costs from a seeded lognormal; shows how mean, median, p90 and p99 differ and what share of spend the top 1 and 5 percent of sessions carry."""
+"""Chapter 5 demonstration (SYNTHETIC, no API calls). 1,000 invented session costs from a seeded lognormal; shows how mean, median, p90 and p99 differ and what share of spend the top 1 and 5 percent of sessions carry."""
 import random, statistics as st, math
 def sessions(n=1000, seed=7, mu=math.log(0.40), sigma=1.0):
     r = random.Random(seed); return sorted(r.lognormvariate(mu, sigma) for _ in range(n))

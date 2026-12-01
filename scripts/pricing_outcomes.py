@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 15 lab. SYNTHETIC. Three tables: (1) buyer's price per truly resolved conversation when the billing
+"""Chapter 10 lab. SYNTHETIC. Three tables: (1) buyer's price per truly resolved conversation when the billing
 rule counts 'assumed' resolutions, (2) break-even resolution rate for a vendor, (3) twelve months of vendor margin
 under seat, outcome and hybrid prices when the resolution rate wobbles."""
 import random, statistics

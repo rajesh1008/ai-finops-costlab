@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 7 lab (issue 11): what makes an agent loop against a failing tool? Real calls, Haiku 4.5.
+"""Chapter 5 lab (issue 11): what makes an agent loop against a failing tool? Real calls, Haiku 4.5.
 
 Four conditions, five trials each, step cap 30 (the cap is the lab's, enforced here before the call):
   strict-error   system prompt demands a verified answer; tool always returns an error

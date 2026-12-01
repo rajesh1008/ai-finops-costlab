@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 13: backtest a trend line and a driver model on an 18-month SYNTHETIC history; interval from three driver ranges. No API."""
+"""Chapter 9: backtest a trend line and a driver model on an 18-month SYNTHETIC history; interval from three driver ranges. No API."""
 import sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 from costlab.forecast import *

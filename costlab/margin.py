@@ -1,4 +1,4 @@
-"""Chapter 12: customer-level gross margin under three price models. SYNTHETIC customers; every parameter is an assumption."""
+"""Chapter 8: customer-level gross margin under three price models. SYNTHETIC customers; every parameter is an assumption."""
 import random
 from dataclasses import dataclass
 

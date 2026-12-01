@@ -1,4 +1,4 @@
-"""Chapter 11: cost per successful task (CPST). SYNTHETIC tasks; every rate is an assumption stated by the caller.
+"""Chapter 8: cost per successful task (CPST). SYNTHETIC tasks; every rate is an assumption stated by the caller.
 
 Rule from the protocol sources: every initiated task adds its cost to the numerator, successful or not;
 only tasks that pass the pre-agreed success rule count in the denominator.

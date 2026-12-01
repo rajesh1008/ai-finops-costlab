@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 18 lab (follow-up). REAL calls. Tests the guess that haiku-4-5 rewrote everything on a system edit because the tool block sat under the 4,096-token minimum. Tool block at three sizes (600, 2,400 and 4,800 words of filler; the billed tool block came to about 1,300, 4,600 and 8,900 tokens on haiku-4-5, derived from the totals), system block fixed (3,213 tokens on haiku-4-5, 4,928 on haiku-5-5). Per model, size and repeat (fresh salt): warm, then system-changed. Reports input, cache write, cache read."""
+"""Chapter 12 lab (follow-up). REAL calls. Tests the guess that haiku-4-5 rewrote everything on a system edit because the tool block sat under the 4,096-token minimum. Tool block at three sizes (600, 2,400 and 4,800 words of filler; the billed tool block came to about 1,300, 4,600 and 8,900 tokens on haiku-4-5, derived from the totals), system block fixed (3,213 tokens on haiku-4-5, 4,928 on haiku-5-5). Per model, size and repeat (fresh salt): warm, then system-changed. Reports input, cache write, cache read."""
 import os, sys, json, random, time
 from pathlib import Path
 MODELS = ["claude-haiku-4-5-20251001", "claude-haiku-5-5"]

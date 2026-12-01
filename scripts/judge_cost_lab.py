@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 29 lab (twenty-first run). REAL calls. A judge grading 30 worked cost answers (15 right, 15 wrong by a stated slip), 2 repeats, both models, ceiling 4000. Records verdict accuracy and billed tokens per judged item. Items and slips are mine, built with a seeded generator. Never prints the key."""
+"""Chapter 19 lab. REAL calls. A judge grading 30 worked cost answers (15 right, 15 wrong by a stated slip), 2 repeats, both models, ceiling 4000. Records verdict accuracy and billed tokens per judged item. Items and slips are mine, built with a seeded generator. Never prints the key."""
 import os, sys, json, random
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor

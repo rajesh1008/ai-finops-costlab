@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 7: tail summary of cost per session. Part 1 real lab data (10 sessions). Part 2 a SYNTHETIC day."""
+"""Chapter 5: tail summary of cost per session. Part 1 real lab data (10 sessions). Part 2 a SYNTHETIC day."""
 import json
 from pathlib import Path
 from costlab.runs_graph import Call, rollup, session_costs, tail_summary, synthetic_day

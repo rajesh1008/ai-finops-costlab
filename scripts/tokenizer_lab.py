@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 30 lab, REAL calls (count_tokens endpoint, no generation). The 300 prompts of the Chapter 28 shadow lab (SYNTHETIC handbook, seed 281, top-3 BM25 clauses)
+"""Chapter 20 lab, REAL calls (count_tokens endpoint, no generation). The 300 prompts of the Chapter 19 shadow lab (SYNTHETIC handbook, seed 281, top-3 BM25 clauses)
 are counted on claude-haiku-4-5 and claude-haiku-5-5. Output tokens are read from the recorded shadow run (real calls). Answers: how much of a list-price cut reaches a task bill."""
 import os, sys, json, statistics
 from concurrent.futures import ThreadPoolExecutor

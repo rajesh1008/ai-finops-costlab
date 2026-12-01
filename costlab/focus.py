@@ -1,4 +1,4 @@
-"""Chapter 8: a typed, versioned cost record and a mapping to FOCUS 1.5 working-draft shapes.
+"""Chapter 6: a typed, versioned cost record and a mapping to FOCUS 1.5 working-draft shapes.
 
 The mapping follows the FOCUS 1.5 release-scope page (inspected 10 November 2026): AI token
 attributes live as recommended properties inside SkuPriceDetails (ModelId, TokenDirection,

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ch18 lab (48th run). REAL calls. Cache expiry against user pauses. A ~5k-token system document is cached with a five-minute breakpoint,
+"""Ch12 lab. REAL calls. Cache expiry against user pauses. A ~5k-token system document is cached with a five-minute breakpoint,
 then the same prefix is called again after a pause of 30, 240, 330 or 600 seconds (3 repeats each, run in parallel threads, own nonce each).
 A fifth arm keeps the cache warm: pings at 240 and 480 seconds, then the real call at 600. Cost from the usage fields the API returned.
 Model claude-haiku-4-5-20251001. Key from env only, never printed."""

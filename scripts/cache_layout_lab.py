@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 18 lab. REAL calls to claude-haiku-4-5 (minimum cacheable prompt 4,096 tokens). Four layouts, 6 calls each, sequential.
+"""Chapter 12 lab. REAL calls to claude-haiku-4-5 (minimum cacheable prompt 4,096 tokens). Four layouts, 6 calls each, sequential.
 A: no cache_control. B: breakpoint at end of the static prefix, question after it. C: timestamp inside the prefix (failure injection).
 D: breakpoint on the block that holds the per-call question. Each condition has its own salt line so conditions never share a cache."""
 import os, sys, json, time

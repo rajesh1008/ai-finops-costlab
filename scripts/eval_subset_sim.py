@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 43 follow-up (nineteenth run), OFFLINE, no API calls. Re-uses the real graded outputs of runs/levers-stack-lab-2026-11-11.json (arms A0, A0c, A1, A2 over the same 120 items, each item graded ok or not).
+"""Chapter 26 follow-up, OFFLINE, no API calls. Re-uses the real graded outputs of runs/levers-stack-lab-2026-11-11.json (arms A0, A0c, A1, A2 over the same 120 items, each item graded ok or not).
 Question: if the team had graded only a random fraction f of the items, how far would each arm's accuracy move, how often would the ordering of the four arms change, and how often would the
 A1-versus-A0 gap (the cheap arm's loss) change sign? 2,000 random subsets per fraction, seed 5. Stratified variant: equal share from each template. Output runs/eval-subset-sim-2026-11-11.txt."""
 import json, random, statistics as st

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 40 summary: from the 400 real calls, compute the four ways a board line can describe the same two models, loaded cost per outcome with bootstrap ranges, and a three-quarter pack with ASSUMED volumes and revenue."""
+"""Chapter 25 summary: from the 400 real calls, compute the four ways a board line can describe the same two models, loaded cost per outcome with bootstrap ranges, and a three-quarter pack with ASSUMED volumes and revenue."""
 import json, sys
 from pathlib import Path
 from costlab.boardpack import *

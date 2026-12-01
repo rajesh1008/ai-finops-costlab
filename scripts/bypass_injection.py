@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 42 failure injection (nineteenth run), OFFLINE SIMULATION, no API calls, all numbers ASSUMED. 60 days of daily invoice and daily gateway ledger for a firm whose spend is about $6,500 a day
+"""Chapter 26 failure injection, OFFLINE SIMULATION, no API calls, all numbers ASSUMED. 60 days of daily invoice and daily gateway ledger for a firm whose spend is about $6,500 a day
 (an assumed figure; the book's month-two bill is $196,000). On day 21 a notebook key that bypasses the gateway starts spending a share `s` of the daily total. The gateway ledger never sees it, so tagged coverage
 (measured on ledger rows) is unchanged; the daily residual (invoice minus ledger) is the only thing that moves. Daily noise: ledger/invoice timing mismatch of +-1.2 percent of the day's spend (uniform, seed 3).
 Detector: residual share above a threshold for k consecutive days. Reports the day each (s, threshold, k) combination detects, the false alarms before day 21, and the dollars spent unseen before detection."""

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 43 lab, REAL calls. 120 SYNTHETIC handbook questions (seed 431) answered under four arms:
+"""Chapter 26 lab, REAL calls. 120 SYNTHETIC handbook questions (seed 431) answered under four arms:
 A0 whole handbook in the prompt, claude-haiku-4-5, no cache; A0c same with the handbook block cached (cache_control ephemeral), run sequentially so reads can hit;
 A1 BM25 top 3 clauses, claude-haiku-4-5; A2 BM25 top 3, claude-haiku-5-5 (thinking disabled). 480 calls. Records every usage field the bill is made from. Output runs/levers-stack-lab-2026-11-11.json."""
 import os, sys, json, time

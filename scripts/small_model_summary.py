@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 21: summary over the recorded lab. Student is naive Bayes trained on teacher labels vs gold labels at several sizes. Arithmetic only, no API."""
+"""Chapter 14: summary over the recorded lab. Student is naive Bayes trained on teacher labels vs gold labels at several sizes. Arithmetic only, no API."""
 import json, os, sys
 from pathlib import Path
 from costlab.smallmodels import NB, accuracy, breakeven_requests, breakeven_months, utilisation_cost_per_1k

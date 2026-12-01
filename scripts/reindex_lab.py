@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 23 lab (no API). SYNTHETIC corpus of 2,000 documents, 30 sentences each, chunk = 3 sentences, 30 days of change
+"""Chapter 16 lab (no API). SYNTHETIC corpus of 2,000 documents, 30 sentences each, chunk = 3 sentences, 30 days of change
 (2 percent of documents edited a day, 30 percent of edits rewrite the whole document, 0.3 percent deleted, 0.3 percent added).
 Counts chunks embedded per night under: full rebuild, document-hash replace, chunk-hash upsert. Then prices them at ASSUMED embedding prices."""
 import random

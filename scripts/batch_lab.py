@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Chapter 20 lab. REAL Message Batches calls. Batch 1: 30 SYNTHETIC billing problems (seed 17) on claude-haiku-5-5.
-Batch 2: 20 questions over the Chapter 18 handbook on claude-haiku-4-5, 1-hour cache_control on the handbook, to see cache hits in a batch.
+"""Chapter 14 lab. REAL Message Batches calls. Batch 1: 30 SYNTHETIC billing problems (seed 17) on claude-haiku-5-5.
+Batch 2: 20 questions over the Chapter 12 handbook on claude-haiku-4-5, 1-hour cache_control on the handbook, to see cache hits in a batch.
 Cost = usage at the placeholder table times the batch factor 0.5 (vendor page). Never prints the key."""
 import os, sys, json, time
 from pathlib import Path

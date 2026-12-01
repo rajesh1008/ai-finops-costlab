@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 18 lab, narrowing the haiku 5.5 cache floor. REAL calls. Targets 210 to 290 in steps of 20, three repeats each, same method as cache_floor_repeats_lab.py."""
+"""Chapter 12 lab, narrowing the haiku 5.5 cache floor. REAL calls. Targets 210 to 290 in steps of 20, three repeats each, same method as cache_floor_repeats_lab.py."""
 import os, sys, json, time
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))

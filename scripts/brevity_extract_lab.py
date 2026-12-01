@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ch11/Ch39 follow-up lab. REAL calls. Brevity instructions on extraction and classification tasks, with the FULL reply stored (the first brevity lab kept only 60 characters). 8 tasks, each with one checkable exact answer, 3 variants, 2 models, 2 repeats = 96 calls."""
+"""Ch8/Ch24 follow-up lab. REAL calls. Brevity instructions on extraction and classification tasks, with the FULL reply stored (the first brevity lab kept only 60 characters). 8 tasks, each with one checkable exact answer, 3 variants, 2 models, 2 repeats = 96 calls."""
 import os, sys, json
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor

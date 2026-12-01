@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ch18 / Ch25 lab (50th run). REAL calls. How far apart must calls start before the second one reads the cache?
+"""Ch12 / Ch17 lab. REAL calls. How far apart must calls start before the second one reads the cache?
 Four calls share a ~4,700-token cached prefix and start gap seconds apart (gap 0,1,2,3,5; 3 repeats each, own nonce).
 Cost from the usage fields. Model claude-haiku-4-5-20251001. Key from env only, never printed."""
 import os, sys, json, time, random, threading

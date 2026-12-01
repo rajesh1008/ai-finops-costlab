@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Arithmetic for the 42nd-run sections (Ch13, 14, 17, 18, 19, 24, 25, 26). Invented inputs; seeds fixed."""
+"""Arithmetic for worked examples (Ch9, 9, 11, 12, 13, 17, 17, 18). Invented inputs; seeds fixed."""
 import random, statistics as st, json
 from pathlib import Path
 print("== ch22 truncation lab totals")

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 11 offline simulation (no API calls). Bootstrap interval for the ratio of cost per success between two prompts. All parameters are invented. Seed 2026."""
+"""Chapter 8 offline simulation (no API calls). Bootstrap interval for the ratio of cost per success between two prompts. All parameters are invented. Seed 2026."""
 import random, statistics as st
 r=random.Random(2026)
 # Two prompts; each task attempt cost lognormal median $0.040 (A) and $0.030 (B), sigma 0.5; success p

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 7 / Chapter 24 lab. REAL calls. Does a model predict its own billed output tokens before it answers? 12 prompts (same as billed_output_lab), 3 repeats, two models. Step 1 asks for an integer estimate of the billed output tokens the task would use; step 2 runs the task and records billed output. Prompts are mine; the idea follows a published study of self-prediction in coding agents, at toy scale."""
+"""Chapter 5 / Chapter 17 lab. REAL calls. Does a model predict its own billed output tokens before it answers? 12 prompts (same as billed_output_lab), 3 repeats, two models. Step 1 asks for an integer estimate of the billed output tokens the task would use; step 2 runs the task and records billed output. Prompts are mine; the idea follows a published study of self-prediction in coding agents, at toy scale."""
 import os, sys, json, re
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor

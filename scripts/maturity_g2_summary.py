@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 41 follow-up summary (prompt G2): agreement with the author's labels, inflation rate on decoys, per model and prompt; plus the score arithmetic and the gaming example."""
+"""Chapter 25 follow-up summary (prompt G2): agreement with the author's labels, inflation rate on decoys, per model and prompt; plus the score arithmetic and the gaming example."""
 import json, re
 from pathlib import Path
 from collections import Counter, defaultdict

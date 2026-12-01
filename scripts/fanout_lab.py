@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Chapter 25 lab (twenty-first run). REAL calls. Same job done by one call (S) or by a planner-free fan-out of six workers plus a merge call (F).
+"""Chapter 17 lab. REAL calls. Same job done by one call (S) or by a planner-free fan-out of six workers plus a merge call (F).
 Job: six synthetic service reports each hold one approved refund amount plus a requested and a prior amount; report the six approved amounts and their total.
-Documents, amounts and the shared brief are mine. Never prints the key."""
+Documents, amounts and the shared brief are invented. Never prints the key."""
 import os, sys, json, random, re
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor

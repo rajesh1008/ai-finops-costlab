@@ -1,4 +1,4 @@
-"""Chapter 35: judging a model change by outcomes, not by the price line. Classify each call under a strict JSON contract, count good outcomes, find the failure cost at which a saving
+"""Chapter 22: judging a model change by outcomes, not by the price line. Classify each call under a strict JSON contract, count good outcomes, find the failure cost at which a saving
 disappears, and replay a canary gate over recorded outcomes. Outcome classes: unparsed (strict json.loads fails, including empty), decline (both fields null), wrong (values present, not the gold), correct."""
 import json, math, random, re
 from .prices import PLACEHOLDER_USD_PER_MTIOK

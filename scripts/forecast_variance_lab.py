@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 45 lab, REAL calls. 8 task types x 5 variants (40 synthetic Fieldstone prompts), each called 5 times on claude-haiku-4-5-20251001 and claude-haiku-5-5 (thinking disabled),
+"""Chapter 27 lab, REAL calls. 8 task types x 5 variants (40 synthetic Fieldstone prompts), each called 5 times on claude-haiku-4-5-20251001 and claude-haiku-5-5 (thinking disabled),
 max_tokens 600, default temperature. 400 calls. Records input and output tokens per call. Output runs/forecast-variance-lab-2026-11-11.json. Never prints the key."""
 import os, sys, json, time
 from concurrent.futures import ThreadPoolExecutor

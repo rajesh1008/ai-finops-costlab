@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 37 lab. Run three kinds of weekly review over 13 SYNTHETIC weeks with six planted events and record what each catches and when. No API calls."""
+"""Chapter 23 lab. Run three kinds of weekly review over 13 SYNTHETIC weeks with six planted events and record what each catches and when. No API calls."""
 from costlab.review import *
 def main():
     rows = build(); print("weekly total spend ($):", " ".join(f"{sum(r['spend'] for r in rows if r['week']==w)/1000:.0f}k" for w in range(1, 14)))

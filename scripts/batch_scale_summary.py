@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 20 summary of runs/batch-scale-lab-2026-11-11.json: batch wall time by size from the API's own timestamps, price against the synchronous run of the same 100 requests, accuracy, tokens.
+"""Chapter 14 summary of runs/batch-scale-lab-2026-11-11.json: batch wall time by size from the API's own timestamps, price against the synchronous run of the same 100 requests, accuracy, tokens.
 Prices are the dated placeholders; the batch factor 0.5 is from the vendor page opened on 10 November 2026."""
 import json, statistics
 from datetime import datetime

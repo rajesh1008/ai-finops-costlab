@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 31 follow-up, REAL calls: the 22 empty strict-format replies of claude-haiku-5-5 hit max_tokens 200. Same 60 questions and prompts as portability_lab.py, json and xml contracts, with thinking explicitly disabled (as in the Chapter 29 judge lab), and with max_tokens 600 and default thinking."""
+"""Chapter 20 follow-up, REAL calls: the 22 empty strict-format replies of claude-haiku-5-5 hit max_tokens 200. Same 60 questions and prompts as portability_lab.py, json and xml contracts, with thinking explicitly disabled (as in the Chapter 19 judge lab), and with max_tokens 600 and default thinking."""
 import os, sys, json, time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path

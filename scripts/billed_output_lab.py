@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 17 / Chapter 12 lab (twenty-first run). REAL calls. Same 12 prompts, 3 repeats, both models, ceiling 4000. Records billed output tokens against visible text length and block types, to show that a per-token price is not a per-call cost when one model reasons before it answers. Prompts are mine."""
+"""Chapter 11 / Chapter 8 lab. REAL calls. Same 12 prompts, 3 repeats, both models, ceiling 4000. Records billed output tokens against visible text length and block types, to show that a per-token price is not a per-call cost when one model reasons before it answers. Prompts are mine."""
 import os, sys, json
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 44 summary of runs/killswitch-lab-2026-11-11.json plus the composed night-incident arithmetic."""
+"""Chapter 27 summary of runs/killswitch-lab-2026-11-11.json plus the composed night-incident arithmetic."""
 import json, statistics as st
 from pathlib import Path
 from costlab.killswitch import time_to_stop, incident_cost

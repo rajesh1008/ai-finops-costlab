@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 24 lab, part three (dependent lookups). REAL calls, claude-haiku-4-5. Each SYNTHETIC clause ends with 'If unresolved, escalate per clause J' (J = (i*37+11) % 160 + 1).
+"""Chapter 17 lab, part three (dependent lookups). REAL calls, claude-haiku-4-5. Each SYNTHETIC clause ends with 'If unresolved, escalate per clause J' (J = (i*37+11) % 160 + 1).
 Question: start at clause S, follow the escalation H times, and report the FS reference of the clause you land on. H in {1, 3, 5, 8}. The agent cannot batch searches because each
 query depends on the previous result. Tools: search(query) top 3 by BM25, submit(references). Step cap 16. 10 questions per H x 3 repeats = 120 runs. Never prints the key."""
 import os, sys, json, time

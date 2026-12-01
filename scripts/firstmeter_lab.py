@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 42 lab, REAL calls. 160 SYNTHETIC untagged requests (4 features x 40). Each model is asked which feature produced the request, under
+"""Chapter 26 lab, REAL calls. 160 SYNTHETIC untagged requests (4 features x 40). Each model is asked which feature produced the request, under
 two views: S (system prompt and user message) and U (user message only), each with an 'unknown' option. Models: claude-haiku-4-5-20251001 and claude-haiku-5-5 (thinking disabled).
 160 x 2 x 2 = 640 calls, max_tokens 150. Output runs/firstmeter-lab-2026-11-11.json."""
 import os, sys, json, time

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 29: arithmetic over judge-lab-2026-11-10.json and shadow-lab-2026-11-10.json (no API). Rates haiku-4-5 $1/$5, haiku-5-5 $0.10/$0.50 per M (placeholder).
+"""Chapter 19: arithmetic over judge-lab-2026-11-10.json and shadow-lab-2026-11-10.json (no API). Rates haiku-4-5 $1/$5, haiku-5-5 $0.10/$0.50 per M (placeholder).
 Part 1 each judge against the exact scorer on 450 items (300 recorded incumbent answers + 150 SYNTHETIC corruptions). Part 2 what the judge costs next to the thing it judges. Part 3 estimating accuracy from judge labels plus a small gold set (prediction-powered), against gold only.
 Part 4 a SYNTHETIC monthly evaluation bill."""
 import json, random, statistics as st, math

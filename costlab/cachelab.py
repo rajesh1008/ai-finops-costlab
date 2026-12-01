@@ -1,4 +1,4 @@
-"""Chapter 18: prompt-cache arithmetic, a toy semantic cache, and a cache-health check. Inputs SYNTHETIC or ASSUMED, labelled in the text."""
+"""Chapter 12: prompt-cache arithmetic, a toy semantic cache, and a cache-health check. Inputs SYNTHETIC or ASSUMED, labelled in the text."""
 import math, random, re
 from collections import Counter
 

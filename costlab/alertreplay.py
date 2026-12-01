@@ -1,4 +1,4 @@
-"""Chapter 10 growth: replay alert rules over a simulated month whose per-run costs are REAL (the 120 dependent-lookup runs of the Chapter 24 chain lab, placeholder rates).
+"""Chapter 7 growth: replay alert rules over a simulated month whose per-run costs are REAL (the 120 dependent-lookup runs of the Chapter 17 chain lab, placeholder rates).
 Volume (Poisson, flat across hours), the incident (a share of runs replaced by draws from the dearest 13 runs, which are the 16-step-cap runs) and its timing are SYNTHETIC or ASSUMED."""
 import numpy as np
 

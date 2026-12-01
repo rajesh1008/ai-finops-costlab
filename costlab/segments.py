@@ -1,4 +1,4 @@
-"""Chapter 44/45: the segment-cost identity from the TokenCast paper (arXiv 2609.35760, opened in full 11 Nov 2026), implemented from its stated definitions.
+"""Chapter 27/27: the segment-cost identity from the TokenCast paper (arXiv 2609.35760, opened in full 11 Nov 2026), implemented from its stated definitions.
 A segment of n calls starts with input length L, consumes C tokens in total. Its triple is (n, g, b) with g the net change in input length across the segment and b = C - n*L.
 Composition: (nA+nB, gA+gB, bA+bB+nB*gA). For a whole trace of K calls, T = K*L1 + b. Here `calls` is a list of (input_tokens, output_tokens) per call, so C_k = in_k + out_k."""
 def single(calls, k):

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ch19 lab (50th run, EnvOpt idea). REAL calls. Return all ten search results in full, or an index first and the one document the model picks?
+"""Ch13 lab (EnvOpt idea). REAL calls. Return all ten search results in full, or an index first and the one document the model picks?
 Arm full: ten ~450-word documents in one prompt, question, answer. Arm index: ten one-line summaries, model names the document number,
 then that document alone goes in a second call. 20 questions per arm; each document holds one numeric fact; scored by exact number.
 Model claude-haiku-4-5-20251001. Key from env only, never printed."""

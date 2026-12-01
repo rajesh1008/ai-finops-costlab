@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 34 lab. Build an evidence pack from REAL usage records (token counts from the Chapter 31 portability run and, if present, the Chapter 35 model-change run), with SYNTHETIC tags, days and invoice.
+"""Chapter 22 lab. Build an evidence pack from REAL usage records (token counts from the Chapter 20 portability run and, if present, the Chapter 22 model-change run), with SYNTHETIC tags, days and invoice.
 Steps: ledger with hash chain; recomputation; coverage; synthetic invoice with planted defects; line-level reconciliation against a total-level check; tamper tests; sampling arithmetic and simulation; manifest.
 Tags: team and feature follow the run (format or arm) and are blanked at random (4 percent team, 2 percent env, seed 340); days are assigned at random over 28 days. The invoice is built from the same tokens by my own rule plus planted defects, not a real invoice."""
 import json, random, statistics

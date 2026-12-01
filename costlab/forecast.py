@@ -1,4 +1,4 @@
-"""Chapter 13: driver-based forecast against a trend line, with an error budget. SYNTHETIC history; assumptions stated by caller."""
+"""Chapter 9: driver-based forecast against a trend line, with an error budget. SYNTHETIC history; assumptions stated by caller."""
 import random, statistics
 
 

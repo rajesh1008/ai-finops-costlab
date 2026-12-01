@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 16 arithmetic (no API). Break-even for replacing a model call with a rule path. Rates come from costlab.prices (placeholder table)
+"""Chapter 11 arithmetic (no API). Break-even for replacing a model call with a rule path. Rates come from costlab.prices (placeholder table)
 and all volumes, hit rates and engineering costs are ASSUMED."""
 from costlab.estimate import estimate_usd
 M = "anthropic:claude-haiku-4-5-20251001"

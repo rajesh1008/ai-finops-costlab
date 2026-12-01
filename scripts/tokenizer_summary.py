@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 30: arithmetic over tokenizer-lab (count_tokens) and the recorded shadow run (billed input and output). Prints the per-task price cut against the list price cut."""
+"""Chapter 20: arithmetic over tokenizer-lab (count_tokens) and the recorded shadow run (billed input and output). Prints the per-task price cut against the list price cut."""
 import json, statistics
 from pathlib import Path
 from costlab.estimate import estimate_usd

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Arithmetic for the forty-sixth run's invented examples (Ch1, 3, 10, 11, 14, 17, 18, 19, 22, 27, 31, 36). Offline, seeded, no API calls."""
+"""Arithmetic for worked examples (Ch1, 3, 7, 8, 9, 11, 12, 13, 15, 18, 20, 23). Offline, seeded, no API calls."""
 import math, random, statistics as st
 
 def ch1():
@@ -16,7 +16,7 @@ def ch3():
     est_from_mon_sun = 30 * (5 * weekday + 2 * weekend) / 7
     return dict(month=month, wk=est_from_weekdays, we=est_from_weekend, week=est_from_mon_sun)
 
-def ch10(seed=10):
+def ch07(seed=10):
     rnd = random.Random(seed)
     days = []
     for d in range(28 * 12):
@@ -37,14 +37,14 @@ def ch10(seed=10):
         g = [x for d, x in enumerate(days) if d % 7 == w]; thr[w] = st.mean(g) + 3 * st.pstdev(g)
     return dict(mu=mu, sd=sd, thr=mu + 3 * sd, naive=naive, naive_hi=naive_hi, per_weekday=fa, wed=wed, sun=sun, n=len(days), thr_wed=thr[2], thr_sun=thr[6])
 
-def ch11():
+def ch08():
     call, accept, review = 0.04, 0.80, 1.20
     cost_per_accepted_no_review = call / accept
     # rejected outputs go to a person at $review each; accepted count includes human-fixed ones
     total_per_task = call + (1 - accept) * review
     return dict(a=cost_per_accepted_no_review, b=total_per_task, accept_needed=1 - (0.09 - call) / review)
 
-def ch14():
+def ch09():
     # Fieldstone vs peer median, cost per 1,000 requests, by task type (invented)
     ours = {"simple": (0.50, 0.70), "hard": (9.00, 0.30)}     # (cost per 1000, share of our traffic)
     peer = {"simple": (0.40, 0.30), "hard": (8.00, 0.70)}
@@ -53,7 +53,7 @@ def ch14():
     std = sum(ours[k][0] * peer[k][1] for k in ours)         # our prices on the peer mix
     return dict(ours=ours_blend, peer=peer_blend, ours_on_peer_mix=std)
 
-def ch17():
+def ch11():
     cheap, strong = 0.002, 0.020; easy = 0.7
     def cost(err_hard_to_cheap, err_easy_to_strong, escalate=0.0):
         hard = 1 - easy
@@ -68,27 +68,27 @@ def ch17():
     return dict(perfect=perfect, noisy=noisy, allstrong=allstrong, hard_missed=miss_hard, saving_noisy=1 - noisy / allstrong,
                 breakeven_cost_of_wrong=(allstrong - noisy) / miss_hard)
 
-def ch18():
+def ch12():
     wr, rd = 1.25, 0.10   # multiples of input price
     need = (wr - 1.0) / (1.0 - rd)       # reads per write to break even against no cache
     p = need / (1 + need)
     lam = -math.log(1 - p) / 5           # per minute, 5-minute TTL refreshed on hit
     return dict(need=need, p=p, per_min=lam, per_hour=lam * 60)
 
-def ch19():
+def ch13():
     sys_tokens, calls_month, price = 4000, 2_000_000, 3.0
     full = sys_tokens * calls_month * price / 1e6 * 12
     trimmed = 2400 * calls_month * price / 1e6 * 12
     return dict(full=full, trimmed=trimmed, saved=full - trimmed, eng_days=(full - trimmed) / 1500)
 
-def ch22():
+def ch15():
     # hedged request: send a second copy when first has not answered by p95 latency
     n = 1_000_000; c = 0.01
     extra = 0.05 * n * c          # 5 percent hedged, assume both billed in full
     cancelled = 0.05 * n * c * 0.4   # if cancellation recovers 60 percent of the duplicate
     return dict(extra=extra, extra_with_cancel=cancelled, base=n * c)
 
-def ch27():
+def ch18():
     rungs = [("full model", 0.050, 0.96), ("small model", 0.008, 0.90), ("cached answer or template", 0.0005, 0.70)]
     out = []
     for name, c, q in rungs: out.append((name, c, q, c / q))
@@ -99,13 +99,13 @@ def ch27():
     quality = sum(m * r[2] for m, r in zip(mix, rungs))
     return dict(rows=out, cost=cost, allfull=allfull, quality=quality)
 
-def ch31():
+def ch20():
     # two vendors, switching cost
     a, b = 1.00, 0.85; spend = 400_000.0; switch = 60_000.0  # annual spend
     sv = spend * (1 - b / a); sv2 = spend * (1 - b / (a * 0.92))
     return dict(saving=sv, months=switch / sv * 12, saving_if_vendor_cuts=sv2, months_after_cut=switch / sv2 * 12)
 
-def ch36():
+def ch23():
     pool = 90_000.0; fixed = 0.30
     usage = {"Search": 520, "Support": 260, "Sales ops": 120, "Platform": 100}
     t = sum(usage.values())
@@ -113,4 +113,4 @@ def ch36():
     return share
 
 if __name__ == "__main__":
-    for f in (ch1, ch3, ch10, ch11, ch14, ch17, ch18, ch19, ch22, ch27, ch31, ch36): print(f.__name__, f())
+    for f in (ch1, ch3, ch07, ch08, ch09, ch11, ch12, ch13, ch15, ch18, ch20, ch23): print(f.__name__, f())

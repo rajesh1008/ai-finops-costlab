@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 21 lab. REAL calls. 600 SYNTHETIC tickets (seed 21): 400 train pool, 200 test. Teacher labels all 600 with claude-haiku-4-5, zero-shot with label list.
+"""Chapter 14 lab. REAL calls. 600 SYNTHETIC tickets (seed 21): 400 train pool, 200 test. Teacher labels all 600 with claude-haiku-4-5, zero-shot with label list.
 Small API model (claude-haiku-5-5) labels the 200 test tickets. Teacher self-agreement: 100 test tickets labelled again. Saves runs/small-model-lab-2026-11-10.json. Never prints the key."""
 import os, sys, json, time
 from concurrent.futures import ThreadPoolExecutor

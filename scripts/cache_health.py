@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 18: read the layout lab's cost records and report cache health per layout."""
+"""Chapter 12: read the layout lab's cost records and report cache health per layout."""
 import json
 from pathlib import Path
 from collections import defaultdict

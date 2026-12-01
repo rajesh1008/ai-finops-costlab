@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Chapter 23 lab. REAL calls, claude-haiku-4-5. The SYNTHETIC 160-clause handbook of Chapter 18 as the knowledge base, a pure-python BM25 retriever,
+"""Chapter 16 lab. REAL calls, claude-haiku-4-5. The SYNTHETIC 160-clause handbook of Chapter 12 as the knowledge base, a pure-python BM25 retriever,
 one clause per chunk. 40 questions of the form 'Which reference(s) apply to workspace tier T with a retention window of D days?' Gold = every clause with that
-tier and window (1 to 2 clauses). k in {1, 2, 4, 8, 16} plus the whole handbook in context (no retrieval). Recall@k needs no API. Max tokens 400 (an earlier run at 80 truncated the long-context replies; see Chapter 23). A reply that gives only clause numbers is mapped to its reference (the first version of the scorer missed those and understated k=8 and the full context). Never prints the key."""
+tier and window (1 to 2 clauses). k in {1, 2, 4, 8, 16} plus the whole handbook in context (no retrieval). Recall@k needs no API. Max tokens 400 (an earlier run at 80 truncated the long-context replies; see Chapter 16). A reply that gives only clause numbers is mapped to its reference (the first version of the scorer missed those and understated k=8 and the full context). Never prints the key."""
 import os, sys, json, time, re
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path

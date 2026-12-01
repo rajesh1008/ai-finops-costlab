@@ -1,4 +1,4 @@
-"""Chapters 7 and 9: retry waste, tool-registry overhead and human-wait cost. All inputs are SYNTHETIC or ASSUMED and labelled by callers."""
+"""Chapters 5 and 6: retry waste, tool-registry overhead and human-wait cost. All inputs are SYNTHETIC or ASSUMED and labelled by callers."""
 import random
 from dataclasses import dataclass
 

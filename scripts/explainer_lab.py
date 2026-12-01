@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 38 lab, REAL calls. An agent is shown a week-over-week table for one product and asked to name the one driver of the change.
+"""Chapter 24 lab, REAL calls. An agent is shown a week-over-week table for one product and asked to name the one driver of the change.
 Scenarios: 6 drivers x 4 products x K=2 seeds = 48, each shown two ways: T (spend and calls only) and D (calls, tokens per call, dear-model share, cache read share, price index, untagged share).
 Models: claude-haiku-4-5-20251001 and claude-haiku-5-5 (thinking disabled, max_tokens 300). The true driver is known by construction. Output runs/explainer-lab-2026-11-11.json."""
 import os, sys, json, time

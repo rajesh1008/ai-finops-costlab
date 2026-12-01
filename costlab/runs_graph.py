@@ -1,4 +1,4 @@
-"""Chapter 7: roll call-grain cost up a run graph (session -> run -> subrun) and summarise the tail."""
+"""Chapter 5: roll call-grain cost up a run graph (session -> run -> subrun) and summarise the tail."""
 from dataclasses import dataclass, field
 from collections import defaultdict
 import random

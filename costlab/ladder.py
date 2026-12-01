@@ -1,5 +1,5 @@
-"""Chapters 27-29: shared pieces for the degradation-ladder, shadow-mode and judge-cost labs.
-SYNTHETIC Fieldstone handbook (160 clauses, same generator as the Chapter 24-26 labs), question templates, a deterministic (no-model) rung, an exact-match cache,
+"""Chapters 18-19: shared pieces for the degradation-ladder, shadow-mode and judge-cost labs.
+SYNTHETIC Fieldstone handbook (160 clauses, same generator as the Chapter 17-18 labs), question templates, a deterministic (no-model) rung, an exact-match cache,
 a pace-based ladder controller, a scorer, and the small statistics the three chapters use (Wilson interval, paired difference, prediction-powered estimate).
 Everything here is deterministic given a seed; model calls live in scripts/."""
 import math, random, re

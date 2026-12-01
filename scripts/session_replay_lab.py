@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ch7 lab (44th run). REAL calls. A scripted 12-turn support session where every turn resends the full history (the stateless API).
+"""Ch5 lab. REAL calls. A scripted 12-turn support session where every turn resends the full history (the stateless API).
 Measures input tokens per turn from usage, compares with the quadratic prediction, and compares to a 'summarise at turn 6' variant.
 3 sessions x (12 plain + 12 with a folded history) = 72 calls max. Cap 80 output tokens. Model claude-haiku-4-5-20251001. Key from env only."""
 import os, sys, json

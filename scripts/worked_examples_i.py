@@ -1,4 +1,4 @@
-"""Arithmetic behind the forty-fifth run's Ch1 and Ch3 sections. Every input is invented and labelled so in the book."""
+"""Arithmetic behind the 's Ch1 and Ch3 sections. Every input is invented and labelled so in the book."""
 import math, random
 
 def split_range(month, mixed, out_share_lo, out_share_hi, out_known, in_known):
@@ -61,5 +61,5 @@ if __name__ == "__main__":
     L = queue_population()
     print("== Ch3 queue top-k shares", [(k, round(top_k_share(L, k), 3)) for k in (5, 10, 20, 40, 100)], "largest", round(L[0]), "median", round(L[len(L)//2], 1))
     print("== Ch3 sample estimate k=40", [round(x, 3) for x in sample_estimate(L, 40)], "k=100", [round(x, 3) for x in sample_estimate(L, 100)])
-    print("== Ch12 price rise", breakeven_loss(40, .10, 22), price_rise(40, .10, [(20, 60, .30), (80, 12.5, .05)]), price_rise(40, .10, [(20, 60, .10), (80, 12.5, .10)])[1], price_rise(40, .10, [(20, 60, 0.0), (80, 12.5, .20)])[1])
-    print("== Ch6 series", series_count([7, 12, 2400, 6, 3]), occupied_series(2400, 2.5, 1.8, 1.6, 2), series_count([7, 12, 6, 3]), [round(monthly_series_cost(x), 2) for x in (3628800, 34560, 1512)])
+    print("== Ch8 price rise", breakeven_loss(40, .10, 22), price_rise(40, .10, [(20, 60, .30), (80, 12.5, .05)]), price_rise(40, .10, [(20, 60, .10), (80, 12.5, .10)])[1], price_rise(40, .10, [(20, 60, 0.0), (80, 12.5, .20)])[1])
+    print("== Ch4 series", series_count([7, 12, 2400, 6, 3]), occupied_series(2400, 2.5, 1.8, 1.6, 2), series_count([7, 12, 6, 3]), [round(monthly_series_cost(x), 2) for x in (3628800, 34560, 1512)])

@@ -1,4 +1,4 @@
-"""Chapter 42 follow-up (nineteenth run): a HARD variant of the owner-recovery lab. SYNTHETIC, author-written requests for four features whose user messages overlap
+"""Chapter 26 follow-up: a HARD variant of the owner-recovery lab. SYNTHETIC, author-written requests for four features whose user messages overlap
 (all concern workspace metrics), with a generic system prompt shared by every feature in view G. Ground truth is the feature that generated the template; two template
 families (metric_explainer vs support_assistant) are deliberately close and some labels are contestable. Reuses parse_label, score and confusion from firstmeter."""
 import random

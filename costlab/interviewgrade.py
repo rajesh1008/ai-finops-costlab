@@ -1,4 +1,4 @@
-"""Chapter 47: extract (question, strong answer, weak answer) triples from the book's own Interview Questions and Answers sections, and score pairwise grading with position and length controls."""
+"""Chapter 29: extract (question, strong answer, weak answer) triples from the book's own Interview Questions and Answers sections, and score pairwise grading with position and length controls."""
 import re, glob, random
 def extract(manuscript_glob):
     out = []

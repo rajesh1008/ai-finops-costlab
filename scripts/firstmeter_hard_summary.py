@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ch42 follow-up summary of runs/firstmeter-hard-lab-2026-11-11.json (offline)."""
+"""Ch26 follow-up summary of runs/firstmeter-hard-lab-2026-11-11.json (offline)."""
 import json
 from pathlib import Path
 from costlab.firstmeter_hard import parse_hard, HARD

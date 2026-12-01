@@ -1,4 +1,4 @@
-"""Chapter 23: the retrieval bill. Footprint and re-index arithmetic, a pure-python BM25, and a content-hash incremental indexer.
+"""Chapter 16: the retrieval bill. Footprint and re-index arithmetic, a pure-python BM25, and a content-hash incremental indexer.
 Sizes and price inputs are ASSUMED unless a source is cited in the chapter. Synthetic corpus only."""
 import math, re, hashlib, random
 from collections import Counter

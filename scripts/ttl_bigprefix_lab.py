@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ch18 lab (53rd run). REAL calls. What does a ~30,000-token prefix cost to write with the 5-minute and the 1-hour
+"""Ch12 lab. REAL calls. What does a ~30,000-token prefix cost to write with the 5-minute and the 1-hour
 cache lifetime, and what do the next three reads (2 s apart) cost? 3 chains per arm, own nonce, max_tokens 8.
 Cost from usage fields. Model claude-haiku-4-5-20251001. Key from env only, never printed."""
 import os, sys, json, time

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 24 lab. REAL calls, claude-haiku-4-5. A tool-using agent answers the Chapter 23 question ('which references apply to tier T with a retention window of D days')
+"""Chapter 17 lab. REAL calls, claude-haiku-4-5. A tool-using agent answers the Chapter 16 question ('which references apply to tier T with a retention window of D days')
 over the SYNTHETIC 160-clause handbook. Tools: search(query) returns the top 3 clauses by BM25 (a retriever that sometimes misses), submit(references) ends the run.
 Step cap 10. 40 questions x 3 repeats = 120 runs, default temperature. Records per-step billed tokens. Never prints the key."""
 import os, sys, json, time, re

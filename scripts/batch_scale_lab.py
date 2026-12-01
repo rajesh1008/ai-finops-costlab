@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 20 second setting, REAL Message Batches calls. Three batches submitted at once (10, 100 and 400 requests), each request one of the SYNTHETIC handbook questions (seed 201, top-3 BM25 clauses pasted in)
+"""Chapter 14 second setting, REAL Message Batches calls. Three batches submitted at once (10, 100 and 400 requests), each request one of the SYNTHETIC handbook questions (seed 201, top-3 BM25 clauses pasted in)
 on claude-haiku-5-5 with thinking disabled and max_tokens 100, plus a synchronous run of the first 100 of the same requests (6 workers) for price, tokens and accuracy. Wall times use the API's own created_at and ended_at for batches.
 Batch price is the placeholder table times 0.5 (vendor page opened 10 Nov 2026). Errors are recorded. Never prints the key."""
 import os, sys, json, time

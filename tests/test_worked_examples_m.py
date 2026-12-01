@@ -1,6 +1,6 @@
 import sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "scripts"))
-import ch48_run_sims2 as S
+import worked_examples_m as S
 def test_all():
     assert S.store_gb(2_000_000, 1200, 400) == 960.0
     assert abs(S.store_cost(960, 0.023) - 22.08) < 1e-9

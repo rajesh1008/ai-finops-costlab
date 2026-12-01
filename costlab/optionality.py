@@ -1,4 +1,4 @@
-"""Chapter 31: the price of keeping a second vendor warm. ASSUMED parameters throughout; the structure is the point.
+"""Chapter 20: the price of keeping a second vendor warm. ASSUMED parameters throughout; the structure is the point.
 Annual value of optionality = P(event) x saving fraction x annual spend x share of the year left after the switch. Annual cost = standing cost of parity tests, a second contract and engineer time."""
 
 def annual_value(spend, p_event, saving, year_share_left=0.5):

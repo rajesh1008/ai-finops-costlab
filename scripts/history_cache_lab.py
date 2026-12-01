@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ch18 lab (47th run). REAL calls. A 10-turn conversation whose history grows by about 700 tokens a turn on a ~5k-token system document.
+"""Ch12 lab. REAL calls. A 10-turn conversation whose history grows by about 700 tokens a turn on a ~5k-token system document.
 Three arms: none (no cache_control), static (breakpoint on the system block only), moving (breakpoint on the system block and on the last user message each turn).
 Each (arm, repeat) uses its own nonce so arms cannot read each other's cache. 3 arms x 4 repeats x 10 turns = 120 calls on claude-haiku-4-5.
 Cost is computed from the usage fields the API returned. Key from env only, never printed."""

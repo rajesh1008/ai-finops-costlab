@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ch17 lab (37th run). REAL calls. Does a model's self-reported confidence separate its right answers from its wrong ones, so that a cascade could escalate only the doubtful calls? 12 tickets (6 plain, 6 that need a stated routing policy), 1 model, 3 repeats = 36 calls. Full replies stored. Key from env only."""
+"""Ch11 lab. REAL calls. Does a model's self-reported confidence separate its right answers from its wrong ones, so that a cascade could escalate only the doubtful calls? 12 tickets (6 plain, 6 that need a stated routing policy), 1 model, 3 repeats = 36 calls. Full replies stored. Key from env only."""
 import os, sys, json
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor

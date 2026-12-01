@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 11 and 39 lab. REAL calls. Does a one-line brevity instruction cut billed output tokens, and does it cost correctness? 10 questions with a single checkable answer (computed here, never judged by a model), 4 instruction variants, 2 models, 2 repeats, max_tokens 1500."""
+"""Chapter 8 and 24 lab. REAL calls. Does a one-line brevity instruction cut billed output tokens, and does it cost correctness? 10 questions with a single checkable answer (computed here, never judged by a model), 4 instruction variants, 2 models, 2 repeats, max_tokens 1500."""
 import os, sys, json, re
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor

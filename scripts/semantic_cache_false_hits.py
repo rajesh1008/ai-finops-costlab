@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 18 lab (no API). SYNTHETIC question pairs (seed 18) and a character-trigram cosine as a stand-in for an embedding.
+"""Chapter 12 lab (no API). SYNTHETIC question pairs (seed 18) and a character-trigram cosine as a stand-in for an embedding.
 This is not a neural encoder; the point is the shape of the threshold trade-off and the cost arithmetic, not a model ranking."""
 from costlab.cachelab import *
 pairs = make_pairs()

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 20 arithmetic (no API). All volumes, hourly prices and throughputs are ASSUMED and labelled in the text."""
+"""Chapter 14 arithmetic (no API). All volumes, hourly prices and throughputs are ASSUMED and labelled in the text."""
 from costlab.serving import *
 print("== batch share (ASSUMED monthly synchronous spend $40,000, batch factor 0.5 from the vendor page)")
 for share in (0.05, 0.10, 0.30, 0.50):

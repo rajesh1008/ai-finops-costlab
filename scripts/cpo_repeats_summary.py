@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 11 offline summary of cpo-repeats-lab. How wide is the interval on cost per correct answer as the number of items grows? Resamples ITEMS (with their repeats) 4000 times, seed 11. Placeholder prices from costlab.prices."""
+"""Chapter 8 offline summary of cpo-repeats-lab. How wide is the interval on cost per correct answer as the number of items grows? Resamples ITEMS (with their repeats) 4000 times, seed 11. Placeholder prices from costlab.prices."""
 import json, random
 from pathlib import Path
 from costlab.prices import PLACEHOLDER_USD_PER_MTIOK as P

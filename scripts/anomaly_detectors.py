@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 10: four ways to catch the Chapter 9 runaway, and what each costs in false alarms and in dollars. SYNTHETIC."""
+"""Chapter 7: four ways to catch the Chapter 6 runaway, and what each costs in false alarms and in dollars. SYNTHETIC."""
 import sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 from costlab.views import generate, daily, top_sessions

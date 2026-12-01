@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ch23 lab (40th run). REAL calls. Does a model-based reranker pay for itself? 12 invented near-duplicate plan passages (as gold_position_lab). 20 questions x 2 models.
+"""Ch16 lab. REAL calls. Does a model-based reranker pay for itself? 12 invented near-duplicate plan passages (as gold_position_lab). 20 questions x 2 models.
 Condition direct: all 12 passages + question -> answer. Condition rerank: call 1 shows the 12 numbered passages and asks for the ids of the 2 most useful (short output); call 2 answers from only those 2.
 Per question 3 calls (token cap 400 on every call; a first run with a cap of 20 on the rerank call truncated haiku-5-5 thinking and is kept as runs/llm-rerank-lab-2026-11-13-cap20-truncated.jsonl) per model = 120 calls. Gold passage placed at position 1, 6 or 12 by question index. Full replies stored. Key from env only."""
 import os, sys, json, random, re

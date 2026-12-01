@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 30: commitment scenarios. Arithmetic over SYNTHETIC Fieldstone usage; the 5.99x per-task price move comes from the recorded shadow run (see tokenizer_summary.py).
+"""Chapter 20: commitment scenarios. Arithmetic over SYNTHETIC Fieldstone usage; the 5.99x per-task price move comes from the recorded shadow run (see tokenizer_summary.py).
 ASSUMED: 15 percent committed-spend discount, 12-month term, usage starts $60,000 a month at list. No vendor offers these terms as published rates."""
 import statistics
 from costlab.commitments import *

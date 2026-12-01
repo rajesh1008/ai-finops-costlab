@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 26 follow-up (twenty-first run). REAL calls. Why did haiku-5-5 hit every ceiling up to 800? Record block types, text chars and output tokens at larger ceilings, 10 tasks x 2 caps x 1 repeat."""
+"""Chapter 18 follow-up. REAL calls. Why did haiku-5-5 hit every ceiling up to 800? Record block types, text chars and output tokens at larger ceilings, 10 tasks x 2 caps x 1 repeat."""
 import os, sys, json, re
 from pathlib import Path
 from anthropic import Anthropic

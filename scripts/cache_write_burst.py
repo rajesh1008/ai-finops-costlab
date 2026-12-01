@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ch9 / Ch18 (51st run). Find cache-write bursts: two or more calls with the same prefix that both WROTE the cache
+"""Ch6 / Ch12. Find cache-write bursts: two or more calls with the same prefix that both WROTE the cache
 and started within WINDOW seconds of each other. Reads the stagger-lab JSONL files (each chain = one prefix).
 Usage: python scripts/cache_write_burst.py runs/cache-substagger-lab-2026-11-15.jsonl [window_s]"""
 import sys, json

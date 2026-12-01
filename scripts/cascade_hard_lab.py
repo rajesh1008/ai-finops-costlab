@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 17 follow-up lab (nineteenth run), REAL calls. 40 harder SYNTHETIC billing problems (costlab/cascade_hard.py, seed 19). Arms: H45 x2, H55 x2, S46 x1 answering in prose (max_tokens 400),
+"""Chapter 11 follow-up lab, REAL calls. 40 harder SYNTHETIC billing problems (costlab/cascade_hard.py, seed 19). Arms: H45 x2, H55 x2, S46 x1 answering in prose (max_tokens 400),
 and EXPR: claude-haiku-5-5 (thinking disabled) asked for one arithmetic expression only, evaluated by the harness. 40 x (2+2+1+1) = 240 calls. Output runs/cascade-hard-lab-2026-11-11.json. Never prints the key."""
 import os, sys, json, time
 from concurrent.futures import ThreadPoolExecutor

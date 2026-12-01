@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 18 lab, repeat and floor search. REAL calls. Each prompt size is sent three times per model (fresh salt each time, so no shared cache). Haiku 4.5 gets the original nine sizes; haiku 5.5 gets those plus smaller sizes (20 to 250 target tokens) to look for its cache floor below 651 tokens. cache_control on the whole system block, max_tokens 5. Reports actual prompt size and whether a cache write happened."""
+"""Chapter 12 lab, repeat and floor search. REAL calls. Each prompt size is sent three times per model (fresh salt each time, so no shared cache). Haiku 4.5 gets the original nine sizes; haiku 5.5 gets those plus smaller sizes (20 to 250 target tokens) to look for its cache floor below 651 tokens. cache_control on the whole system block, max_tokens 5. Reports actual prompt size and whether a cache write happened."""
 import os, sys, json, random, time
 from pathlib import Path
 MODELS = {"claude-haiku-4-5-20251001": [300, 500, 800, 1100, 1500, 2100, 3000, 4200, 5000],

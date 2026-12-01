@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 6 failure injection: a team is renamed and a product moves, both in the middle of October.
+"""Chapter 4 failure injection: a team is renamed and a product moves, both in the middle of October.
 
 SYNTHETIC. Daily cost for the nl-query product is $21,000 over October, spread evenly for clarity.
 We compare two ways to roll the month up by team: as-of the date of spend (effective-dated), and

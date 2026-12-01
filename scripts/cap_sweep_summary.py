@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 26 cap sweep: arithmetic over cap-sweep-lab and budget-policy-lab JSON. No API. Caps 0.003, 0.006, 0.020 from the sweep; 0.012 and the uncapped arm from the original lab (different sampling draws)."""
+"""Chapter 18 cap sweep: arithmetic over cap-sweep-lab and budget-policy-lab JSON. No API. Caps 0.003, 0.006, 0.020 from the sweep; 0.012 and the uncapped arm from the original lab (different sampling draws)."""
 import json
 from pathlib import Path
 from costlab.agentrun import run_cost

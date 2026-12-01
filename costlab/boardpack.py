@@ -1,4 +1,4 @@
-"""Chapter 40: the numbers behind a board pack line. Unit costs come from REAL usage fields (scripts/boardpack_lab.py); volumes, human handling cost, rework cost, platform cost and revenue per outcome are ASSUMED, labelled in the chapter.
+"""Chapter 25: the numbers behind a board pack line. Unit costs come from REAL usage fields (scripts/boardpack_lab.py); volumes, human handling cost, rework cost, platform cost and revenue per outcome are ASSUMED, labelled in the chapter.
 Prices come from the dated placeholder table in prices.py."""
 import random, re
 from costlab.prices import PLACEHOLDER_USD_PER_MTIOK as P

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ch7 / Ch19 lab (46th run). REAL calls. 13-turn session. Turns 1-6 each state one invented policy rule WITH an exception.
+"""Ch5 / Ch13 lab. REAL calls. 13-turn session. Turns 1-6 each state one invented policy rule WITH an exception.
 Turns 7-12 are unrelated filler. Turn 13 asks eight scenario questions that need the rules and their exceptions; graded by code.
 Plain: full history resent each turn. Folded: after turn 6 the model writes a summary (max 400 tokens, one real counted call) and history is replaced.
 8 sessions x (13 + 14) = 216 calls on claude-haiku-4-5. Key from env only, never printed."""

@@ -1,4 +1,4 @@
-"""Chapter 30: commitment arithmetic. SYNTHETIC usage paths and ASSUMED discounts; nothing here is a vendor term.
+"""Chapter 20: commitment arithmetic. SYNTHETIC usage paths and ASSUMED discounts; nothing here is a vendor term.
 Three shapes: a spend commitment (dollar floor over a term), a price move that leaves the commitment denominated in old-price dollars, and provisioned capacity against a diurnal demand curve."""
 import math, random
 

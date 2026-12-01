@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 35 follow-up, REAL calls. Same 120 questions, contract and K=3 as model_change_lab.py, claude-haiku-5-5, thinking disabled, one repair of the B1 setting:
+"""Chapter 22 follow-up, REAL calls. Same 120 questions, contract and K=3 as model_change_lab.py, claude-haiku-5-5, thinking disabled, one repair of the B1 setting:
   B3  thinking disabled, max_tokens 200, and a sentence in the prompt: the reply must start with the JSON object, with no text before or after it
 Only B3 is run. Prefill and other thinking budgets are not tested. Errors are recorded."""
 import os, sys, json, time

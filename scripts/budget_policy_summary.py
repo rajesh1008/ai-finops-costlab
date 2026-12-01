@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 26: arithmetic over the recorded budget-policy-lab JSON. No API. haiku-4-5 placeholder rates. Policies: none (cap 16 steps), hard (kill at $0.012), aware (budget note in every tool result, kill at $0.012)."""
+"""Chapter 18: arithmetic over the recorded budget-policy-lab JSON. No API. haiku-4-5 placeholder rates. Policies: none (cap 16 steps), hard (kill at $0.012), aware (budget note in every tool result, kill at $0.012)."""
 import json
 from collections import Counter
 from pathlib import Path

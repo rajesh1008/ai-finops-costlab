@@ -1,6 +1,6 @@
 import sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "scripts"))
-import ch48_run_sims3 as S
+import worked_examples_n as S
 def test_all():
     assert abs(S.task_cost(2000, 300, 0, 3, 15) - 0.0105) < 1e-12 and abs(S.task_cost(2000, 300, 4000, 3, 15) - 0.0705) < 1e-12
     assert S.unmetered(240000, 0.07) == 16800.000000000004 or abs(S.unmetered(240000, 0.07) - 16800) < 1e-6

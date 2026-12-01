@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 47 lab, REAL calls. 40 triples sampled (seed 11) from the book's own Q&A sections. Pairwise: the model sees a question and two answers and says which is better, A or B.
+"""Chapter 29 lab, REAL calls. 40 triples sampled (seed 11) from the book's own Q&A sections. Pairwise: the model sees a question and two answers and says which is better, A or B.
 Conditions: F (full strong vs weak), T (strong truncated to its first sentence vs weak). Both orders. 2 models x 2 conditions x 40 x 2 orders = 320 calls. Output runs/interview-grade-lab-2026-11-11.json. Never prints the key."""
 import os, sys, json, time
 from concurrent.futures import ThreadPoolExecutor

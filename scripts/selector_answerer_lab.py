@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ch23 lab (41st run). REAL calls. Cheap selector + dearer answerer. 40 invented near-duplicate plan passages, 20 questions.
+"""Ch16 lab. REAL calls. Cheap selector + dearer answerer. 40 invented near-duplicate plan passages, 20 questions.
 Path A (baseline): answerer model reads all 40 passages. Path B: selector model (cheap) reads all 40 and returns the ids of the 2 most useful;
 answerer model reads only those 2. 3 calls per question (A, selector, answerer) = 60 calls. Gold at position 1, 20 or 40. Token cap 600 on every call.
 Selector = claude-haiku-5-5 (lower list price, reasons before answering); answerer = claude-haiku-4-5-20251001. Key from env only; full replies stored."""

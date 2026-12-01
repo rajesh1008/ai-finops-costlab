@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 38 summary of the explainer lab."""
+"""Chapter 24 summary of the explainer lab."""
 import json, re
 from collections import Counter, defaultdict
 from pathlib import Path

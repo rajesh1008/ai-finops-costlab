@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 27: arithmetic over ladder-lab-2026-11-10.json (no API). Placeholder rates: haiku-4-5 $1/$5, haiku-5-5 $0.10/$0.50 per M tokens (costlab.prices).
+"""Chapter 18: arithmetic over ladder-lab-2026-11-10.json (no API). Placeholder rates: haiku-4-5 $1/$5, haiku-5-5 $0.10/$0.50 per M tokens (costlab.prices).
 Part 1: per-rung cost and accuracy by template. Part 2: replay a SYNTHETIC day (Zipf-repeating stream over the 120 measured questions, 5,000 requests, 8 percent of clauses revised so cached answers can be stale) under three policies and four budgets, 200 seeds each."""
 import json, random, statistics as st
 from pathlib import Path

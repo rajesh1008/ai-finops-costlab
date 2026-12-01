@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 18 lab, narrowing the haiku 4.5 cache boundary around the documented 4,096 tokens. REAL calls. Targets 3000 to 3800, three repeats each."""
+"""Chapter 12 lab, narrowing the haiku 4.5 cache boundary around the documented 4,096 tokens. REAL calls. Targets 3000 to 3800, three repeats each."""
 import os, sys, json, time
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))

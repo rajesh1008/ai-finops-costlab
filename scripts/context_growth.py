@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 7: why step count is not linear in cost. ASSUMED: floor 613 (lab), each step appends 300 tokens
+"""Chapter 5: why step count is not linear in cost. ASSUMED: floor 613 (lab), each step appends 300 tokens
 (tool result plus reply), output 80 tokens a step, placeholder rates $1 in / $5 out per million, no caching.
 Then the same with cached history read at 0.1x and a write premium of 1.25x on each new 300 tokens."""
 FLOOR, ADD, OUT = 613, 300, 80

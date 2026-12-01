@@ -1,6 +1,6 @@
 import sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "scripts"))
-import ch43_run_sims as s
+import worked_examples_g as s
 
 def test_ladder_reach_zero_with_terminal_rung():
     exp, reach = s.ladder_expected([0.97, 0.90, 1.0], [0.012, 0.003, 0.0])

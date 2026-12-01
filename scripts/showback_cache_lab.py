@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 36 lab, REAL calls. Three teams share one cached prefix (the synthetic handbook, about 7,500 tokens) on claude-haiku-4-5.
+"""Chapter 23 lab, REAL calls. Three teams share one cached prefix (the synthetic handbook, about 7,500 tokens) on claude-haiku-4-5.
 Arm C: prefix cached (cache_control). Arm U: same questions, no cache_control. 36 calls per arm, teams support (12), product (18), data (6), interleaved by seed 360.
 Output: runs/showback-cache-lab-2026-11-11.json. No key is read or printed; the SDK reads ANTHROPIC_API_KEY from the environment."""
 import os, sys, json, random, time

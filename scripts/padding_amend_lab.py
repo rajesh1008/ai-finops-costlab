@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 19 follow-up lab (twentieth run), written after padding_position_lab.py returned 100 percent everywhere. REAL calls.
+"""Chapter 13 follow-up lab, written after padding_position_lab.py returned 100 percent everywhere. REAL calls.
 Harder: the document holds an old rule and an amendment that replaces it, plus a near-miss code (one digit different) with its own number.
 Order A: old rule early, amendment late. Order B: amendment early, old rule late (the stale-later trap). Sizes 80, 320, 960 filler clauses. 10 q x 3 x 2 x 2 models = 120 calls."""
 import os, sys, json, time, random

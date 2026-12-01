@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 24 follow-up (nineteenth run), OFFLINE replay of the 16 recorded 20-step runs of runs/loop-growth-lab-2026-11-11.json (real token counts). After k completed calls, forecast the total tokens of a 20-call run two ways:
+"""Chapter 17 follow-up, OFFLINE replay of the 16 recorded 20-step runs of runs/loop-growth-lab-2026-11-11.json (real token counts). After k completed calls, forecast the total tokens of a 20-call run two ways:
 (naive) tokens so far divided by k, times 20; (growth) fit input length linear in call number on the k calls seen (least squares), extrapolate the input of calls k+1..20, add the mean output per call so far.
 Report mean absolute percentage error against the recorded total, and the mean signed error (negative means underestimate). Output runs/run-forecast-replay-2026-11-11.txt."""
 import json, statistics as st

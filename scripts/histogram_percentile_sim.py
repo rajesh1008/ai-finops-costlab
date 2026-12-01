@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Chapter 9 offline simulation (no API calls). Error in p95 and p99 of session cost when read back from histogram buckets by linear interpolation. 100,000 lognormal session costs (median $0.011, sigma 1.1), seed 9. Invented parameters."""
+"""Chapter 6 offline simulation (no API calls). Error in p95 and p99 of session cost when read back from histogram buckets by linear interpolation. 100,000 lognormal session costs (median $0.011, sigma 1.1), seed 9. Invented parameters."""
 import math, random
-print('--- Ch9 histogram p95')
+print('--- Ch6 histogram p95')
 r=random.Random(9)
 x=sorted(r.lognormvariate(math.log(0.011),1.1) for _ in range(100000))
 true95=x[int(.95*len(x))-1]; true99=x[int(.99*len(x))-1]

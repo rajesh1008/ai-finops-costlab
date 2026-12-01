@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""40th run offline seeded sims (no API calls). Illustrative inputs, all invented. Prints figures used in Ch5, Ch8, Ch15, Ch16, Ch20, Ch30."""
+"""seeded sims (no API calls). Illustrative inputs, all invented. Prints figures used in Ch4, Ch6, Ch10, Ch11, Ch14, Ch20."""
 import random, math, statistics as st
 def ch5_sampling(seed=5):
     r = random.Random(seed); n = 200_000

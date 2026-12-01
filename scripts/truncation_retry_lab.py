@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ch22 lab (42nd run). REAL calls. A reply cut off by max_tokens is billed in full and is not an error. Does a blind retry at the same cap repeat the cut?
+"""Ch15 lab. REAL calls. A reply cut off by max_tokens is billed in full and is not an error. Does a blind retry at the same cap repeat the cut?
 8 prompts x caps (50,100,200,400) x 2 models, plus a second identical pass at caps 100 and 200 (the blind retry) = 96 calls. Key from env only."""
 import os, sys, json
 from pathlib import Path

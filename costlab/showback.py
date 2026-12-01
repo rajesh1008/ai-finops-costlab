@@ -1,4 +1,4 @@
-"""Chapter 36: allocation rules for shared and metered AI spend. Pure functions, no network."""
+"""Chapter 23: allocation rules for shared and metered AI spend. Pure functions, no network."""
 from costlab.prices import PLACEHOLDER_USD_PER_MTIOK as P
 
 
@@ -57,7 +57,7 @@ def misallocation(alloc, truth):
 
 
 def monthly_tco(fee=0.0, infra=0.0, h_run=0.0, h_build=0.0, rate=0.0, months=24):
-    """The build-versus-buy formula used in Chapter 38: F + I + H_run*R + H_build*R/M."""
+    """The build-versus-buy formula used in Chapter 24: F + I + H_run*R + H_build*R/M."""
     return fee + infra + h_run * rate + h_build * rate / months
 
 

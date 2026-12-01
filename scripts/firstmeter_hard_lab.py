@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 42 follow-up lab (nineteenth run), REAL calls. 120 SYNTHETIC requests (4 overlapping features x 30). View U: user message only. View G: a generic system prompt shared by all
+"""Chapter 26 follow-up lab, REAL calls. 120 SYNTHETIC requests (4 overlapping features x 30). View U: user message only. View G: a generic system prompt shared by all
 features plus the user message. Two models (claude-haiku-4-5-20251001, claude-haiku-5-5 thinking disabled), unknown allowed. 120 x 2 x 2 = 480 calls. Output runs/firstmeter-hard-lab-2026-11-11.json."""
 import os, sys, json, time
 from concurrent.futures import ThreadPoolExecutor

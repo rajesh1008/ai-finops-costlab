@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 48 lab, REAL calls. Canary battery on claude-haiku-4-5-20251001 and claude-haiku-5-5 (thinking disabled):
+"""Chapter 30 lab, REAL calls. Canary battery on claude-haiku-4-5-20251001 and claude-haiku-5-5 (thinking disabled):
  1. count_tokens equals usage.input_tokens on 10 prompts of rising length (max_tokens 5).  2. count_tokens twice gives the same number.
  3. cache: a prefix of about 3,000 and about 5,000 tokens with cache_control; the second identical call must read the cache only at or above the documented minimum (4,096 for haiku-4-5; haiku-5-5 minimum is read from the observation, not assumed).
 Output runs/canary-lab-2026-11-11.json. Never prints the key."""

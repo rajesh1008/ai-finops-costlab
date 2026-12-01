@@ -1,4 +1,4 @@
-"""Chapter 15: what an outcome-priced agent earns, and what a buyer really pays per true resolution.
+"""Chapter 10: what an outcome-priced agent earns, and what a buyer really pays per true resolution.
 SYNTHETIC inputs; every parameter is an assumption stated in the script that calls this."""
 import random
 

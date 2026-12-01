@@ -1,4 +1,4 @@
-"""Tags that survive (Chapter 5).
+"""Tags that survive (Chapter 4).
 
 Product, team and environment come from the credential's registry entry, never from a header the
 caller sets. A caller may supply only allow-listed attribution keys (feature, tenant), and unknown

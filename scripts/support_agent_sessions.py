@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 5 and 7 lab: run a toy support agent through the Meter and log every call.
+"""Chapter 4 and 5 lab: run a toy support agent through the Meter and log every call.
 
 Real calls to claude-haiku-4-5. The ticket data is synthetic. One scenario injects a failure:
 the lookup tool keeps answering 'index busy, retry', which a naive agent obeys until the cap.

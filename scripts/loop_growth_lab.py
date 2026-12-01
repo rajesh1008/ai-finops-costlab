@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 44 follow-up (nineteenth run), REAL calls. The always-has_more paginated tool of killswitch_pages_lab.py, no control, ceiling 20 steps, per-step input and output tokens RECORDED.
+"""Chapter 27 follow-up, REAL calls. The always-has_more paginated tool of killswitch_pages_lab.py, no control, ceiling 20 steps, per-step input and output tokens RECORDED.
 8 runs per model (claude-haiku-4-5-20251001, claude-haiku-5-5 thinking disabled) = 16 runs, about 320 calls. Output runs/loop-growth-lab-2026-11-11.json. Never prints the key."""
 import os, sys, json, time
 from concurrent.futures import ThreadPoolExecutor

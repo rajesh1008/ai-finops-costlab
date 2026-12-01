@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 2 and 18 lab: measure what a prompt-cache write and read do to the usage fields.
+"""Chapter 2 and 12 lab: measure what a prompt-cache write and read do to the usage fields.
 
 Real calls to claude-haiku-4-5. A synthetic policy handbook of several thousand tokens is the
 cached prefix. Five identical-prefix calls with different questions; the first writes, the rest read.

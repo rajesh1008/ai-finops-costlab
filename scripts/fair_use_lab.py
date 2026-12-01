@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 33: customer-facing cap designs against a SYNTHETIC population of 5,000 customers whose run costs are the REAL per-run costs of the Chapter 24 chain lab (120 runs, haiku-4-5 placeholder rates).
+"""Chapter 21: customer-facing cap designs against a SYNTHETIC population of 5,000 customers whose run costs are the REAL per-run costs of the Chapter 17 chain lab (120 runs, haiku-4-5 placeholder rates).
 Types and run counts are my own construction (90 percent normal, 8 percent heavy_task, 2 percent automated); plan price $3.00 a month is ASSUMED. This tests the shape of a cap, not any product."""
 import json, statistics
 from pathlib import Path

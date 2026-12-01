@@ -1,4 +1,4 @@
-"""Chapter 33: customer-facing caps against a population. Per-run costs are REAL (the 120 dependent-lookup agent runs of the Chapter 24 chain lab, haiku-4-5 placeholder rates).
+"""Chapter 21: customer-facing caps against a population. Per-run costs are REAL (the 120 dependent-lookup agent runs of the Chapter 17 chain lab, haiku-4-5 placeholder rates).
 The customers, their run counts and their types are SYNTHETIC and drawn here; plan price is ASSUMED. A cap is a function from a customer-month to (runs allowed, cost admitted)."""
 import random, statistics
 

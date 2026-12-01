@@ -1,6 +1,6 @@
 import sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "scripts"))
-from ch45_run_sims import *
+from worked_examples_i import *
 
 def test_split_range():
     a, b, c, d = split_range(180000, 43400, 0.2, 0.6, 30750, 33600)

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run 39 lab. REAL calls. Same prompt repeated N times at default temperature on haiku-4-5: how much does billed output vary? Three prompts (closed, semi-open, open), 10 repeats each, max_tokens 400."""
+"""Lab. REAL calls. Same prompt repeated N times at default temperature on haiku-4-5: how much does billed output vary? Three prompts (closed, semi-open, open), 10 repeats each, max_tokens 400."""
 import os, sys, json, time, statistics as st
 from pathlib import Path
 M = "claude-haiku-4-5-20251001"

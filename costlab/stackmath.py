@@ -1,4 +1,4 @@
-"""Chapter 43: arithmetic for stacking levers. Savings measured per arm against a baseline; the naive sum of single-lever savings versus the measured combined saving."""
+"""Chapter 26: arithmetic for stacking levers. Savings measured per arm against a baseline; the naive sum of single-lever savings versus the measured combined saving."""
 def arm_cost(rows, price):
     """rows: dicts with in, out, cr, cw. price: dict input, output, cache_read, cache_write per million tokens. Returns total USD."""
     return sum(r["in"] * price["input"] + r["out"] * price["output"] + r["cr"] * price["cache_read"] + r["cw"] * price["cache_write"] for r in rows) / 1e6

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 43 summary of runs/levers-stack-lab-2026-11-11.json."""
+"""Chapter 26 summary of runs/levers-stack-lab-2026-11-11.json."""
 import json
 from pathlib import Path
 from costlab.prices import PLACEHOLDER_USD_PER_MTIOK as P

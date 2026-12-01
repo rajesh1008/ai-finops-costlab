@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 46 lab, REAL calls. 30 author-written vignettes; each model is shown the list of 30 anti-pattern names (condition N) or the 30 controls (condition C), with ids, and asked for the single best id.
+"""Chapter 28 lab, REAL calls. 30 author-written vignettes; each model is shown the list of 30 anti-pattern names (condition N) or the 30 controls (condition C), with ids, and asked for the single best id.
 2 models x 2 conditions x 30 vignettes x 2 reps = 240 calls. Output runs/antipattern-lab-2026-11-11.json. Never prints the key."""
 import os, sys, json, time, re
 from concurrent.futures import ThreadPoolExecutor

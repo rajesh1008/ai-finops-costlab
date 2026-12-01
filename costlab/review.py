@@ -1,4 +1,4 @@
-"""Chapter 37: a weekly AI cost review as code. SYNTHETIC Fieldstone weekly data with planted events, three review types, and a sequential-substitution decomposition."""
+"""Chapter 23: a weekly AI cost review as code. SYNTHETIC Fieldstone weekly data with planted events, three review types, and a sequential-substitution decomposition."""
 import random, statistics
 
 PRODUCTS = ["support-agent", "handbook", "extraction", "search", "reports", "sales-email", "evals"]

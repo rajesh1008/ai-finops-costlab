@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 14: what a published price-decline rate is worth to one product, net of the cost of moving. ARITHMETIC on stated assumptions. No API.
+"""Chapter 9: what a published price-decline rate is worth to one product, net of the cost of moving. ARITHMETIC on stated assumptions. No API.
 
 The decline rates are Epoch AI's published frontier averages (47% a quarter average; 66% at state-of-the-art debut and 32% two years later).
 Epoch warns that real users do not sit on the frontier. `captured` is the share of the published decline this product is assumed to realise.

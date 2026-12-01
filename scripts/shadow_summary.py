@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 28: arithmetic over shadow-lab-2026-11-10.json (no API). Placeholder rates haiku-4-5 $1/$5, haiku-5-5 $0.10/$0.50 per M.
+"""Chapter 19: arithmetic over shadow-lab-2026-11-10.json (no API). Placeholder rates haiku-4-5 $1/$5, haiku-5-5 $0.10/$0.50 per M.
 Part 1 paired comparison of incumbent and candidate on 300 measured questions. Part 2 SYNTHETIC shadow programs on a 3,000-requests-a-day assistant: sample fraction, decision rule, days to decide, spend, break-even; with and without an injected candidate regression."""
 import json, random, statistics as st, math
 from pathlib import Path

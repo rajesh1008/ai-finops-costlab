@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 5: what the in-process Meter wrapper adds per call, measured on this box.
+"""Chapter 4: what the in-process Meter wrapper adds per call, measured on this box.
 
 No network and no API: a fake client returns instantly, so every microsecond measured is the
 wrapper's own work (price estimate, record build, one JSON line appended to a file). This is NOT

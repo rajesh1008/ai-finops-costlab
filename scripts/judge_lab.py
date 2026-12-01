@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 29 lab, REAL calls. Items: the 300 incumbent answers recorded by shadow_lab.py, plus 150 SYNTHETIC corruptions (a correct incumbent answer whose retention window is replaced by a different number; intended to be wrong; one of them still passes the scorer because the original named a different clause).
+"""Chapter 19 lab, REAL calls. Items: the 300 incumbent answers recorded by shadow_lab.py, plus 150 SYNTHETIC corruptions (a correct incumbent answer whose retention window is replaced by a different number; intended to be wrong; one of them still passes the scorer because the original named a different clause).
 Gold label for every item: the exact scorer in costlab.ladder. Four judge configurations, each given one item at a time:
   ctx_h5   claude-haiku-5-5, verdict only, sees the handbook clauses that hold the true values, no reference answer
   ctx_h4   claude-haiku-4-5, same prompt

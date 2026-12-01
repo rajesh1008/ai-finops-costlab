@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Arithmetic for the thirty-sixth run's invented examples (Ch25, 26, 33, 36, 40). Offline, seeded, no API calls."""
+"""Arithmetic for worked examples (Ch17, 18, 21, 23, 25). Offline, seeded, no API calls."""
 import random, math, statistics as st
 
-def ch25():
+def ch17():
     IN, OUT, READ, WRITE = 3.0, 15.0, 0.30, 3.75   # placeholder $ per million
     H, BRIEF, N, STEPS, STEP_IN, STEP_OUT = 30_000, 2_000, 4, 6, 1_500, 400
     def run(start):
@@ -18,7 +18,7 @@ def ch25():
     full = N * run(H); brief = N * run(BRIEF) + H * IN / 1e6 * 0 + 800 * OUT / 1e6 * N  # parent writes 800-token brief each
     return dict(per_sub_full=run(H), per_sub_brief=run(BRIEF), team_full=full, team_brief=brief, saving=1 - brief / full)
 
-def ch26(seed=26):
+def ch18(seed=26):
     rnd = random.Random(seed); out = {}
     mean_daily = 400.0
     for cap_mult in (1.5, 2.0, 3.0):
@@ -32,7 +32,7 @@ def ch26(seed=26):
         out[cap_mult] = trips / months
     return out
 
-def ch33(seed=33):
+def ch21(seed=33):
     rnd = random.Random(seed); n = 20000
     use = sorted(rnd.lognormvariate(0, 1.2) for _ in range(n))  # relative usage
     tot = sum(use); res = {}
@@ -43,17 +43,17 @@ def ch33(seed=33):
     top1 = sum(use[-n // 100:]) / tot; top10 = sum(use[-n // 10:]) / tot
     return res, top1, top10
 
-def ch36():
+def ch23():
     pool = 90_000.0
     teams = {"Search": (520, 60), "Support": (260, 40), "Sales ops": (120, 25), "Platform": (100, 15)}  # (usage k-requests, headcount)
     ut = sum(v[0] for v in teams.values()); ht = sum(v[1] for v in teams.values())
     return {k: (pool * v[0] / ut, pool * v[1] / ht) for k, v in teams.items()}, ut, ht
 
-def ch40():
+def ch25():
     q1_vol, q1_rate = 10.0, 0.0300  # billion tokens, $ per thousand
     q1 = 300_000.0
     q2 = 346_500.0
     return None
 
 if __name__ == "__main__":
-    print("CH25", ch25()); print("CH26", ch26()); print("CH33", ch33()); print("CH36", ch36())
+    print("CH17", ch17()); print("CH18", ch18()); print("CH21", ch21()); print("CH23", ch23())

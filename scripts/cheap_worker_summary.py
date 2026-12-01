@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 25 cheap-worker run: arithmetic over cheap-worker-lab and multi-agent-lab JSON. No API. Placeholder rates: haiku-4-5 for supervisor, haiku-5-5 for workers. Arm W = supervisor haiku-4-5 + haiku-5-5 workers; arms S and M from the original lab (all haiku-4-5)."""
+"""Chapter 17 cheap-worker run: arithmetic over cheap-worker-lab and multi-agent-lab JSON. No API. Placeholder rates: haiku-4-5 for supervisor, haiku-5-5 for workers. Arm W = supervisor haiku-4-5 + haiku-5-5 workers; arms S and M from the original lab (all haiku-4-5)."""
 import json
 from pathlib import Path
 from costlab.agentrun import run_cost, quantile

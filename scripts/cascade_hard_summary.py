@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 17 follow-up summary (offline) of runs/cascade-hard-lab-2026-11-11.json: accuracy and dollars per model, the expression arm, agreement as a signal, and policies at the price table's rates."""
+"""Chapter 11 follow-up summary (offline) of runs/cascade-hard-lab-2026-11-11.json: accuracy and dollars per model, the expression arm, agreement as a signal, and policies at the price table's rates."""
 import json
 from pathlib import Path
 from costlab.cascade_hard import make_hard, correct, agree, safe_eval

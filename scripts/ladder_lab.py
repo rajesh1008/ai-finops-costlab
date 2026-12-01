@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 27 lab, REAL calls (Anthropic API, key from the environment, never printed). 120 SYNTHETIC handbook questions (templates A, B, C; seed 271).
+"""Chapter 18 lab, REAL calls (Anthropic API, key from the environment, never printed). 120 SYNTHETIC handbook questions (templates A, B, C; seed 271).
 Rung `full`: claude-haiku-4-5 agent with a search tool (BM25 top 3), step cap 8, answers in plain text. Rung `reduced`: ONE call, claude-haiku-5-5, top 3 clauses for the question pasted into the prompt, max 120 output tokens.
 Errors are recorded in the result (status 'api_error' plus the exception text); only 429 and 5xx are retried, three times, and the number of attempts is recorded. No temperature argument is passed."""
 import os, sys, json, time

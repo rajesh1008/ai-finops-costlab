@@ -1,4 +1,4 @@
-"""Chapter 24: arithmetic over recorded agent runs. A run is a list of steps; each step has input_tokens and output_tokens (as billed by the API)."""
+"""Chapter 17: arithmetic over recorded agent runs. A run is a list of steps; each step has input_tokens and output_tokens (as billed by the API)."""
 import math
 
 def step_cost(inp, out, usd_in, usd_out):

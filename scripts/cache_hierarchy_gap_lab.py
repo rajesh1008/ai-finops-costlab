@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 18 lab (second follow-up). REAL calls. Locates the caching floor on haiku-4-5 between the 1,300 and 4,600 token tool blocks of the previous lab: tool block of 1,200, 1,750, 2,050, 2,150 and 2,300 words of filler (about 2,500 to 4,600 tokens, derived from totals), system block fixed. Per size and repeat (fresh salt): warm, then system-changed. Reports input, write, read."""
+"""Chapter 12 lab (second follow-up). REAL calls. Locates the caching floor on haiku-4-5 between the 1,300 and 4,600 token tool blocks of the previous lab: tool block of 1,200, 1,750, 2,050, 2,150 and 2,300 words of filler (about 2,500 to 4,600 tokens, derived from totals), system block fixed. Per size and repeat (fresh salt): warm, then system-changed. Reports input, write, read."""
 import os, sys, json, random, time
 from pathlib import Path
 MODELS = ["claude-haiku-4-5-20251001"]

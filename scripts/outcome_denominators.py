@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 4 failure injection: an outcome the model can emit without the user benefiting.
+"""Chapter 3 failure injection: an outcome the model can emit without the user benefiting.
 
 SYNTHETIC. 10,000 support conversations in a month, generated with a fixed seed from stated
 assumptions (printed below). Nothing here is a measurement of a real product.

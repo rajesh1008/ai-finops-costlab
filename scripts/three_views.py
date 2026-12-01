@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 9: three views from one SYNTHETIC call-grain dataset, plus the invoice-drift injection. No API."""
+"""Chapter 6: three views from one SYNTHETIC call-grain dataset, plus the invoice-drift injection. No API."""
 import sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 from costlab.views import *

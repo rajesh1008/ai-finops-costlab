@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 40 follow-up lab, REAL calls. The fix the board line pointed at: the same 200 questions (seed 401), claude-haiku-5-5 thinking disabled, but retrieval also pulls every clause named by 'escalate per clause N' in the top 3 clauses (generic expansion, up to 3 extra clauses, no use of the question template or the gold answer).
+"""Chapter 25 follow-up lab, REAL calls. The fix the board line pointed at: the same 200 questions (seed 401), claude-haiku-5-5 thinking disabled, but retrieval also pulls every clause named by 'escalate per clause N' in the top 3 clauses (generic expansion, up to 3 extra clauses, no use of the question template or the gold answer).
 Output runs/boardpack-fix-lab-2026-11-11.json. Written AFTER the first lab showed template C failing; disclosed in the chapter."""
 import os, sys, json, time, re
 from concurrent.futures import ThreadPoolExecutor

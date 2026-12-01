@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ch44 follow-up summary of runs/loop-growth-lab-2026-11-11.json (offline): per-step input growth, the segment identity check, repeated-input share, cost at placeholder rates, and cost of step k versus steps 1 to k."""
+"""Ch27 follow-up summary of runs/loop-growth-lab-2026-11-11.json (offline): per-step input growth, the segment identity check, repeated-input share, cost at placeholder rates, and cost of step k versus steps 1 to k."""
 import json, statistics as st
 from pathlib import Path
 from costlab.segments import trace_triple, total_from_triple, total, repeated_input_share, quadratic_fit

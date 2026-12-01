@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chapter 27 and 33 lab. REAL calls. What does a max_tokens cap do to billed output and to whether the caller gets any visible answer? Same 12 prompts as billed_output_lab, four caps, two models, one call per cell."""
+"""Chapter 18 and 21 lab. REAL calls. What does a max_tokens cap do to billed output and to whether the caller gets any visible answer? Same 12 prompts as billed_output_lab, four caps, two models, one call per cell."""
 import os, sys, json
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor

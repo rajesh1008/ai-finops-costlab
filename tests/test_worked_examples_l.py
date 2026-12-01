@@ -1,6 +1,6 @@
 import sys, pathlib, math
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "scripts"))
-import ch48_run_sims as S
+import worked_examples_l as S
 def test_all():
     assert S.breakeven_success(1.2, 4.0) == 0.3
     assert abs(S.seq_calls(0.5, 3) - 1.75) < 1e-9 and abs(S.seq_success(0.5, 3) - 0.875) < 1e-9
