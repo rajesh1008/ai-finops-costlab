@@ -1,0 +1,66 @@
+{
+  "verdict_first": {
+    "claude-haiku-4-5-20251001": {
+      "n": 60,
+      "tp": 0,
+      "fp": 0,
+      "tn": 30,
+      "fn": 30,
+      "abstain_positive": 0,
+      "abstain_negative": 0,
+      "in": 6212,
+      "out": 8264,
+      "unique_items": 30,
+      "coverage": 1.0,
+      "accuracy_all": 0.5,
+      "accuracy_decided": 0.5
+    },
+    "claude-haiku-5-5": {
+      "n": 60,
+      "tp": 25,
+      "fp": 0,
+      "tn": 30,
+      "fn": 0,
+      "abstain_positive": 5,
+      "abstain_negative": 0,
+      "in": 8252,
+      "out": 11565,
+      "unique_items": 30,
+      "coverage": 0.9166666666666666,
+      "accuracy_all": 0.9166666666666666,
+      "accuracy_decided": 1.0
+    }
+  },
+  "reason_first": {
+    "claude-haiku-4-5-20251001": {
+      "n": 60,
+      "tp": 30,
+      "fp": 0,
+      "tn": 30,
+      "fn": 0,
+      "abstain_positive": 0,
+      "abstain_negative": 0,
+      "in": 6692,
+      "out": 11895,
+      "unique_items": 30,
+      "coverage": 1.0,
+      "accuracy_all": 1.0,
+      "accuracy_decided": 1.0
+    },
+    "claude-haiku-5-5": {
+      "n": 60,
+      "tp": 30,
+      "fp": 0,
+      "tn": 30,
+      "fn": 0,
+      "abstain_positive": 0,
+      "abstain_negative": 0,
+      "in": 9152,
+      "out": 19863,
+      "unique_items": 30,
+      "coverage": 1.0,
+      "accuracy_all": 1.0,
+      "accuracy_decided": 1.0
+    }
+  }
+}

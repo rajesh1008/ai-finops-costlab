@@ -1,0 +1,9 @@
+run                       device-h  compute $  x4 sweep
+SFT adapter (4N)               0.9         21        82
+DPO full                       2.2         48       192
+reward model (8B)              0.9         21        82
+PPO loop, 4 iterations         3.9         86       344   generation 28% of hours
+preference labels for 20,000 pairs: human $24,000; judge with 5% audit $1,237
+DPO, human labels, 4-run sweep: $24,192 (99% labels)
+reward model + PPO, human labels, 4-run sweep: $24,426 (98% labels)
+DPO, judge labels, 4-run sweep: $1,429

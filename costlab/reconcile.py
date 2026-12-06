@@ -14,7 +14,7 @@ class Variance:
 
     @property
     def gap_pct(self) -> float:
-        return self.gap_usd / self.invoice_usd if self.invoice_usd else 0.0
+        return self.gap_usd / self.invoice_usd if self.invoice_usd else (float("inf") if self.gap_usd > 0 else float("-inf") if self.gap_usd < 0 else 0.0)
 
 
 def reconcile(meter: dict[str, float], invoice: dict[str, float], tolerance: float = 0.02):

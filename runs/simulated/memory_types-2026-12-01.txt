@@ -1,0 +1,6 @@
+kind          month 1  month 12   2,000 users, month 12
+episodic       0.1620    0.1620                     324
+semantic       0.0667    0.0667                     133
+graph          0.0379    0.0379                      76
+procedural     0.0357    0.1202                     240
+procedural, month 12, cache missed on every turn: 0.9496 a user, 1,899 for 2,000

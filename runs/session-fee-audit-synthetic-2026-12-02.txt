@@ -1,0 +1,3 @@
+uncached=50000 cached=0 estimate=0.58
+uncached=10000 cached=40000 estimate=0.428
+synthetic running_ms=3600000 tokens=0.3828 runtime=0.08 search=0.03 total=0.4928

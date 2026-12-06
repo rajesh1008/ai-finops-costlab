@@ -1,0 +1,20 @@
+64 GPUs at $37,500, 5-year life; 1.275 kW each; PUE 1.3; $0.12/kWh;
+colo $180/kW-month; ops $240,000
+  depreciation $480,000, energy $66,907, colo $176,256, ops $240,000, total $963,163
+  per busy GPU-hour at 22% utilisation: $7.81
+  per busy GPU-hour at 60% utilisation: $2.86
+
+owned against renting the same busy hours (60%), market $3.50/GPU-h falling 30% a year; running $483,163
+year      owned       rent  owned-rent   run-rent
+   1    963,163  1,177,344    -214,181   -694,181
+   2    963,163    824,141     139,022   -340,978
+   3    963,163    576,899     386,264    -93,736
+   4    963,163    403,829     559,334     79,334
+   5    963,163    282,680     680,482    200,482
+  five years: owned $4,815,814, rent $3,264,893
+
+year 2 carrying value $1,440,000; resale 25% of cost; write-down $840,000
+API to owned, year one: operating expense $1,200,000 -> $980,000 (reported saving $220,000)
+  cash out $2,900,000 against $1,200,000 (cash saving -$1,700,000)
+$1,000,000 commitment drawn 78%: breakage $220,000
+interruptions a GPU-day 0.00047; 512-GPU job for 30 days: 7.3 interruptions, $15,996 of lost work

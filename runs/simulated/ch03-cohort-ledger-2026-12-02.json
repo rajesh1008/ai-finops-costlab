@@ -1,0 +1,30 @@
+{
+  "kind": "synthetic",
+  "fixed_cost_usd": "3000",
+  "views": {
+    "7": {
+      "eligible": 100,
+      "verified": 60,
+      "failed": 20,
+      "unknown": 20,
+      "lower_cost": "37.5",
+      "upper_cost": "50"
+    },
+    "14": {
+      "eligible": 100,
+      "verified": 75,
+      "failed": 25,
+      "unknown": 0,
+      "lower_cost": "40",
+      "upper_cost": "40"
+    },
+    "18": {
+      "eligible": 100,
+      "verified": 70,
+      "failed": 30,
+      "unknown": 0,
+      "lower_cost": "42.85714285714285714285714286",
+      "upper_cost": "42.85714285714285714285714286"
+    }
+  }
+}

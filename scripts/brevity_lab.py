@@ -3,7 +3,6 @@
 import os, sys, json, re
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
-from anthropic import Anthropic
 MODELS = ["claude-haiku-4-5-20251001", "claude-haiku-5-5"]
 VARIANTS = {"none": "", "brief": "Be brief.", "one_line": "Answer in one line, then stop.", "answer_only": "Reply with the final answer only, no explanation."}
 QS = [("A job uses 3,400 input tokens at $1.00 per million and 900 output tokens at $5.00 per million. What is its cost in dollars? Give the number to five decimals.", "0.00790"),
@@ -31,6 +30,7 @@ def one(a):
     return {"model": m, "variant": v, "q": qi, "rep": rep, "input": x.usage.input_tokens, "out": x.usage.output_tokens, "stop": x.stop_reason, "ok": ok(reply, exp), "tail": reply[-60:]}
 def main():
     if not os.environ.get("ANTHROPIC_API_KEY"): sys.exit("ANTHROPIC_API_KEY is not set")
+    from anthropic import Anthropic
     cl = Anthropic(); jobs = [(cl, m, v, q, r) for m in MODELS for v in VARIANTS for q in range(len(QS)) for r in range(2)]
     def safe(j):
         try: return one(j)

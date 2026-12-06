@@ -1,0 +1,29 @@
+{
+  "note": "Invented October 2026 billing exports for Fieldstone Analytics, shaped like three common export forms. Not real vendor files. Totals match fixtures/fieldstone_invoices.json ($180,000).",
+  "vendor_exports": {
+    "Anthropic": [
+      {"invoice": "ANT-2610", "sku": "claude-sonnet input", "qty": 420000000, "unit": "Tokens", "usd": 12600, "product": "support-agent"},
+      {"invoice": "ANT-2610", "sku": "claude-sonnet output", "qty": 85000000, "unit": "Tokens", "usd": 12750, "product": "support-agent"}],
+    "OpenAI": [
+      {"invoice": "OAI-2610", "sku": "mixed gpt-4o and gpt-4o-mini", "qty": 1, "unit": "Line", "usd": 43400},
+      {"invoice": "OAI-2610", "sku": "text-embedding", "qty": 900000000, "unit": "Tokens", "usd": 11750, "product": "knowledge-assistant"}],
+    "Google Cloud": [
+      {"invoice": "GCP-2610", "sku": "gemini generate content output", "qty": 180000000, "unit": "Tokens", "usd": 18000}],
+    "Observability vendor": [
+      {"invoice": "OBS-2610", "sku": "trace and log retention", "qty": 12, "unit": "TB-months", "usd": 5400}],
+    "Evaluation vendor": [
+      {"invoice": "EVL-2610", "sku": "judge model evaluations", "qty": 14000000, "unit": "Tokens", "usd": 25200}]
+  },
+  "cloud_cur_delivery_1": [
+    {"invoice": "AWS-2610", "sku": "Bedrock anthropic.claude input", "qty": 210000000, "unit": "Tokens", "usd": 20400, "developer": "Anthropic", "product": "nl-query"},
+    {"invoice": "AWS-2610", "sku": "GPU inference endpoint", "qty": 720, "unit": "Hours", "usd": 16000}],
+  "cloud_cur_delivery_2": [
+    {"invoice": "AWS-2610", "sku": "Bedrock anthropic.claude input", "qty": 210000000, "unit": "Tokens", "usd": 21000, "developer": "Anthropic", "product": "nl-query"},
+    {"invoice": "AWS-2610", "sku": "GPU inference endpoint", "qty": 720, "unit": "Hours", "usd": 16000}],
+  "azure_invoice_cad": [
+    {"invoice": "AZ-2610", "sku": "Azure OpenAI provisioned throughput gpt-4o", "qty": 1, "unit": "PTU-month", "amount": 19321.00, "category": "Purchase", "product": "report-pipeline"}],
+  "rates": {"CAD": 1.39, "note": "ASSUMED CAD per USD on the invoice date; a real ledger stores the rate's source and date"},
+  "meter_rows": [
+    {"invoice": "", "sku": "Bedrock anthropic.claude input (meter estimate)", "qty": 210000000, "unit": "Tokens", "usd": 20580, "developer": "Anthropic", "product": "nl-query"}],
+  "invoices_usd": {"Anthropic": 25350, "AWS": 37000, "Evaluation vendor": 25200, "Google Cloud": 18000, "Microsoft": 13900, "Observability vendor": 5400, "OpenAI": 55150}
+}

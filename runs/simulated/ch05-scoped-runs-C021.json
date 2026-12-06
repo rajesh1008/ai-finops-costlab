@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "deliveries": 4,
+  "root": {
+    "known": "0.30",
+    "unknown": 1,
+    "attempts": 3,
+    "retry_known": "0.20"
+  },
+  "session": {
+    "known": "0.30",
+    "unknown": 1,
+    "attempts": 3,
+    "retry_known": "0.20"
+  }
+}

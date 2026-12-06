@@ -1,0 +1,152 @@
+{
+  "context": [
+    {
+      "steps": 1,
+      "total_input": 613,
+      "ordinary": 0,
+      "read": 0,
+      "written": 613,
+      "cost": "933/800000"
+    },
+    {
+      "steps": 2,
+      "total_input": 1526,
+      "ordinary": 0,
+      "read": 613,
+      "written": 913,
+      "cost": "40051/20000000"
+    },
+    {
+      "steps": 4,
+      "total_input": 4252,
+      "ordinary": 0,
+      "read": 2739,
+      "written": 1513,
+      "cost": "75303/20000000"
+    },
+    {
+      "steps": 8,
+      "total_input": 13304,
+      "ordinary": 0,
+      "read": 10591,
+      "written": 2713,
+      "cost": "153007/20000000"
+    },
+    {
+      "steps": 20,
+      "total_input": 69260,
+      "ordinary": 0,
+      "read": 62947,
+      "written": 6313,
+      "cost": "443719/20000000"
+    },
+    {
+      "steps": 50,
+      "total_input": 398150,
+      "ordinary": 0,
+      "read": 382837,
+      "written": 15313,
+      "cost": "1548499/20000000"
+    },
+    {
+      "steps": 163,
+      "total_input": 4060819,
+      "ordinary": 0,
+      "read": 4011606,
+      "written": 49213,
+      "cost": "10557537/20000000"
+    }
+  ],
+  "review": {
+    "A": {
+      "cost": "75529/48000",
+      "leakage": "0"
+    },
+    "B_forced": {
+      "cost": "245507/750000",
+      "leakage": "4/125"
+    },
+    "B_resample": {
+      "cost": "1967/6200",
+      "leakage": "1/31"
+    },
+    "break_even_leakage": "7477069/192000"
+  },
+  "session-replay-lab": {
+    "plain": {
+      "sessions": 3,
+      "calls": 36,
+      "input": 25234,
+      "output": 2880,
+      "mean_cost": 0.013211333333333334,
+      "stops": {
+        "max_tokens": 35,
+        "end_turn": 1
+      },
+      "recorded_scores": null
+    },
+    "folded": {
+      "sessions": 3,
+      "calls": 36,
+      "input": 13305,
+      "output": 2825,
+      "mean_cost": 0.009143333333333333,
+      "stops": {
+        "max_tokens": 25,
+        "end_turn": 11
+      },
+      "recorded_scores": null
+    }
+  },
+  "fold-summary-lab": {
+    "plain": {
+      "sessions": 5,
+      "calls": 60,
+      "input": 37384,
+      "output": 4299,
+      "mean_cost": 0.0117758,
+      "stops": {
+        "max_tokens": 14,
+        "end_turn": 46
+      },
+      "recorded_scores": 29
+    },
+    "folded": {
+      "sessions": 5,
+      "calls": 65,
+      "input": 26592,
+      "output": 5157,
+      "mean_cost": 0.0104754,
+      "stops": {
+        "max_tokens": 31,
+        "end_turn": 34
+      },
+      "recorded_scores": 28
+    }
+  },
+  "fold-rules-lab": {
+    "plain": {
+      "sessions": 8,
+      "calls": 104,
+      "input": 55505,
+      "output": 4595,
+      "mean_cost": 0.00981,
+      "stops": {
+        "end_turn": 104
+      },
+      "recorded_scores": 55
+    },
+    "folded": {
+      "sessions": 8,
+      "calls": 112,
+      "input": 49120,
+      "output": 6977,
+      "mean_cost": 0.010500625,
+      "stops": {
+        "end_turn": 111,
+        "max_tokens": 1
+      },
+      "recorded_scores": 45
+    }
+  }
+}

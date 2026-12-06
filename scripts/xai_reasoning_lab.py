@@ -7,6 +7,7 @@ classification). Three arms (non-reasoning model answering directly, same model 
 'ANSWER: <value>'. Output: runs/xai/thinking-three-ways-<date>.json and .txt. Needs XAI_API_KEY.
 """
 import argparse, datetime, json, pathlib, re, sys
+from statistics import median
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
 from costlab.backends.xai import XaiBackend, XaiError
@@ -56,10 +57,10 @@ def summarise(rows):
         out[model] = {"tasks": n, "correct": sum(r["correct"] for r in rs),
                       "completion_tokens": sum(r["completion_tokens"] for r in rs),
                       "reasoning_tokens": sum(r["reasoning_tokens"] for r in rs),
-                      "median_completion_tokens": sorted(r["completion_tokens"] for r in rs)[n // 2] if n else None,
+                      "median_completion_tokens": median(r["completion_tokens"] for r in rs) if n else None,
                       "max_completion_tokens": max((r["completion_tokens"] for r in rs), default=None),
                       "usd_xai_total": round(sum(r["cost_xai"]["total"] for r in rs), 6),
-                      "median_ms": sorted(r["wall_ms"] for r in rs)[n // 2] if n else None}
+                      "median_ms": median(r["wall_ms"] for r in rs) if n else None}
     return out
 
 

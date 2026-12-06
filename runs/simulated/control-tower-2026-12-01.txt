@@ -1,0 +1,19 @@
+day 20 of 30, USD (simulated rows, assumed budgets and value floors)
+product                   MTD  forecast   budget $/outcome coverage  budget anomaly unit-cost coverage fresh
+support-agent          16,316    24,620   25,759     0.622    97.8%       G       G       G       G       G
+nl-query               17,145    29,374   21,339     0.628    98.2%       R       R       R       G       G
+knowledge-assistant     7,664    11,628   11,940     0.138    83.0%       G       G       G       R       G
+report-pipeline         9,000    13,565   14,124     1.188    98.2%       G       G       G       G       G
+contract-extraction     5,802     8,766    9,145     2.337    98.5%       G       G       R       G       G
+data-prep-assistant     2,333     3,902    4,065     0.274    98.9%       G       G       G       G       A
+alert-explainer           956     1,429    1,524     0.049    98.6%       G       G       G       G       G
+
+actions, largest dollars at stake first
+  red   nl-query             budget    $   8,035  -> product owner and finance partner
+  red   nl-query             anomaly   $   5,784  -> on-call engineer
+  red   nl-query             unit cost $   2,487  -> product manager
+  red   contract-extraction  unit cost $   1,062  -> product manager
+  red   knowledge-assistant  coverage  $     571  -> platform team
+  amber data-prep-assistant  freshness $       0  -> data engineer
+
+month to date across seven products $59,216; forecast $93,283; budget $87,895

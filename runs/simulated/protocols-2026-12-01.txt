@@ -1,0 +1,15 @@
+== MCP: 64 tools, 19,200 definition tokens on every step
+uncached : $0.1536 a run, $6,144 a month
+cached   : $0.0326 a run, $1,306 a month
+tool search: $0.0162 a run, $648 a month (index 1,200 tokens, 3 tools loaded)
+a fifth server of 40 tools adds $3,840 a month uncached
+
+== A2A: handing a refund check to a partner's agent (800-token hand-off)
+remote agent priced per task $0.04: caller pays $0.0440, tokens visible: False
+remote agent run in-house, 9,000 in / 700 out: caller pays $0.0165, tokens visible: True
+
+== computer use: a 30-step run on a 1280x800 screen
+one screenshot: 1,334 tokens (1280x800)
+all screenshots kept  :   862,260 in, 3,600 out, $0.8803 a run
+last 3 kept           :   358,008 in, 3,600 out, $0.3760 a run
+1920x1080 on a high-resolution model, last 3 kept: 2,691 tokens a shot, $0.4941 a run

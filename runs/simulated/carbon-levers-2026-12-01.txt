@@ -1,0 +1,10 @@
+baseline: 64 devices, 271,126 kWh a year, 189.8 tCO2e a year at 700 g/kWh
+rent $1,401,600 a year; at $100 a tonne the carbon is worth $18,979 a year
+lever                                  t avoided  cash a year   $ per t
+batch to 70% busy                           30.6     -691,800   -22,600
+move to a 30 g/kWh region                  181.7      186,192     1,025
+shift 30% of work to 450 g/kWh hours        20.3        3,000       148
+route 60% to a smaller model                69.5     -500,986    -7,212
+negative cash means the lever saves money; $ per t below zero is a saving per tonne
+smaller model: device time falls to 63.4% of baseline (4% of routed requests rerun large)
+devices: baseline 64, batched 32, routed 40.6

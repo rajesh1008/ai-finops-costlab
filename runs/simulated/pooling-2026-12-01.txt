@@ -1,0 +1,10 @@
+2,400 tenants; requests a month from 5 to 19,859 (median 284)
+estimated population mean $0.0400, spread between tenants $0.0100 (true $0.0400, $0.0100)
+tenants          count  raw err  pooled  weight
+< 100 requests     893   0.0152  0.0078    0.39
+100 to 1,000       640   0.0037  0.0034    0.88
+>= 1,000           867   0.0011  0.0011    0.99
+
+flag rule: cost per request above $0.055; truly above: 170
+  raw means  flagged 280, of which truly above 130, false 150, missed  40
+  pooled     flagged 118, of which truly above  96, false  22, missed  74

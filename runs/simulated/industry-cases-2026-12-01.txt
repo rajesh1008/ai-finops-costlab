@@ -1,0 +1,62 @@
+Chapter 8, short table (USD a month; cash basis)
+case            loaded/outcome benefit/outcome   cash net     build  payback low count
+banking                   3.64           10.09     39,250   180,000   4.6 mo       n/a
+healthcare                4.85            8.00     34,800   350,000  10.1 mo       n/a
+retail                   10.50           18.00     15,000   120,000   8.0 mo     never
+accounting                0.09            0.14     15,887    90,000   5.7 mo       n/a
+legal                    57.39          112.50     49,500    60,000   1.2 mo       n/a
+logistics                 2.62            8.00     21,500    75,000   3.5 mo   13.6 mo
+insurance                26.02           43.72    162,809   650,000   4.0 mo       n/a
+
+Chapter 25, short table (USD a month; cash basis)
+case            loaded/outcome benefit/outcome   cash net     build  payback low count
+manufacturing           464.00        4,000.00    176,800   300,000   1.7 mo    5.3 mo
+cybersecurity         1,233.33        1,800.00     -3,000   150,000    never       n/a
+pharmaceutical      340,222.22      510,000.00    -14,000   400,000    never     never
+government                6.84           11.16    148,326   500,000   3.4 mo       n/a
+hr                      450.00          800.00      4,300    50,000  11.6 mo       n/a
+education                20.67           60.00     17,000   250,000  14.7 mo     never
+
+Chapter 8: per outcome, monthly return and payback (USD; pharmaceutical per quarter, net shown per month)
+case            AI/attempt  loaded/outc AI share  benefit/outc paper net/mo  cash  cash net/mo     build  payback  yr-1 ROI     NPV 36m low count
+banking         $   0.5000 $       3.64      16% $       10.09 $     70,217   60% $     39,250 $ 180,000   4.6 mo      162% $ 1,044,071       n/a
+healthcare      $   0.3500 $       4.85       9% $        8.00 $     97,500   45% $     34,800 $ 350,000  10.1 mo       19% $   735,289       n/a
+retail          $   0.8000 $      10.50     100% $       18.00 $     15,000  100% $     15,000 $ 120,000   8.0 mo       50% $   347,797     never
+accounting      $   0.0070 $       0.09       8% $        0.14 $     24,839   70% $     15,887 $  90,000   5.7 mo      112% $   405,474       n/a
+legal           $   4.5000 $      57.39       8% $      112.50 $     63,375   80% $     49,500 $  60,000   1.2 mo      890% $ 1,483,730       n/a
+logistics       $   0.0500 $       2.62      25% $        8.00 $     21,500  100% $     21,500 $  75,000   3.5 mo      244% $   595,509   13.6 mo
+insurance       $   0.5250 $      26.02       2% $       43.72 $    338,117   50% $    162,809 $ 650,000   4.0 mo      201% $ 4,427,421       n/a
+
+quality gates
+  banking         decisions overturned on appeal: observed 0.02022, limit 0.025, pass
+  healthcare      notes needing a major edit: observed 0.225, limit 0.25, pass
+  retail          traffic held out from recommendations: observed 0.05, limit 0.05, pass
+  accounting      matches reopened at close: observed 0.015, limit 0.02, pass
+  legal           material clauses missed in a 5% second-lawyer audit: observed 0.006, limit 0.01, pass
+  logistics       complaints per 1,000 rebooked shipments, against 4.0 before: observed 0.0038, limit 0.004, pass
+  insurance       overpayment on the audited straight-through sample: observed 0.017, limit 0.02, pass
+
+Chapter 25: per outcome, monthly return and payback (USD; pharmaceutical per quarter, net shown per month)
+case            AI/attempt  loaded/outc AI share  benefit/outc paper net/mo  cash  cash net/mo     build  payback  yr-1 ROI     NPV 36m low count
+manufacturing   $  30.0000 $     464.00      40% $    4,000.00 $    176,800  100% $    176,800 $ 300,000   1.7 mo      607% $ 5,213,766    5.3 mo
+cybersecurity   $   0.0150 $   1,233.33      56% $    1,800.00 $     25,500   50% $     -3,000 $ 150,000    never     -124% $  -243,559       n/a
+pharmaceutical  $ 333.3333 $ 340,222.22       1% $  510,000.00 $    509,333    0% $    -14,000 $ 400,000    never     -142% $  -836,610     never
+government      $   0.2000 $       6.84       3% $       11.16 $    314,651   50% $    148,326 $ 500,000   3.4 mo      256% $ 4,125,750       n/a
+hr              $   0.5000 $     450.00      20% $      800.00 $     11,900   50% $      4,300 $  50,000  11.6 mo        3% $    84,102       n/a
+education       $   0.1200 $      20.67      80% $       60.00 $     59,000   50% $     17,000 $ 250,000  14.7 mo      -18% $   280,170     never
+
+quality gates
+  manufacturing   alerts an engineer confirms (precision): observed 0.2, limit 0.15, pass
+  cybersecurity   red-team incidents missed: observed 0.05, limit 0.05, pass
+  pharmaceutical  hypotheses passing a two-scientist screen before the bench: observed 0.75, limit 0.7, pass
+  government      widest gap in reversal rate between applicant groups, points: observed 0.006, limit 0.01, pass
+  hr              lowest shortlist impact ratio across categories: observed 0.84, limit 0.8, pass
+  education       students kept in the comparison group: observed 0.1, limit 0.1, pass
+
+insurance sensitivities (cash basis)
+  straight-through 25% instead of 45%: cash net 91,809, payback 7.1 mo
+  overpayment on straight-through claims up 1 point at $1,800 a claim: $162,000 a month against cash net 162,809
+
+'cash' is the assumed share of an avoided cost that leaves a budget; payback, ROI and NPV are on that cash basis.
+NPV at an assumed 10 percent a year over 36 months, no ramp, no terminal value. 'low count' is the cash payback
+at the low outcome count where the counterfactual is a judgement (holdout, comparison month or engineers' estimate).

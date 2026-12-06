@@ -1,0 +1,26 @@
+Chapter 11: route 100,000 requests a month; mix is small/mid/frontier percent per class
+target  spend $/point    lookup    refund   dispute  contract
+   90%   $267     $36   100/0/0   100/0/0   66/34/0   0/100/0
+   92%   $375    $100   100/0/0   72/28/0   0/100/0   0/100/0
+   94%   $627    $194   100/0/0   0/100/0   0/100/0   0/39/61
+   95%   $948    $389   100/0/0   0/100/0   0/28/72   0/0/100
+compare: everything on mid $1,000 at 94.0%; everything on frontier $4,500
+target 94% with frontier capped at 2,000 requests (a rate limit): $742, $800 per point
+
+Chapter 11: bandit, 3 models, 5,000 refund decisions, $2.00 a correct decision (40 seeds)
+oracle $8,775; Thompson mean $8,733, regret $42, worst seed $8,634
+A/B 150 then commit: mean $8,706, regret $69, worst seed $8,475
+A/B 600 then commit: mean $8,681, regret $94, worst seed $8,441
+A/B 1,500 then commit: mean $8,557, regret $218, worst seed $8,398
+
+Chapter 9: reserved against on-demand GPUs
+GPUs needed in the busy hours: P50 29.9, P90 39.5, P95 42.7
+reserve  mean $/mo  P95 $/mo    CVaR95
+     12     34,636    54,313    61,281
+     18     31,611    45,991    52,959
+     24     33,485    42,416    46,603
+     30     37,318    44,804    48,077
+     36     42,776    47,192    50,420
+cheapest on average: 18 reserved, mean $31,611, CVaR95 $52,959
+lowest CVaR95: 25 reserved, mean $34,001, CVaR95 $46,591
+plan on 43: mean $50,374, CVaR95 $53,215

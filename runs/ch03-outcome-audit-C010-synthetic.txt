@@ -1,0 +1,12 @@
+synthetic deflection: conditional precision 0.82 Wilson 0.7608852497127511 0.8670537414057983
+confirmed among claimed (estimated) 3280 interval 3043.540998851004 3468.214965623193
+cost/confirmed 2.9878048780487805 interval 2.8256610668996025 3.2199336245838945
+two-stratum overall estimate 0.358 design SE 0.016810359405466237 estimated count 3580.0
+naive pooled review rate 0.5633333333333334
+judge fixed-rate adjustment 0.6999999999999998
+judge sensitivity scenarios 0.6694117647058823 0.7292134831460674
+dispute Wilson 0.042152171828342806 0.11405480885610644 full-credit interval 250.38390066035626 677.4855646052723
+deductible 0 credit 415.8 net cost/verified 0.99
+deductible 0.03 credit 237.60000000000005 net cost/verified 1.0219354838709678
+completion cost per finished request (all finish) 2.114
+partial equivalent weight 0.6363636363636364 full-work equivalents 773.6363636363636

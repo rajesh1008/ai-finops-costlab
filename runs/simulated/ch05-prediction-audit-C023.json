@@ -1,0 +1,119 @@
+{
+  "evidence": "archived parsed output-token estimates; archived raw final answers under original grader; synthetic distribution",
+  "prediction": [
+    {
+      "model": "claude-haiku-4-5-20251001",
+      "n": 36,
+      "families": 6,
+      "in_sample_scale": 0.8279030910609858,
+      "prediction_to_task_output_ratio": 0.09081735620585267,
+      "raw": {
+        "under": 17,
+        "within_factor_two": 17,
+        "wape": 0.9091826437941474,
+        "predicted_to_actual": 1.2078708375378406
+      },
+      "held_out": {
+        "under": 20,
+        "within_factor_two": 11,
+        "wape": 0.9353082411441178,
+        "predicted_to_actual": 1.0423004408720038
+      },
+      "folds": {
+        "arith": {
+          "n": 6,
+          "training_scale": 0.716572504708098
+        },
+        "classify": {
+          "n": 6,
+          "training_scale": 0.8863739248528746
+        },
+        "extract": {
+          "n": 6,
+          "training_scale": 1.0030975735673722
+        },
+        "judgement": {
+          "n": 6,
+          "training_scale": 0.8921220723917672
+        },
+        "short_explain": {
+          "n": 6,
+          "training_scale": 0.692090395480226
+        },
+        "summary": {
+          "n": 6,
+          "training_scale": 0.8121827411167513
+        }
+      }
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "n": 36,
+      "families": 6,
+      "in_sample_scale": 1.574296069138556,
+      "prediction_to_task_output_ratio": 0.8696653090136356,
+      "raw": {
+        "under": 31,
+        "within_factor_two": 20,
+        "wape": 0.43350451567203824,
+        "predicted_to_actual": 0.635204533380556
+      },
+      "held_out": {
+        "under": 19,
+        "within_factor_two": 31,
+        "wape": 0.4363606791754796,
+        "predicted_to_actual": 1.0427079755571256
+      },
+      "folds": {
+        "arith": {
+          "n": 6,
+          "training_scale": 1.5963070238957278
+        },
+        "classify": {
+          "n": 6,
+          "training_scale": 1.5711888111888113
+        },
+        "extract": {
+          "n": 6,
+          "training_scale": 1.5213483146067415
+        },
+        "judgement": {
+          "n": 6,
+          "training_scale": 1.6869679109364768
+        },
+        "short_explain": {
+          "n": 6,
+          "training_scale": 1.54242614707731
+        },
+        "summary": {
+          "n": 6,
+          "training_scale": 1.5947732051667167
+        }
+      }
+    }
+  ],
+  "rule_grades": {
+    "folded": {
+      "sessions": 8,
+      "correct": 45,
+      "questions": 64
+    },
+    "plain": {
+      "sessions": 8,
+      "correct": 55,
+      "questions": 64
+    }
+  },
+  "caps": {
+    "0.9": {
+      "threshold": 1.4444467259532436,
+      "above": 99,
+      "mechanical_truncation": 118.51902125475708
+    },
+    "0.99": {
+      "threshold": 4.443579835179943,
+      "above": 9,
+      "mechanical_truncation": 19.513775444896133
+    }
+  }
+}

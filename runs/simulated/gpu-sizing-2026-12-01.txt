@@ -1,0 +1,40 @@
+== memory (BF16 weights, BF16 KV cache)
+weights 16.06 GB; KV per token 131,072 bytes
+context  2,000: up to  213 sequences fit (8-bit weights:  244)
+context  4,000: up to  106 sequences fit (8-bit weights:  122)
+context  8,000: up to   53 sequences fit (8-bit weights:   61)
+context 32,000: up to   13 sequences fit (8-bit weights:   15)
+
+== decode roofline at mean context 2,750 tokens
+batch   1: step   4.90 ms,     204 tokens/s, memory-bound
+batch   8: step   5.65 ms,   1,415 tokens/s, memory-bound
+batch  32: step   8.24 ms,   3,885 tokens/s, memory-bound
+batch  64: step  11.68 ms,   5,479 tokens/s, memory-bound
+batch 128: step  18.57 ms,   6,894 tokens/s, memory-bound
+
+== one support-agent request: 2,500 input, 500 output tokens; batch 64; MFU 0.40; achieved 0.50 (ASSUMED)
+prefill 0.1015 s, decode share 0.1825 s, total 0.2840 s
+with 2,000 prefix tokens cached: prefill 0.0203 s, total 0.2028 s
+capacity at full use, 720 h: 9,126,936 requests a month
+
+== cost per request; API placeholder $1/$5 per million: $0.00500
+utilisation 100.0%: self-host $0.00175
+utilisation 50.0%: self-host $0.00351
+utilisation 25.0%: self-host $0.00701
+utilisation 12.5%: self-host $0.01402
+break-even utilisation on the device alone: 0.351
+
+== break-even volume with people in it (ASSUMED: quarter of an engineer $3,750, evals and monitoring $500 a month)
+fixed $20,250 a month; N* = 4,050,000 requests a month = 44.4% of capacity
+device only: N* = 3,200,000 requests a month = 35.1% of capacity
+Ch2 case, endpoint busy 90 of 720 hours: at most 1,140,867 requests; API cost of that volume $5,704
+
+== training compute for the Chapter 14 fine-tune (ASSUMED 20,000 examples x 600 tokens x 3 epochs, MFU 0.35)
+full fine-tune, 6ND: 1.73e+18 FLOPs, 1.39 device-hours, $31 at the endpoint rate
+adapter, about 4ND: 1.16e+18 FLOPs, 0.93 device-hours, $21 at the endpoint rate
+
+== speculative decoding, expected tokens per target pass (draft length 4)
+acceptance 0.0: 1.00
+acceptance 0.5: 1.94
+acceptance 0.7: 2.77
+acceptance 0.9: 4.10

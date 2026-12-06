@@ -1,0 +1,8 @@
+mode: synthetic; equal illustrative rates, not provider list prices
+anthropic Usage(uncached=3500, read=1500, write=0, output=900, reasoning=None, tool_prompt=0) total 5900 estimated_usd 0.02445
+openai Usage(uncached=3500, read=1500, write=0, output=900, reasoning=200, tool_prompt=0) total 5900 estimated_usd 0.02445
+gemini Usage(uncached=3500, read=1500, write=0, output=900, reasoning=200, tool_prompt=0) total 5900 estimated_usd 0.02445
+inclusive counters priced twice: 0.03195
+1 38000 38000 0 82000
+2 41000 41000 0 41000
+3 44000 41000 3000 0

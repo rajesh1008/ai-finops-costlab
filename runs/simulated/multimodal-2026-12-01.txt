@@ -1,0 +1,16 @@
+== one image, three counting rules
+1280x800: Claude standard 1,334 (as 1280x800), Claude high-res 1,334, Gemini 1,032
+1920x1080: Claude standard 1,560 (as 1456x819), Claude high-res 2,691, Gemini 1,548
+3840x2160: Claude standard 1,560 (as 1456x819), Claude high-res 4,784, Gemini 3,870
+
+== a support ticket: 400 words of text (about 530 tokens) plus two 1920x1080 screenshots
+input 3,650 tokens, of which images 85%; at $1/M that is $0.00365
+same ticket on a high-resolution model: images 5,382 tokens
+
+== a voice call: 8 turns, 12 s of caller speech and 15 s of agent speech a turn, 1,500-token system prompt
+earlier turns kept as audio     :  39,264 in, 3,840 out, $0.0585, $0.0162 a minute over 3.6 min
+earlier turns kept as transcript:  17,340 in, 3,840 out, $0.0365, $0.0102 a minute over 3.6 min
+a 20-turn call kept as audio: $0.2498, $0.0278 a minute over 9.0 min
+
+== an hour of recorded video sent for summary (Gemini static rate)
+946,800 tokens; audio track alone 115,200 tokens

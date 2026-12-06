@@ -1,0 +1,9 @@
+employees 400; active 312; median requests (active) 138; top 10% share of requests 49%
+plan (USD a month, invented prices)           all seats  reclaimed
+flat seat $39                                    15,600     12,168
+seat $19 + 300 included + $0.04 overage           8,837      7,165
+pool $0.04 a request + $4 a user                  4,836      4,484
+pool with a $2,900 monthly commitment             4,836      4,484
+pool with a $4,200 monthly commitment             5,800      5,448
+mixed: 17 heaviest on flat seats, the rest on the pool: $4,118; break-even 875 requests a month
+cost per active employee: flat 39.00, mixed 13.20

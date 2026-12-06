@@ -1,0 +1,2 @@
+DecisionViews(billed=Decimal('14000'), effective_technology=Decimal('3000'), delivery=Decimal('4500'), future_period_allocation=Decimal('11000'), per_attempt=Decimal('0.9'), per_accepted=Decimal('1.125'))
+DecisionViews(billed=Decimal('14000'), effective_technology=Decimal('3000'), delivery=Decimal('4000'), future_period_allocation=Decimal('11000'), per_attempt=Decimal('0.8'), per_accepted=Decimal('1.25'))

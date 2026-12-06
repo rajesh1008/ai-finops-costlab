@@ -1,0 +1,45 @@
+Chapter 3: support agent as an investment (USD, assumed)
+build $240,000; loaded run cost $32,000 a month; hurdle 10% a year; 36 months; ramp 40% then 70% then 100%
+ human cost/ticket  benefit/mo    net/mo         NPV      IRR  payback disc. payback
+$             6.00 $    39,588 $   7,588 $   -10,114       7%       33          None
+$             8.50 $    56,083 $  24,083 $   489,617     177%       11            12
+$            11.00 $    72,578 $  40,578 $   989,348     430%        7             8
+
+benefits realisation, months 1 to 6 (planned at $8.50; measured = avoided handling; realised = contractor invoices reduced)
+month   planned  measured  realised  cum. realised/planned
+    1 $  22,433 $  21,100 $       0                     0%
+    2 $  39,258 $  37,900 $       0                     0%
+    3 $  56,083 $  55,400 $  18,000                    15%
+    4 $  56,083 $  56,800 $  18,000                    21%
+    5 $  56,083 $  57,300 $  36,000                    31%
+    6 $  56,083 $  56,200 $  36,000                    38%
+NPV if realised stays at $36,000 a month: $-221,415; payback month None
+
+Chapter 25: seven proposals, build budget $900,000 (all figures invented)
+proposal                        build   net/mo     p  NPV if it works  expected NPV     PI
+support-agent memory        $ 220,000 $ 18,000   80% $        325,327 $     216,261   1.98
+nl-query self-hosting       $ 300,000 $ 14,000   90% $        124,143 $      81,729   1.27
+contract-extraction resale  $ 400,000 $ 35,000   50% $        660,358 $     130,179   1.33
+knowledge reranker          $ 150,000 $  6,000   70% $         31,776 $     -22,757   0.85
+evaluation platform         $ 180,000 $  9,000   95% $         92,663 $      79,030   1.44
+alert-explainer batch       $  90,000 $  5,000   90% $         61,480 $      46,332   1.51
+voice support pilot         $ 260,000 $ 20,000   40% $        345,919 $     -17,633   0.93
+
+rank by NPV if it works       spend $ 880,000  expected NPV $   328,808  P(NPV<0) 34.0%
+                              contract-extraction resale, voice support pilot, support-agent memory
+rank by expected NPV          spend $ 890,000  expected NPV $   471,802  P(NPV<0) 15.8%
+                              support-agent memory, contract-extraction resale, evaluation platform, alert-explainer batch
+rank by profitability index   spend $ 890,000  expected NPV $   471,802  P(NPV<0) 15.8%
+                              support-agent memory, alert-explainer batch, evaluation platform, contract-extraction resale
+exact search (expected NPV)   spend $ 890,000  expected NPV $   471,802  P(NPV<0) 15.8%
+                              support-agent memory, contract-extraction resale, evaluation platform, alert-explainer batch
+
+loss probability of the exact-search portfolio if one proposal is known to work or to fail
+  support-agent memory        works  P(NPV<0)  7.3%
+  support-agent memory        fails  P(NPV<0) 50.0%
+  contract-extraction resale  works  P(NPV<0)  0.0%
+  contract-extraction resale  fails  P(NPV<0) 31.6%
+  evaluation platform         works  P(NPV<0) 14.0%
+  evaluation platform         fails  P(NPV<0) 50.0%
+  alert-explainer batch       works  P(NPV<0) 12.0%
+  alert-explainer batch       fails  P(NPV<0) 50.0%

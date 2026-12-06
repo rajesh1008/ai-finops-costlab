@@ -1,0 +1,28 @@
+== expected nodes and cost, same mean for both shapes
+b=0.50: E[T]=   2.0  E[cost]=$0.0022  sd sequential=   1.4  sd fan-out=   2.0
+b=0.80: E[T]=   5.0  E[cost]=$0.0055  sd sequential=   4.5  sd fan-out=  10.0
+b=0.90: E[T]=  10.0  E[cost]=$0.0110  sd sequential=   9.5  sd fan-out=  30.0
+b=0.95: E[T]=  20.0  E[cost]=$0.0220  sd sequential=  19.5  sd fan-out=  87.2
+
+== b = 0.8: tails (exact)
+sequential: median   4, p90  11, p99  21; P(T>16)=0.0281; spend in runs over 16 nodes 11.8%
+fan-out   : median   2, p90  11, p99  50; P(T>16)=0.0646; spend in runs over 16 nodes 44.3%
+
+== b = 0.8: what a cap at 16 nodes does (exact)
+sequential: E[min(T,16)]=4.86 of 5.00; runs that would have passed 16 2.8%; saving 2.8%
+fan-out   : E[min(T,16)]=3.82 of 5.00; runs that would have passed 16 6.5%; saving 23.6%
+
+== simulation check, 20,000 runs each, seed 17
+sequential: mean nodes 5.04, median 4, p99 21, max 49
+fanout    : mean nodes 4.88, median 2, p99 46, max 272
+
+== a small change in b near 1 (fan-out, exact)
+b=0.85: mean   6.7, p99    77
+b=0.90: mean  10.0, p99   140
+b=0.95: mean  20.0, p99   357
+
+== stopping rule (ASSUMED value of a finished task $0.05; hazards fall as a run wanders)
+stop after  4: cost $0.00291, success 0.643, net $0.02924
+stop after 10: cost $0.00486, success 0.754, net $0.03285
+stop after 16: cost $0.00640, success 0.782, net $0.03271
+myopic rule allows 10 steps

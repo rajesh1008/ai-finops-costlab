@@ -1,0 +1,17 @@
+== room left $1.20; 40 workers; estimate $0.12, actual $0.09
+one at a time, check-then-record: admitted 13, spent $1.17, over by $0.00
+all check before any record:      admitted 40, spent $3.60, over by $2.40
+atomic reservation:               admitted 13, spent $1.17, over by $0.00
+
+== leases: a worker that dies holding $0.12 (lease 120 s)
+t=0 s: third call refused, $0.24 held by two workers
+t=121 s: both holds expired (2), new call admitted; left $0.12
+the first worker returns late and commits $0.09: recorded as spend outside a hold, overruns $0.09
+
+== thread stress: 32 threads x 25 calls against $20.00, sleep between check and record
+naive  : spent $21.96 of $20.00
+locked : spent $19.89 of $20.00
+
+== compare-and-set: 16 threads x 20 reservations of $0.12 on two keys, 0.5 ms between read and write
+granted 250, refused 70, team left $0.00, never negative: True
+attempts per grant: mean 9.76, max 231 (varies run to run with thread timing)

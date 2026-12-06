@@ -1,0 +1,11 @@
+one minute of a support call (context 6,000 tokens a minute)
+cascade: speech-to-text $0.0060 + text model $0.0068 + speech $0.0074 = $0.0202
+native speech model: audio in $0.0275 + audio out $0.0169 = $0.0444
+speech output share: cascade 37%, native 38%
+
+time to first audio: standard tier 1100 ms; priority tier 900 ms (target 1,000 ms)
+priority tier at +75%: $0.0253 a minute (+$0.0051); on 200,000 minutes a month +$1,020
+
+1,000 scanned pages, 200-token prompt, 300 tokens out
+1275x1650 standard: 1,496 image tokens a page; vision $3.20; OCR then text $3.85
+1700x2200 high    : 4,758 image tokens a page; vision $6.46; OCR then text $3.85

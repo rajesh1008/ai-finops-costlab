@@ -1,0 +1,17 @@
+== loaded 13 rows from 4 kinds of source
+naive sum of BilledCost: 242,401.00 (mixed currencies, both AWS deliveries, meter rows)
+drop meter rows:          221,821.00
+keep latest AWS delivery: 185,421.00
+convert CAD at 1.39:      180,000.00 USD
+
+== reconciliation by invoice issuer (USD)
+AWS                    table  37,000.00  invoice  37,000.00  diff      0.00  ok
+Anthropic              table  25,350.00  invoice  25,350.00  diff      0.00  ok
+Evaluation vendor      table  25,200.00  invoice  25,200.00  diff      0.00  ok
+Google Cloud           table  18,000.00  invoice  18,000.00  diff      0.00  ok
+Microsoft              table  13,900.00  invoice  13,900.00  diff      0.00  ok
+Observability vendor   table   5,400.00  invoice   5,400.00  diff      0.00  ok
+OpenAI                 table  55,150.00  invoice  55,150.00  diff      0.00  ok
+
+== the same check with the first AWS delivery kept instead of the restated one
+AWS table 36,400.00 against invoice 37,000.00: diff -600.00

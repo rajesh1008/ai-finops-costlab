@@ -6,7 +6,7 @@ per million; above it $6 in / $22.50 out per million. A 600-token answer in ever
 """
 from costlab.tiers import tiered_cost
 args = dict(threshold=200_000, low_in=3.0, low_out=15.0, high_in=6.0, high_out=22.5)
-print(f"{'prompt tokens':>14s} {'whole-request':>14s} {'excess-only':>12s}")
+print(f"{'prompt tokens':>14s} {'whole-request':>14s} {'hybrid-input':>12s}")
 for p in (150_000, 199_000, 200_000, 200_500, 260_000):
     w = tiered_cost(p, 600, whole_request=True, **args)
     e = tiered_cost(p, 600, whole_request=False, **args)

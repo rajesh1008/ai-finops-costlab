@@ -1,0 +1,34 @@
+{
+  "classification": "synthetic offline",
+  "initial_estimate": "0.0015",
+  "revised_estimate": "0.0025",
+  "unknown_estimate": null,
+  "invoice_residuals": [
+    {
+      "key": [
+        "issuer",
+        "account",
+        "October",
+        "i1",
+        "USD"
+      ],
+      "export": "100",
+      "invoice": "110",
+      "delta": "-10",
+      "passes": false
+    },
+    {
+      "key": [
+        "issuer",
+        "account",
+        "October",
+        "i2",
+        "USD"
+      ],
+      "export": "200",
+      "invoice": "190",
+      "delta": "10",
+      "passes": false
+    }
+  ]
+}

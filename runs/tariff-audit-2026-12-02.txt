@@ -1,0 +1,5 @@
+200000 0.609 0.609 0.609
+200001 1.213506 0.609006 0.613506
+200500 1.2165 0.612 0.6165
+inclusive whole request at boundary: 1.2135
+event, aggregate, aggregate minus event: 20400.0000 20442.0000 42.0000

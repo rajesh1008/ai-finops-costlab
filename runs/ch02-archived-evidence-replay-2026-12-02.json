@@ -1,0 +1,95 @@
+{
+  "mode": "offline archived usage replay; recorded grader flags, no fresh API or invoice",
+  "reasoning": {
+    "no-thinking": {
+      "trials": 10,
+      "recorded_passes": 1,
+      "median_output": 76.0,
+      "mean_output": 85.4,
+      "estimated_total": "0.004920",
+      "estimated_per_recorded_pass": "0.004920",
+      "billed_total": null
+    },
+    "thinking-2048": {
+      "trials": 10,
+      "recorded_passes": 10,
+      "median_output": 397.0,
+      "mean_output": 400.4,
+      "estimated_total": "0.020960",
+      "estimated_per_recorded_pass": "0.002096",
+      "billed_total": null
+    }
+  },
+  "xai": {
+    "plain-direct": {
+      "calls": 12,
+      "recorded_passes": 5,
+      "completion_tokens": 61,
+      "reasoning_tokens": 0,
+      "median_completion": 5.5,
+      "median_ms": "439.694943001086365",
+      "reported_usage_cost": "0.00189215000000000002",
+      "estimate": "0.00189214999999999998",
+      "estimated_per_recorded_pass": "0.000378429999999999996",
+      "invoice_total": null
+    },
+    "plain-written-working": {
+      "calls": 12,
+      "recorded_passes": 11,
+      "completion_tokens": 982,
+      "reasoning_tokens": 0,
+      "median_completion": 70.0,
+      "median_ms": "915.8117389997642",
+      "reported_usage_cost": "0.00409085000000000008",
+      "estimate": "0.00409085000000000011",
+      "estimated_per_recorded_pass": "0.0003718954545454545554545454545",
+      "invoice_total": null
+    },
+    "reasoning-direct": {
+      "calls": 12,
+      "recorded_passes": 12,
+      "completion_tokens": 1275,
+      "reasoning_tokens": 9877,
+      "median_completion": 103.5,
+      "median_ms": "5902.466777999507",
+      "reported_usage_cost": "0.0297840500000000004",
+      "estimate": "0.0297840500000000003",
+      "estimated_per_recorded_pass": "0.002482004166666666691666666667",
+      "invoice_total": null
+    }
+  },
+  "tool_counts": [
+    {
+      "model": "claude-haiku-4-5",
+      "count_estimate_without_tool": 31,
+      "auto_extra": 558,
+      "forced_extra_over_auto": 99
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "count_estimate_without_tool": 45,
+      "auto_extra": 371,
+      "forced_extra_over_auto": 130
+    }
+  ],
+  "billed_output": {
+    "claude-haiku-4-5-20251001": {
+      "calls": 36,
+      "mean_usage_output": 52.861111111111114,
+      "mean_visible_chars": 200.88888888888889,
+      "thinking_blocks": 0,
+      "end_turn": 36
+    },
+    "claude-haiku-5-5": {
+      "calls": 36,
+      "mean_usage_output": 136.91666666666666,
+      "mean_visible_chars": 188.41666666666666,
+      "thinking_blocks": 15,
+      "end_turn": 36
+    }
+  },
+  "synthetic_ocr": {
+    "vision": "0.043196",
+    "ocr": "0.02385"
+  }
+}

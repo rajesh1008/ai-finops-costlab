@@ -1,0 +1,15 @@
+requests/mo  global API   in-region   sovereign  sov. + TEE
+    120,000 $       468 $       515 $     9,658 $    11,158
+  1,000,000 $     3,900 $     4,290 $     9,658 $    11,158
+  5,000,000 $    19,500 $    21,450 $     9,658 $    11,158
+ 20,000,000 $    78,000 $    85,800 $    18,144 $    19,644
+ 60,000,000 $   234,000 $   257,400 $    40,774 $    45,102
+sovereign self-hosted matches the in-region API at 2,259,298 requests a month
+sovereign + TEE matches the in-region API at 2,610,249 requests a month
+at 60,000,000: 13 devices without TEE, 14 with; TEE adds $4,329 a month (11%)
+
+internal assistant, 400 employees, 264,000 requests a month, 1,500 in / 400 out tokens
+cloud API: $924 a month
+on-device: $300 uplift over 36 months, 25% fallback, $400/mo to manage: $3,964
+on-device: $300 uplift over 36 months, 10% fallback, $400/mo to manage: $3,826
+on-device: $0 uplift over 36 months, 25% fallback, $400/mo to manage: $631

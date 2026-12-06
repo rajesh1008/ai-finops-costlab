@@ -1,0 +1,9 @@
+mode: simulated; rates and stale shares are assumptions
+plan                 direct      fallback      economic total
+daily            $   202.00 $   2,880.00 $      3,082.00
+hourly           $   384.52 $     600.00 $        984.52
+stream           $ 1,553.00 $     120.00 $      1,673.00
+two regions      $   568.12 $     600.00 $      1,168.12
+hourly vs daily break-even fallback: $0.000160
+stream vs hourly break-even fallback: $0.004869
+isolated backfill: $82.90

@@ -4,7 +4,6 @@
 import os, sys, json, random
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
-from anthropic import Anthropic
 MODELS = ["claude-haiku-4-5-20251001", "claude-haiku-5-5"]
 PLANS = ["Alder", "Birch", "Cedar", "Dogwood", "Elm", "Fir", "Ginkgo", "Hazel", "Iroko", "Juniper", "Kauri", "Larch"]
 rng = random.Random(38)
@@ -33,6 +32,7 @@ def one(a):
     return {"q": qi, "pos": pos, "model": MODELS[mi], "input": x.usage.input_tokens, "out": x.usage.output_tokens, "answer": ans, "reply": r, "ok": digits == ans}
 def main():
     if not os.environ.get("ANTHROPIC_API_KEY"): sys.exit("ANTHROPIC_API_KEY is not set")
+    from anthropic import Anthropic
     cl = Anthropic(); jobs = [(cl, qi, pos, mi) for qi in range(10) for pos in (1, 6, 12) for mi in (0, 1)]
     def safe(j):
         try: return one(j)

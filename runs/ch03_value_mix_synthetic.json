@@ -1,0 +1,29 @@
+{
+  "provenance": "synthetic assumptions, not measured cash savings",
+  "policy_a": {
+    "attempts": 10000,
+    "expected_successes": "6000.0",
+    "success_rate": "0.6",
+    "gross": "24000.0",
+    "cost": "11000.00",
+    "net": "13000.00",
+    "value_weighted_success": "0.4",
+    "cost_per_success": "1.833333333333333333333333333"
+  },
+  "policy_b": {
+    "attempts": 10000,
+    "expected_successes": "6000.0",
+    "success_rate": "0.6",
+    "gross": "36000.0",
+    "cost": "11000.00",
+    "net": "25000.00",
+    "value_weighted_success": "0.6",
+    "cost_per_success": "1.833333333333333333333333333"
+  },
+  "bridge": {
+    "definition_change": "0.05",
+    "remaining_change": "0.04",
+    "total_change": "0.09",
+    "fixed_cost_per_attempt_change": "-0.0563380281690140845070422535"
+  }
+}

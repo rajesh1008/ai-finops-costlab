@@ -1,0 +1,28 @@
+{
+  "initial": {
+    "deliveries": 6,
+    "attempts": 4,
+    "duplicate_deliveries": 1,
+    "missing_attempt_ids": [
+      "a5"
+    ],
+    "unknown_cost_ids": [
+      "a3"
+    ],
+    "known_cost": "0.28",
+    "provisional_cost": "0.08"
+  },
+  "late_usage": {
+    "deliveries": 7,
+    "attempts": 4,
+    "duplicate_deliveries": 1,
+    "missing_attempt_ids": [
+      "a5"
+    ],
+    "unknown_cost_ids": [
+      "a3"
+    ],
+    "known_cost": "0.32",
+    "provisional_cost": "0"
+  }
+}

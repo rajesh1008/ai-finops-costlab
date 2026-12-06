@@ -1,0 +1,17 @@
+12-month commitment at 20% off list; usage volatility 25% a year; a migration decided in month 3
+that cuts usage to 40% if it goes ahead. PV of saving against list, discounted at 10% a year.
+p(migrate) wait     C now    PV now   PV wait     value
+       0.0    1   213,630   438,434   434,167    -4,267
+       0.0    3   213,630   438,434   425,863   -12,571
+       0.3    1   115,893   213,760   208,122    -5,638
+       0.3    3   115,893   213,760   350,058   136,298
+       0.5    1    97,299   193,340   190,207    -3,133
+       0.5    3    97,299   193,340   298,853   105,513
+
+portability: right to move $250,000 a month to a rival at any month over 24 months, switch cost
+$400,000, rival price relative to ours starting at parity (1.0)
+volatility  option value  switch now
+      0.10        15,509           0
+      0.25       177,518           0
+      0.34       302,271           0
+      0.40       386,366           0

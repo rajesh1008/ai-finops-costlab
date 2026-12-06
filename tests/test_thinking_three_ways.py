@@ -54,3 +54,5 @@ def test_summarise_counts_by_arm():
              "cost_xai": {"total": 0.002}}]
     s = lab.summarise(rows)["a"]
     assert s["tasks"] == 2 and s["correct"] == 1 and s["completion_tokens"] == 12 and s["usd_xai_total"] == 0.003
+
+    assert s["median_completion_tokens"] == 6 and s["median_ms"] == 15.0

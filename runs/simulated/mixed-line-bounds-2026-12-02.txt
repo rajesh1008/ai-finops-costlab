@@ -1,0 +1,5 @@
+mode: simulated; synthetic Fieldstone positive USD charges; no statistical interval
+0–1: output 17.1%–41.2%; input 18.7%–42.8%; unresolved; mixed threshold 53.5714%
+.20–.60: output 21.9%–31.6%; input 28.3%–38.0%; unresolved; mixed threshold 53.5714%
+.20–.45: output 21.9%–27.9%; input 31.9%–38.0%; not_above; mixed threshold 53.5714%
+.55–.60: output 30.3%–31.6%; input 28.3%–29.5%; above; mixed threshold 53.5714%

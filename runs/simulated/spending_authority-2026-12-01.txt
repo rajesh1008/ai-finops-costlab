@@ -1,0 +1,15 @@
+6,000 requests a month, $409,920 asked; 188 unjustified, $37,513
+auto up to reviewed    leak  refused  people   total
+        $0    6,000   3,751    7,448  33,000  44,199
+       $50    2,505   4,687    5,757  13,778  24,221
+      $100    1,125   7,947    3,876   6,188  18,011
+      $150      611  11,181    2,698   3,360  17,240
+      $200      367  13,528    1,908   2,018  17,454
+      $400       69  23,432      541     380  24,352
+  no limit        0  37,513        0       0  37,513
+
+compromised agent: 600 credits an hour at the $150 ceiling
+  no caps, found in 4 h       $  360,000
+  hourly cap $1,500, 4 h      $    6,000
+  + $300 a tenant, 5 tenants  $    1,500
+  no caps, alert in 30 min    $   45,000

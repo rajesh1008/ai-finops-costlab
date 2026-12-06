@@ -7,8 +7,8 @@ USD per million tokens. Batch is 50% of input and output; the page says batch an
 prompt-caching discounts combine, so cache multipliers are applied to the batch base
 when both are used. Haiku 5.5 has a long-prompt tier above 100,000 prompt tokens.
 
-These prices are what an Anthropic invoice WOULD show for the given token counts.
-Figures computed with them are calculations, never invoice measurements.
+These are dated public-rate assumptions, not contract or invoice evidence.
+The estimate omits unmodelled fees, eligibility, negotiated discounts and settlement adjustments.
 """
 from __future__ import annotations
 

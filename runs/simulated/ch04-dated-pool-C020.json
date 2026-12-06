@@ -1,0 +1,20 @@
+{
+  "evidence": "synthetic uniform daily pool, assumed weights",
+  "month_wide_cents": {
+    "support": 183000,
+    "knowledge": 81000,
+    "query": 36000
+  },
+  "dated_cents": {
+    "support": 230323,
+    "knowledge": 40645,
+    "query": 29032
+  },
+  "difference_cents": {
+    "support": 47323,
+    "knowledge": -40355,
+    "query": -6968
+  },
+  "as_was_change_pct": -49.09090909090909,
+  "restated_change_pct": 1.8181818181818077
+}

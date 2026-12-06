@@ -1,0 +1,42 @@
+{
+  "cap12": {
+    "cost": "91.800",
+    "successes": "8595.2",
+    "savings": "33.200",
+    "lost_successes": "105.6",
+    "net_value_change": "-72.400",
+    "cost_per_success": "0.01068037974683544303797468354"
+  },
+  "cap20": {
+    "cost": "99.80",
+    "successes": "8693.6",
+    "savings": "25.20",
+    "lost_successes": "7.2",
+    "net_value_change": "18.00",
+    "cost_per_success": "0.01147970921137388423667985645"
+  },
+  "cap12_handoff": {
+    "cost": "98.200",
+    "successes": "8648.00",
+    "savings": "26.800",
+    "lost_successes": "52.80",
+    "net_value_change": "-26.000",
+    "cost_per_success": "0.01135522664199814986123959297"
+  },
+  "workflow_base": {
+    "polling": "3.6000",
+    "event_driven": "0.0135",
+    "status_then_event": "0.0423",
+    "event_attempts": 3,
+    "event_saving": "3.5865",
+    "max_event_overhead_for_parity": "3.5865"
+  },
+  "workflow_stress": {
+    "polling": "3.6000",
+    "event_driven": "0.1270",
+    "status_then_event": "0.1558",
+    "event_attempts": 6,
+    "event_saving": "3.4730",
+    "max_event_overhead_for_parity": "3.5730"
+  }
+}

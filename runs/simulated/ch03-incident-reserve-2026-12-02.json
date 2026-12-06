@@ -1,0 +1,33 @@
+{
+  "evidence_kind": "synthetic conditional scenario",
+  "observed_in_story": {
+    "count": 1,
+    "months": 3
+  },
+  "rate_interval_95": [
+    0.008439269328096632,
+    1.8572144636462993
+  ],
+  "uncapped": {
+    "rate": 0.3333333333333333,
+    "expected_loss": 10333.333333333332,
+    "quantile_count": 1,
+    "quantile_loss": 31000,
+    "probability_above_expected": 0.2834686894262108
+  },
+  "capped": {
+    "rate": 0.3333333333333333,
+    "expected_loss": 1333.3333333333333,
+    "quantile_count": 1,
+    "quantile_loss": 4000,
+    "probability_above_expected": 0.2834686894262108
+  },
+  "stress_rate_two_per_month": {
+    "rate": 2,
+    "expected_loss": 8000,
+    "quantile_count": 5,
+    "quantile_loss": 20000,
+    "probability_above_expected": 0.32332358381693654
+  },
+  "expected_monthly_loss_reduction_before_control_cost": 9000.0
+}

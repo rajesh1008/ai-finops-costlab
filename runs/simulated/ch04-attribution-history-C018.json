@@ -1,0 +1,24 @@
+{
+  "evidence": "synthetic; amounts in integer cents",
+  "rollups": {
+    "2026-10-31": {
+      "A:accepted": 1050000,
+      "B:accepted": 1120000
+    },
+    "2026-11-05": {
+      "A:accepted": 770000,
+      "B:unaccepted": 1400000
+    }
+  },
+  "hybrid": {
+    "search": 994667,
+    "support": 666666,
+    "sales": 138667
+  },
+  "capacity": {
+    "search": 210000,
+    "support": 150000,
+    "sales": 60000,
+    "__idle__": 180000
+  }
+}

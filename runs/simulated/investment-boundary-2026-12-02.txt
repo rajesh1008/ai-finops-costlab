@@ -1,0 +1,7 @@
+Synthetic; all inputs assumed; fixed-cost variant versus legacy net ramp
+ticket  legacy NPV  fixed NPV  fixed IRR  payback  discounted payback
+ 6.00     -10,114    -38,611     -0.58%     None               None
+ 8.50     489,617    461,120    148.53%       13                 13
+11.00     989,348    960,852    362.22%        8                  8
+Break-even gross monthly benefit: $40,862.47; per ticket $6.1932; fraction of full $8.50 opportunity: 72.8607%
+60% realised share from launch: NPV $-218,514.59

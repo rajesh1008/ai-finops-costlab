@@ -1,0 +1,10 @@
+handbook KV 0.79 GB; per device: 24 handbooks on the GPU (18 if isolated), 635 in 500 GB of host memory
+layout                     GPU hit  dev-s   $/req  $/month  busiest
+no prefix cache               0.00  0.638  0.0066   78,768   78,768
+shared prompt only            0.00  0.557  0.0057   68,744   68,744
++ handbooks, round-robin      0.45  0.447  0.0046   55,163   55,163
++ tenant affinity             0.62  0.407  0.0042   50,233   56,772
++ host-memory tier            0.62  0.325  0.0033   40,166   45,395
+isolated, affinity, tier      0.58  0.337  0.0035   41,652   47,074
+isolated, round-robin         0.42  0.502  0.0052   62,007   62,007
+busiest replica under affinity: 1.13 x the mean; host tier serves 0.38 (0.40 isolated)

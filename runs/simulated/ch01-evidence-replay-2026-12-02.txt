@@ -1,0 +1,94 @@
+Evidence: replay of archived records, not a fresh API measurement or supplier invoice.
+Fixture: {'total_usd': 180000.0, 'unattributed_usd': 108000.0, 'attribution_coverage': 0.4, 'by_class': {'input_tokens': 33600.0, 'output_tokens': 30750.0, 'mixed_unsplit': 43400.0, 'hosted_capacity': 29900.0, 'observability': 5400.0, 'evaluation': 25200.0, 'embeddings': 11750.0}, 'by_owner': {'support-agent': 25350.0, 'unattributed': 108000.0, 'nl-query': 21000.0, 'knowledge-assistant': 11750.0, 'report-pipeline': 13900.0}}
+{
+  "accepted_outcomes": null,
+  "billed_usd": null,
+  "estimated_usd": "0.019708",
+  "events": 19,
+  "sessions": {
+    "billing-1": {
+      "accepted_outcome": null,
+      "calls": 2,
+      "estimated_usd": "0.002037",
+      "input_tokens": 1352,
+      "last_stop": "end_turn",
+      "output_tokens": 137
+    },
+    "billing-2": {
+      "accepted_outcome": null,
+      "calls": 2,
+      "estimated_usd": "0.002178",
+      "input_tokens": 1358,
+      "last_stop": "end_turn",
+      "output_tokens": 164
+    },
+    "billing-3": {
+      "accepted_outcome": null,
+      "calls": 2,
+      "estimated_usd": "0.001874",
+      "input_tokens": 1344,
+      "last_stop": "end_turn",
+      "output_tokens": 106
+    },
+    "billing-4": {
+      "accepted_outcome": null,
+      "calls": 2,
+      "estimated_usd": "0.001994",
+      "input_tokens": 1344,
+      "last_stop": "end_turn",
+      "output_tokens": 130
+    },
+    "export-1": {
+      "accepted_outcome": null,
+      "calls": 1,
+      "estimated_usd": "0.001008",
+      "input_tokens": 613,
+      "last_stop": "end_turn",
+      "output_tokens": 79
+    },
+    "export-2": {
+      "accepted_outcome": null,
+      "calls": 1,
+      "estimated_usd": "0.000994",
+      "input_tokens": 614,
+      "last_stop": "end_turn",
+      "output_tokens": 76
+    },
+    "loop-1": {
+      "accepted_outcome": null,
+      "calls": 4,
+      "estimated_usd": "0.004352",
+      "input_tokens": 3117,
+      "last_stop": "end_turn",
+      "output_tokens": 247
+    },
+    "loop-2": {
+      "accepted_outcome": null,
+      "calls": 3,
+      "estimated_usd": "0.003199",
+      "input_tokens": 2204,
+      "last_stop": "end_turn",
+      "output_tokens": 199
+    },
+    "reset-1": {
+      "accepted_outcome": null,
+      "calls": 1,
+      "estimated_usd": "0.000978",
+      "input_tokens": 613,
+      "last_stop": "end_turn",
+      "output_tokens": 73
+    },
+    "reset-2": {
+      "accepted_outcome": null,
+      "calls": 1,
+      "estimated_usd": "0.001094",
+      "input_tokens": 619,
+      "last_stop": "end_turn",
+      "output_tokens": 95
+    }
+  },
+  "stop_reasons": {
+    "end_turn": 10,
+    "tool_use": 9
+  }
+}

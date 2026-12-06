@@ -1,0 +1,15 @@
+== energy per request (Wh)
+utilisation 100.0%: 0.0861 Wh
+utilisation 50.0%: 0.0985 Wh
+utilisation 35.0%: 0.1090 Wh
+utilisation 12.5%: 0.1723 Wh
+
+== at 35% utilisation: 0.1090 Wh a request; embodied 0.0163 g a request
+grid  30 g/kWh: operational 0.0033 g, SCI 0.0196 g a request
+grid 400 g/kWh: operational 0.0436 g, SCI 0.0599 g a request
+grid 700 g/kWh: operational 0.0763 g, SCI 0.0926 g a request
+
+== a month of the support agent: 168,000 requests
+grid  30: 3.3 kgCO2e a month; at $100 a tonne $0.33
+grid 700: 15.6 kgCO2e a month; at $100 a tonne $1.56
+per 1,000 resolved tickets at 700 g/kWh: 0.15 kgCO2e

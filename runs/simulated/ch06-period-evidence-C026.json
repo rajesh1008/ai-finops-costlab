@@ -1,0 +1,60 @@
+{
+  "synthetic_close": {
+    "3": {
+      "known_subtotal": "100",
+      "observed_rows": 1,
+      "unknown_rows": 0,
+      "completeness_proven": false
+    },
+    "4": {
+      "known_subtotal": "120",
+      "observed_rows": 2,
+      "unknown_rows": 0,
+      "completeness_proven": false
+    },
+    "6": {
+      "known_subtotal": "110",
+      "observed_rows": 2,
+      "unknown_rows": 0,
+      "completeness_proven": false
+    }
+  },
+  "synthetic_fx": {
+    "native_gap": "3000",
+    "common_rate_gap": "2760.00",
+    "fx_component": "-6090.00",
+    "mixed_rate_gap": "-3330.00"
+  },
+  "archived_stop": {
+    "claude-haiku-4-5-20251001": {
+      "observed": 120,
+      "cap": 60,
+      "unknown_stop": 0,
+      "call_bounds": [
+        0.5,
+        0.5
+      ],
+      "known_output_tokens": 26205,
+      "missing_output_rows": 0,
+      "token_bounds": [
+        0.34344590726960506,
+        0.34344590726960506
+      ]
+    },
+    "claude-haiku-5-5": {
+      "observed": 120,
+      "cap": 120,
+      "unknown_stop": 0,
+      "call_bounds": [
+        1.0,
+        1.0
+      ],
+      "known_output_tokens": 45000,
+      "missing_output_rows": 0,
+      "token_bounds": [
+        1.0,
+        1.0
+      ]
+    }
+  }
+}

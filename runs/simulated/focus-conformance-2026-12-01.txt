@@ -1,0 +1,14 @@
+as ingested: 10 rows, 11 violations
+   10 x ChargePeriodEnd: mandatory column is null or missing
+    1 x ConsumedQuantity: must be null when ChargeCategory is Purchase
+  the Purchase row: InvoiceIssuerName=Microsoft, SkuId=Azure OpenAI provisioned throughput gpt-4o,
+  ConsumedQuantity=1, ConsumedUnit=PTU-month, x_BilledCostUSD=13900.0
+after conform(): 10 rows, 0 violations
+with four injected faults: 11 rows, 6 violations
+    1 x ChargeCategory: 'Discount' is not an allowed value
+    1 x ConsumedQuantity: must be null when ChargeCategory is Tax
+    1 x BilledCost: mandatory column is null or missing
+    1 x ConsumedQuantity: must not be null on a Usage row
+    1 x ChargePeriodEnd: must be after ChargePeriodStart (exclusive end)
+    1 x BilledCost: sum differs from the invoice by 11,750.00
+(the invoice rule fires on the duplicated row; the conformed table reconciles to every invoice)

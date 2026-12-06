@@ -1,0 +1,50 @@
+== Chapter 4
+gateway spend $250,000 a month; outside it $32,800; gateway coverage 88.4%
+  individual chat subscriptions        340 x $     25 = $    8,500
+  team plans on cards                   12 x $    300 = $    3,600
+  API accounts on cards                  3 x $  4,200 = $   12,600
+  AI features in other SaaS, uplift      9 x $    900 = $    8,100
+340 individual seats $8,500 a month -> enterprise plan for 60% uptake at $30: $6,120
+== Chapter 6
+cost record: 12M rows a month at 600 bytes = 7.2 GB a month; 24 months held = 173 GB
+dashboard of 40 tiles refreshed every 15 minutes (2,880 refreshes a month); $6.25 per TB scanned
+  full table each refresh     $   124,560 a month
+  partitioned, last 30 days   $     5,184 a month
+  daily roll-up table         $       104 a month
+  roll-up, refreshed hourly   $        26 a month
+feature store for retrieval and routing features: reads $9, online $12, offline $46
+== Chapter 11
+language model, placeholder $1/$5: $780 a month for 1.2M tickets
+language model, frontier $3/$15: $2,340 a month for 1.2M tickets
+classical: 8,000 labels at $0.60 over 12 months, 5% relabelled a month,
+  $1,800 upkeep, $250 serving = $2,690 a month
+break-even volume against the frontier price: 1,379,487 tickets a month
+cascade, classical confident on 85%: $3,041 a month
+    300,000 tickets: model $     585  classical $ 2,690  cascade $  2,778
+  1,200,000 tickets: model $   2,340  classical $ 2,690  cascade $  3,041
+  5,000,000 tickets: model $   9,750  classical $ 2,690  cascade $  4,152
+== Chapter 14
+licence review: 6 open-weight models a year, 12 hours of counsel at $400,
+terms re-read once a year
+  no claim allowance            review $57,600, expected claim $0, total $57,600
+  1% a year, $2,000,000 claim   review $57,600, expected claim $20,000, total $77,600
+against an indemnified API costing 8% more on $480,000 a year of traffic: $38,400
+traffic at which the 8% premium equals the $77,600: $970,000 a year
+== Chapter 20
+cloud commitment $1,000,000, organic draw $780,000;
+buy $300,000 of a model vendor through the marketplace
+  breakage before $220,000, breakage after $0, uplift paid $8,738, net $211,262
+  commitment already met by organic draw of $1,050,000:
+  breakage before $0, breakage after $0, uplift paid $8,738, net -$8,738
+supply risk a year, one vendor against a warm second vendor:
+  one vendor          outage $72,000, migration $120,000, rationing $25,000; total $217,000
+  second vendor warm  outage $6,000, migration $30,000, rationing $0; total $36,000
+== Chapter 22
+candidate-shortlist feature, high-risk under Annex III point 4(a); 120 tenants at $500 a month
+  model changes reassessed  $37,000 a month, $0.185 a decision
+                            margin after $5,000; payback 84 months
+  changes pre-determined    $29,000 a month, $0.145 a decision
+                            margin after $13,000; payback 32 months
+   60 tenants: margin after compliance  -$2,000 a month, never pays back
+  120 tenants: margin after compliance  $13,000 a month, payback 32 months
+  240 tenants: margin after compliance  $43,000 a month, payback 10 months

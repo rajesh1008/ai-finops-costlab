@@ -1,7 +1,7 @@
 {
   "note": "Illustrative Fieldstone Analytics invoices for October 2026. Not market benchmarks. Currency USD.",
   "period": "2026-10",
-  "baseline_note": "Totals are constructed so the month sums to the book's illustrative 180000 USD with about 62 percent unattributed.",
+  "baseline_note": "Totals are constructed so the month sums to the book's illustrative 180000 USD with 60 percent unattributed.",
   "lines": [
     {
       "vendor": "anthropic",

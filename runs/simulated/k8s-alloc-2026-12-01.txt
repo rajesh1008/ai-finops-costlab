@@ -1,0 +1,22 @@
+== node pool cost for the month: $19,200 (GPU share $17,280)
+
+idle kept as its own line:
+  embeddings     $       689
+  evaluation     $       919
+  notebooks      $     3,672
+  serving        $     9,120
+  __idle__       $     4,800
+
+idle shared in proportion:
+  embeddings     $       919
+  evaluation     $     1,225
+  notebooks      $     4,896
+  serving        $    12,160
+  __idle__       $         0
+
+== time-slice replicas charged as whole devices: notebooks $13,392, idle line $-4,920
+== usage-only view (does not reconcile to the bill): total $6,062 of $19,200
+  embeddings     $       668
+  evaluation     $       793
+  notebooks      $       432
+  serving        $     4,168

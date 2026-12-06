@@ -1,0 +1,18 @@
+build: vector embeddings $0.36; graph extraction $246 + community summaries $9 = $255
+upkeep a month at 5% churn: refresh $17; nightly full rebuild $7,655
+per question: vector or local $0.011; global map-reduce over 200 communities $0.623
+design                       $/month     gain       net
+vector only                   13,200        0         0
+graph for every question     749,138   43,200  -692,738
+graph for global only         29,426   43,200    26,974
+same, router 1% false +       36,623   43,200    19,777
+same, router 10% false +     101,397   43,200   -44,997
+
+logs, 108 GB a month compressed; $/GB-month searchable 0.50, object 0.023, archive 0.002
+  month 36 all searchable        search 3,888 GB; $1,944
+  month 84 all searchable        search 9,072 GB; $4,536
+  month 36 30 d / 12 m / archive search 108, object 1,188, archiv 2,592 GB; $87
+  month 84 30 d / 12 m / archive search 108, object 1,188, archiv 7,776 GB; $97
+vector index, 492 GB in memory form; $/GB-month memory 3.00, disk-based 0.25
+  100% in memory: $1,476 a month
+  30% in memory: $529 a month

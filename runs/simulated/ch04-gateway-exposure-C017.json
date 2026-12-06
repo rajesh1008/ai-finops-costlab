@@ -1,0 +1,47 @@
+{
+  "scope": "synthetic arithmetic and archived estimated usage; not invoice or fresh API evidence",
+  "mean_outage_scenario": "180.000000",
+  "conditional_outage_bound": "269.60",
+  "cancellation_saving_40pct": "540.000",
+  "cancellation_saving_70pct": "270.000",
+  "prefix_all_writes": "150.000",
+  "prefix_one_write": "12.069",
+  "prefix_101_writes": "18.969",
+  "archived_stagger": {
+    "0": {
+      "chains": 3,
+      "calls": 12,
+      "reads": 0,
+      "writes": 12,
+      "mean_chain_cost": "0.0237360"
+    },
+    "1": {
+      "chains": 3,
+      "calls": 12,
+      "reads": 9,
+      "writes": 3,
+      "mean_chain_cost": "0.007446033333333333333333333333"
+    },
+    "2": {
+      "chains": 3,
+      "calls": 12,
+      "reads": 9,
+      "writes": 3,
+      "mean_chain_cost": "0.007461533333333333333333333333"
+    },
+    "3": {
+      "chains": 3,
+      "calls": 12,
+      "reads": 9,
+      "writes": 3,
+      "mean_chain_cost": "0.007442133333333333333333333333"
+    },
+    "5": {
+      "chains": 3,
+      "calls": 12,
+      "reads": 9,
+      "writes": 3,
+      "mean_chain_cost": "0.007439783333333333333333333333"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+== profit a month at five prices (fixed costs ignored)
+$12:   2257 tenants, profit $   13,543
+$16:   1345 tenants, profit $   13,449
+$20:    900 tenants, profit $   12,600
+$25:    602 tenants, profit $   11,443
+$30:    434 tenants, profit $   10,411
+optimal price at e = -1.8: $13.50 (margin 55.6% = -1/e)
+
+== two price points from last year: $20 -> 900 tenants, $25 -> 700 tenants
+arc elasticity -1.12; implied optimum $54.00
+
+== a pilot at four prices, 25% noise (simulated, seed 11)
+fitted elasticity -1.43, standard error 0.51, 95% interval -2.44 to -0.42
+  at e = -2.44: optimum $10.17
+  at e = -0.42: no finite optimum when demand is inelastic (e >= -1)
+
+== when the tenants who stay at a higher price are the heavy users (exponent 0.6)
+$16: AI cost $5.25 a tenant, profit $  14,460
+$20: AI cost $6.00 a tenant, profit $  12,600
+$25: AI cost $6.86 a tenant, profit $  10,926
+$30: AI cost $7.65 a tenant, profit $   9,694

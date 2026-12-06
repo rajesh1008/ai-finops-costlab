@@ -1,0 +1,43 @@
+== October lines by account, rule table 2026-10-v1
+1990 Suspense: unclassified AI cost                  $    77,400
+5100 Cost of revenue: AI inference                   $    72,000
+6100 Research and development: model evaluation      $    25,200
+6200 Operating expense: AI platform and observability $     5,400
+total                                                $   180,000
+
+== after the pre-close allocation (ASSUMED shares: mixed line 80% customer-facing, Vertex 100%, GPU endpoint 60%)
+5100 Cost of revenue: AI inference                   $   134,320
+6100 Research and development: model evaluation      $    25,200
+6200 Operating expense: AI platform and observability $    20,480
+AI in cost of revenue: $134,320 of $180,000 (74.6%)
+
+== gross-margin effect on an ASSUMED $11.67m month of revenue ($140m ARR / 12)
+all AI spend in opex               AI share of revenue in COGS 0.00%
+as classified                      AI share of revenue in COGS 1.15%
+all AI spend in cost of revenue    AI share of revenue in COGS 1.54%
+
+== day-three accrual (ASSUMED $176,500 from Chapter 9's meter-times-ratio rule), split by the meter's shares
+5100 Cost of revenue: AI inference                   Dr 131,708.22  Cr       0.00
+6100 Research and development: model evaluation      Dr  24,710.00  Cr       0.00
+6200 Operating expense: AI platform and observability Dr  20,081.78  Cr       0.00
+2150 Accrued AI cost (estimate)                      Dr       0.00  Cr 176,500.00
+balanced: True
+== invoice day: reverse the accrual, book the true-up, credit payables
+2150 Accrued AI cost (estimate)                      Dr 176,500.00  Cr       0.00
+5100 Cost of revenue: AI inference                   Dr   2,611.78  Cr       0.00
+6100 Research and development: model evaluation      Dr     490.00  Cr       0.00
+6200 Operating expense: AI platform and observability Dr     398.22  Cr       0.00
+2100 Accounts payable: AI vendors                    Dr       0.00  Cr 180,000.00
+balanced: True; true-up $3,500 (1.9% of the invoice)
+
+== a prepaid commitment: $300,000 for 12 months, ASSUMED usage $22,000 rising $500 a month
+month  1: drawn $  22,000  balance $  278,000
+month  4: drawn $  23,500  balance $  209,000
+month  7: drawn $  25,000  balance $  135,500
+month 10: drawn $  26,500  balance $   57,500
+breakage at term end: $3,000 (1.0% of the prepayment)
+
+== owning the accelerator instead of renting it (ASSUMED $60,000 all-in for one device and its share of a server, residual $6,000, 36 months)
+depreciation $1,500 a month against rental $16,000; power, space and support are extra and not in this figure
+
+== reconciliation: cost ledger $180,000, GL $180,000, unexplained $0.00

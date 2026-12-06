@@ -1,8 +1,9 @@
 """Long-context price tiers: one threshold, two sets of rates (Chapter 2).
 
 Some vendors price a request at a higher rate when its prompt exceeds a token threshold. Whether
-the higher rate applies to the whole request or only to the excess is a contract term, so both
-readings are implemented and the caller must say which one the vendor's page states.
+the higher input rate applies to the whole request or only to excess input is a contract term.
+The latter legacy branch also reprices all output (a hybrid policy). See tariff_audit.py for
+explicit policies including purely marginal input pricing.
 """
 
 

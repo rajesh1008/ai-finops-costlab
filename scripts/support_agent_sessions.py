@@ -2,7 +2,7 @@
 """Chapter 4 and 5 lab: run a toy support agent through the Meter and log every call.
 
 Real calls to claude-haiku-4-5. The ticket data is synthetic. One scenario injects a failure:
-the lookup tool keeps answering 'index busy, retry', which a naive agent obeys until the cap.
+the lookup tool keeps answering 'index busy, retry', which may cause retries until the cap. Termination does not establish resolution.
 Never prints the key.
 """
 import os, sys
@@ -55,7 +55,7 @@ def run_session(meter, sid, question, mode):
         messages.append({"role": "assistant", "content": msg.content})
         uses = [b for b in msg.content if b.type == "tool_use"]
         if not uses:
-            return step, "resolved"
+            return step, "terminated_no_tool"
         messages.append({"role": "user", "content": [
             {"type": "tool_result", "tool_use_id": b.id, "content": tool_result(mode, step)} for b in uses]})
     return MAX_STEPS, "capped"
